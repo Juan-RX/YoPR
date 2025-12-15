@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yopracticando.app",
+       "sha256_cert_fingerprints": [
+        "C4:DA:33:0A:1C:54:DE:DE:27:0E:75:B9:8E:19:B0:7F:84:32:AC:0D",
+        "56:3E:2B:F3:4D:CA:5D:EC:23:D2:7E:61:A5:65:7F:08:01:33:AC:E2",
+        "80:12:05:04:B8:FA:36:2A:D9:4B:54:A5:99:2E:D8:ED:C6:58:B2:DD:09:6C:96:A1:3C:7D:69:7B:BC:F3:CA:2F"
+      ]
+    }
+  }
+]

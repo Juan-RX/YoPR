@@ -1,0 +1,85 @@
+[2025-11-04 18:39:57] [INFO] =================================================================
+[2025-11-04 18:39:57] [INFO] INICIO DE CREACIÓN DE EMPRESA
+[2025-11-04 18:39:57] [INFO] =================================================================
+[2025-11-04 18:39:57] [INFO] Manager ID: 1
+[2025-11-04 18:39:57] [INFO] IP del cliente: 201.174.13.146
+[2025-11-04 18:39:57] [INFO] User Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+[2025-11-04 18:39:57] [INFO] Timestamp: 2025-11-04 18:39:57
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [DEBUG] POST Data recibida:
+[2025-11-04 18:39:57] [DEBUG]   - nombre_empresa: lala
+[2025-11-04 18:39:57] [DEBUG]   - categorias: Tecnología y Desarrollo de Software
+[2025-11-04 18:39:57] [DEBUG]   - descripcion: [HTML content - 11 caracteres]
+[2025-11-04 18:39:57] [DEBUG]   - pagina_web: 
+[2025-11-04 18:39:57] [DEBUG]   - country_code: +52
+[2025-11-04 18:39:57] [DEBUG]   - phone: 1234567890
+[2025-11-04 18:39:57] [DEBUG]   - email: lalae@gmail.com
+[2025-11-04 18:39:57] [DEBUG]   - anio_fundacion: 
+[2025-11-04 18:39:57] [DEBUG]   - tamanio_empresa: Pequeña
+[2025-11-04 18:39:57] [DEBUG]   - ubicacion: 
+[2025-11-04 18:39:57] [DEBUG]   - direccion: 
+[2025-11-04 18:39:57] [DEBUG]   - x: 
+[2025-11-04 18:39:57] [DEBUG]   - tiktok: 
+[2025-11-04 18:39:57] [DEBUG]   - facebook: 
+[2025-11-04 18:39:57] [DEBUG]   - instagram: 
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [DEBUG] FILES Data recibida:
+[2025-11-04 18:39:57] [DEBUG]   - logo:
+[2025-11-04 18:39:57] [DEBUG]     * name: vector-diseno-degradado-colorido-pajaro_343694-2506.avif
+[2025-11-04 18:39:57] [DEBUG]     * type: image/avif
+[2025-11-04 18:39:57] [DEBUG]     * size: 9562 bytes
+[2025-11-04 18:39:57] [DEBUG]     * error: 0
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Iniciando sanitización de datos...
+[2025-11-04 18:39:57] [DEBUG] Email sanitizado: lalae@gmail.com
+[2025-11-04 18:39:57] [DEBUG] Contraseña generada (longitud): 16 caracteres
+[2025-11-04 18:39:57] [DEBUG] Código de país: +52
+[2025-11-04 18:39:57] [DEBUG] Teléfono sanitizado: 1234567890
+[2025-11-04 18:39:57] [DEBUG] Teléfono completo: +52 1234567890
+[2025-11-04 18:39:57] [DEBUG] Nombre empresa: lala
+[2025-11-04 18:39:57] [DEBUG] Categoría: Tecnología y Desarrollo de Software
+[2025-11-04 18:39:57] [DEBUG] Descripción (longitud): 11 caracteres
+[2025-11-04 18:39:57] [DEBUG] Página web: vacío
+[2025-11-04 18:39:57] [DEBUG] Año fundación: vacío
+[2025-11-04 18:39:57] [DEBUG] Tamaño empresa: Pequeña
+[2025-11-04 18:39:57] [DEBUG] Dirección: vacío
+[2025-11-04 18:39:57] [DEBUG] Ubicación: vacío
+[2025-11-04 18:39:57] [DEBUG] Redes sociales configuradas: Facebook=no, Instagram=no, X=no, TikTok=no
+[2025-11-04 18:39:57] [SUCCESS] ✓ Datos sanitizados correctamente
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Iniciando validación de campos obligatorios...
+[2025-11-04 18:39:57] [SUCCESS] ✓ Email no está vacío
+[2025-11-04 18:39:57] [SUCCESS] ✓ Teléfono no está vacío
+[2025-11-04 18:39:57] [SUCCESS] ✓ Nombre empresa no está vacío
+[2025-11-04 18:39:57] [SUCCESS] ✓ Categoría no está vacía
+[2025-11-04 18:39:57] [SUCCESS] ✓ Tamaño empresa no está vacío
+[2025-11-04 18:39:57] [SUCCESS] ✓ Descripción no está vacía
+[2025-11-04 18:39:57] [SUCCESS] ✓ Validación de campos obligatorios completada
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Validando formato de email...
+[2025-11-04 18:39:57] [SUCCESS] ✓ Email validado correctamente: lalae@gmail.com
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Intentando conectar a la base de datos...
+[2025-11-04 18:39:57] [SUCCESS] ✓ Conexión a base de datos exitosa
+[2025-11-04 18:39:57] [DEBUG]   - Charset: utf8mb4
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Verificando si el email ya existe en el sistema...
+[2025-11-04 18:39:57] [DEBUG]   - Query preparada y parámetro enlazado
+[2025-11-04 18:39:57] [DEBUG]   - Query ejecutada
+[2025-11-04 18:39:57] [DEBUG]   - Resultados obtenidos: 0 filas
+[2025-11-04 18:39:57] [SUCCESS] ✓ Email no existe en el sistema, procediendo a crear usuario
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Encriptando contraseña...
+[2025-11-04 18:39:57] [SUCCESS] ✓ Contraseña encriptada exitosamente (hash length: 60)
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Insertando usuario en registro_usuarios...
+[2025-11-04 18:39:57] [DEBUG]   - Query preparada
+[2025-11-04 18:39:57] [DEBUG]   - Parámetros enlazados
+[2025-11-04 18:39:57] [DEBUG]   - Query ejecutada
+[2025-11-04 18:39:57] [SUCCESS] ✓ Usuario creado exitosamente con ID: 17416
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Procesando año de fundación...
+[2025-11-04 18:39:57] [DEBUG]   - Año de fundación no proporcionado
+[2025-11-04 18:39:57] [INFO] -----------------------------------------------------------------
+[2025-11-04 18:39:57] [INFO] Insertando empresa en tabla empresas...
+[2025-11-04 18:39:57] [DEBUG]   - Query preparada

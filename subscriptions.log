@@ -1,0 +1,35 @@
+{
+    "session_id": "cs_live_a1UNFGE2nqe4I5yi6wPvNybP50i9Pzjuhix12UMSsBZLUAaTc8P1X5f8Ms",
+    "email": "javierkarimandradetalamante@gmail.com",
+    "plan": "B\u00e1sico",
+    "amount": 1,
+    "currency": "MXN",
+    "timestamp": "2025-05-20 15:31:18"
+}
+{
+    "subscription_id": "sub_1RMXG7H0kpgdEo6UpD77azQf",
+    "email": "javierkarimandradetalamante@gmail.com",
+    "plan": "Desconocido",
+    "amount": 0,
+    "currency": "MXN",
+    "timestamp": "2025-10-08 17:27:12",
+    "status": "paid"
+}
+{
+    "subscription_id": "sub_1RMXG7H0kpgdEo6UpD77azQf",
+    "email": "javierkarimandradetalamante@gmail.com",
+    "plan": "Desconocido",
+    "amount": 0,
+    "currency": "MXN",
+    "timestamp": "2025-10-08 17:27:29",
+    "status": "paid"
+}
+{
+    "subscription_id": "sub_1RMXJGH0kpgdEo6UW0H1Ut9m",
+    "email": "javierkarimandradetalamante@gmail.com",
+    "plan": "Desconocido",
+    "amount": 0,
+    "currency": "MXN",
+    "timestamp": "2025-10-08 17:29:43",
+    "status": "paid"
+}

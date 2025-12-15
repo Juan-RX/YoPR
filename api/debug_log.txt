@@ -1,0 +1,7 @@
+2025-06-17 18:25:59 - Método recibido: POST
+2025-06-17 18:25:59 - Input recibido: {
+  "amount": 1000,
+  "currency": "mxn",
+  "user_id": "123",
+  "is_test": true
+}

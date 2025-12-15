@@ -1,0 +1,34 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Redirigiendo a la app...</title>
+    <script>
+        function getQueryParam(param) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(param);
+        }
+
+        function openApp() {
+            const email = getQueryParam('email');
+            const token = getQueryParam('token');
+            
+            if (email && token) {
+                // Intentar abrir la app
+                window.location.href = `yopracticando://verificar?email=${encodeURIComponent(email)}&token=${encodeURIComponent(token)}`;
+                
+                // Si después de 2 segundos no se abrió la app, redirigir a la versión web
+                setTimeout(function() {
+                    window.location.href = `https://yopracticando.com/api/verificar_codigo.php?email=${encodeURIComponent(email)}&token=${encodeURIComponent(token)}`;
+                }, 2000);
+            } else {
+                document.body.innerHTML = '<p>Error: Faltan parámetros en la URL.</p>';
+            }
+        }
+        window.onload = openApp;
+    </script>
+</head>
+<body>
+    <p>Redirigiendo a la app...</p>
+    <p>Si no se redirige, <a id="fallbackLink" href="#">haz clic aquí</a></p>
+</body>
+</html>

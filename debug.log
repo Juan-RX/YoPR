@@ -1,0 +1,92 @@
+[24-Mar-2025 01:14:40 Europe/Berlin] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php:164
+Stack trace:
+#0 C:\xampp\htdocs\yopracticando_local\procesar_vacante.php(164): mysqli_stmt->bind_param('ssssssssissddds...', 'Auxiliar Sistem...', 'Ingenier\xC3\xADa', 'Pr\xC3\xA1cticas', 'asd', 'industrial,sist...', 'Hermosillo', 'tiempo_completo...', '5', 90, 'rango', 'MXN', 5000.0, 7000.0, NULL, 'quincenal', '2025-03-24', '2025-06-22', 4, 10, 'activa')
+#1 {main}
+  thrown in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php on line 164
+[24-Mar-2025 01:20:23 Europe/Berlin] Vacante creada con éxito para usuario_id: 10
+[24-Mar-2025 01:29:34 Europe/Berlin] Vacante creada con éxito para usuario_id: 10
+[23-Mar-2025 21:11:39 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 21:11:39 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 21:54:47 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 21:54:47 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:16:42 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 22:16:42 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:16:42 America/Mexico_City] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php:143
+Stack trace:
+#0 C:\xampp\htdocs\yopracticando_local\procesar_vacante.php(143): mysqli_stmt->bind_param('iissssssssissss...', 4, 10, 'Desarrollador W...', 'Ingenier\xC3\xADa', 'Servicio Social', 'sistemas', 'Hermosillo', 'medio_tiempo,re...', 'ghf', '2', 90, '2025-03-23', '2025-06-21', 'fijo', 'MXN', NULL, NULL, 6000.0, 'mes')
+#1 {main}
+  thrown in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php on line 143
+[23-Mar-2025 22:23:45 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 22:23:45 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:23:45 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 22:34:04 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 22:34:04 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:34:04 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 22:35:39 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 22:35:39 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:35:39 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 22:43:26 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 22:43:26 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:43:26 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 22:52:21 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 22:52:21 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 22:52:21 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 23:08:22 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 23:08:22 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 23:08:22 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 23:13:10 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 23:13:10 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 23:13:10 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[23-Mar-2025 23:51:58 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[23-Mar-2025 23:51:58 America/Mexico_City] Fecha de publicación calculada: 2025-03-23
+[23-Mar-2025 23:51:58 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[24-Mar-2025 00:45:40 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 00:45:40 America/Mexico_City] Campos obligatorios faltantes: {"titulo":"Contador","categoria":"Econ\u00f3micas y Administrativas","tipo":"Servicio Social","ciudad":"Hermosillo","modalidad":"","descripcion":"saaf","dias_cierre":30,"moneda":"MXN","tipo_tarifa":"semana","fecha_expiracion":"2025-04-21"}
+[24-Mar-2025 00:49:47 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 00:49:47 America/Mexico_City] Campos obligatorios faltantes: {"titulo":"Contador","categoria":"Econ\u00f3micas y Administrativas","tipo":"Servicio Social","ciudad":"Hermosillo","modalidad":"","descripcion":"asdadas","dias_cierre":15,"moneda":"MXN","tipo_tarifa":"quincenal","fecha_expiracion":"2025-04-06"}
+[24-Mar-2025 00:50:38 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 00:50:38 America/Mexico_City] Campos obligatorios faltantes: {"titulo":"Contador","categoria":"Econ\u00f3micas y Administrativas","tipo":"Servicio Social","ciudad":"Hermosillo","modalidad":"","descripcion":"saaf","dias_cierre":15,"moneda":"MXN","tipo_tarifa":"quincenal","fecha_expiracion":"2025-04-06"}
+[24-Mar-2025 00:55:37 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 00:55:37 America/Mexico_City] Fecha de publicación calculada: 2025-03-24
+[24-Mar-2025 00:55:37 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[24-Mar-2025 01:13:44 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 01:13:44 America/Mexico_City] Fecha de publicación calculada: 2025-03-24
+[24-Mar-2025 01:13:44 America/Mexico_City] Vacante creada exitosamente para empresa_id: 4, usuario_id: 10
+[24-Mar-2025 03:43:10 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 03:43:10 America/Mexico_City] Fecha de publicación calculada: 2025-03-24
+[24-Mar-2025 03:43:10 America/Mexico_City] Vacante creada exitosamente para empresa_id: 3, usuario_id: 8
+[24-Mar-2025 15:04:37 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 15:04:37 America/Mexico_City] Fecha de publicación calculada: 2025-03-24
+[24-Mar-2025 15:04:37 America/Mexico_City] Vacante creada exitosamente para empresa_id: 1, usuario_id: 2
+[24-Mar-2025 15:39:18 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[24-Mar-2025 15:39:18 America/Mexico_City] Fecha de publicación calculada: 2025-03-24
+[24-Mar-2025 15:39:18 America/Mexico_City] Vacante creada exitosamente para empresa_id: 1, usuario_id: 2
+[25-Mar-2025 03:11:03 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[25-Mar-2025 03:11:03 America/Mexico_City] PHP Warning:  Undefined variable $conexion in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php on line 52
+[25-Mar-2025 03:11:03 America/Mexico_City] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php:52
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\yopracticando_local\procesar_vacante.php on line 52
+[25-Mar-2025 03:13:20 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[25-Mar-2025 03:13:20 America/Mexico_City] Fecha de publicación calculada: 2025-03-25
+[25-Mar-2025 03:13:20 America/Mexico_City] Error al preparar la consulta (insertar vacante): Column count doesn't match value count at row 1
+[25-Mar-2025 03:15:51 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[25-Mar-2025 03:15:51 America/Mexico_City] Fecha de publicación calculada: 2025-03-25
+[25-Mar-2025 03:15:51 America/Mexico_City] Error al preparar la consulta (insertar vacante): Column count doesn't match value count at row 1
+[25-Mar-2025 03:20:08 America/Mexico_City] Zona horaria configurada: America/Mexico_City
+[25-Mar-2025 03:20:08 America/Mexico_City] Fecha de publicación calculada: 2025-03-25
+[25-Mar-2025 03:20:08 America/Mexico_City] Error al preparar la consulta (insertar vacante): Column count doesn't match value count at row 1
+[25-Mar-2025 03:24:07 America/Mexico_City] Vacante creada exitosamente para empresa_id: 1, usuario_id: 2
+[25-Mar-2025 03:24:09 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com
+[25-Mar-2025 03:27:49 America/Mexico_City] Vacante actualizada exitosamente: vacante_id=3, empresa_id=1
+[25-Mar-2025 03:27:51 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com
+[25-Mar-2025 03:31:06 America/Mexico_City] Vacante creada exitosamente para empresa_id: 1, usuario_id: 2
+[25-Mar-2025 03:31:09 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com
+[25-Mar-2025 03:32:06 America/Mexico_City] Vacante actualizada exitosamente: vacante_id=4, empresa_id=1
+[25-Mar-2025 03:32:09 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com
+[25-Mar-2025 03:35:37 America/Mexico_City] Vacante creada exitosamente para empresa_id: 1, usuario_id: 2
+[25-Mar-2025 03:35:39 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com
+[25-Mar-2025 03:35:59 America/Mexico_City] Vacante actualizada exitosamente: vacante_id=5, empresa_id=1
+[25-Mar-2025 03:36:02 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com
+[25-Mar-2025 03:38:33 America/Mexico_City] Vacante creada exitosamente para empresa_id: 1, usuario_id: 2
+[25-Mar-2025 03:38:35 America/Mexico_City] Correo enviado exitosamente a: javierkarimandradetalamante@gmail.com

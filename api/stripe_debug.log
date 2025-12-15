@@ -1,0 +1,40 @@
+Array
+(
+    [amount] => 1000
+    [currency] => mxn
+    [user_id] => 123
+    [is_test] => 1
+)
+
+Array
+(
+    [amount] => 1000
+    [currency] => mxn
+    [user_id] => 123
+    [is_test] => 1
+)
+
+Array
+(
+    [user_id] => 333
+    [amount] => 1000
+    [currency] => mxn
+    [is_test] => 1
+)
+
+Array
+(
+    [user_id] => 333
+    [amount] => 1000
+    [currency] => mxn
+    [is_test] => 1
+)
+
+Array
+(
+    [user_id] => 333
+    [amount] => 1000
+    [currency] => mxn
+    [is_test] => 
+)
+

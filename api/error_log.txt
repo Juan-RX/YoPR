@@ -1,0 +1,210 @@
+[01-Jul-2025 03:04:26 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:04:28 UTC] Correo enviado exitosamente a a220212597@unison.mx para la postulación 2 (Estado: Aceptado)
+[01-Jul-2025 03:04:34 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:04:37 UTC] Correo enviado exitosamente a a220212597@unison.mx para la postulación 2 (Estado: Entrevista)
+[01-Jul-2025 03:07:19 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:07:21 UTC] Correo enviado exitosamente a a220212597@unison.mx para la postulación 2 (Estado: Leído)
+[01-Jul-2025 03:09:38 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:09:40 UTC] Correo enviado exitosamente a a220212597@unison.mx para la postulación 2 (Estado: Rechazado)
+[01-Jul-2025 03:53:15 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:53:17 UTC] Correo enviado exitosamente a p83795730@gmail.com para la postulación 58 (Estado: Entrevista)
+[01-Jul-2025 03:54:18 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:54:20 UTC] Correo enviado exitosamente a p83795730@gmail.com para la postulación 58 (Estado: Leído)
+[01-Jul-2025 03:54:35 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:54:37 UTC] Correo enviado exitosamente a p83795730@gmail.com para la postulación 58 (Estado: Aceptado)
+[01-Jul-2025 03:54:58 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:55:00 UTC] Correo enviado exitosamente a p83795730@gmail.com para la postulación 58 (Estado: Aceptado)
+[01-Jul-2025 03:55:11 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 03:55:15 UTC] Correo enviado exitosamente a p83795730@gmail.com para la postulación 58 (Estado: Rechazado)
+[01-Jul-2025 04:27:06 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 04:27:08 UTC] Correo enviado exitosamente a p83795730@gmail.com para la postulación 58 (Estado: Aceptado)
+[01-Jul-2025 17:10:37 UTC] Archivo eliminado correctamente: /home/u881824383/domains/yopracticando.com/public_html/api/../logoyportada/logo_1_6823911dd427f.png
+[01-Jul-2025 17:10:37 UTC] Preparando correo de confirmación para omar@economiahermosillo.mx
+[01-Jul-2025 17:10:37 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 17:10:39 UTC] Correo de confirmación de eliminación enviado exitosamente a omar@economiahermosillo.mx
+[01-Jul-2025 17:44:29 UTC] Preparando correo de confirmación para p83795730@gmail.com
+[01-Jul-2025 17:44:29 UTC] PHP Deprecated:  Creation of dynamic property PHPMailer\PHPMailer\PHPMailer::$ReturnPath is deprecated in /home/u881824383/domains/yopracticando.com/public_html/enviar_correo.php on line 41
+[01-Jul-2025 17:44:31 UTC] Correo de confirmación de eliminación enviado exitosamente a p83795730@gmail.com
+[02-Jul-2025 17:58:59 UTC] Preparando correo de confirmación para p83795730@gmail.com
+[02-Jul-2025 17:59:01 UTC] Correo de confirmación de eliminación enviado exitosamente a p83795730@gmail.com
+[05-Jul-2025 13:24:58 UTC] Correo enviado exitosamente a keowav@gmail.com para la postulación 65 (Estado: Leído)
+[11-Jul-2025 18:25:26 UTC] Preparando correo de confirmación para nicole_lp21@hotmail.com
+[11-Jul-2025 18:25:28 UTC] No se pudo enviar el correo de confirmación de eliminación a nicole_lp21@hotmail.com
+[11-Jul-2025 18:30:01 UTC] Preparando correo de confirmación para nicole.lopezviv@gmail.com
+[11-Jul-2025 18:30:03 UTC] No se pudo enviar el correo de confirmación de eliminación a nicole.lopezviv@gmail.com
+[11-Jul-2025 18:33:49 UTC] Preparando correo de confirmación para edwardcuamea@gmail.com
+[11-Jul-2025 18:33:51 UTC] Correo de confirmación de eliminación enviado exitosamente a edwardcuamea@gmail.com
+[11-Jul-2025 18:39:47 UTC] Preparando correo de confirmación para nicole_lp21@hotmail.com
+[11-Jul-2025 18:39:49 UTC] Correo de confirmación de eliminación enviado exitosamente a nicole_lp21@hotmail.com
+[25-Jul-2025 08:10:10 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[25-Jul-2025 08:10:13 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[25-Jul-2025 08:40:39 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[25-Jul-2025 08:40:41 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[25-Jul-2025 09:28:02 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[25-Jul-2025 09:28:04 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[25-Jul-2025 17:59:11 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[25-Jul-2025 17:59:13 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[25-Jul-2025 19:24:53 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[25-Jul-2025 19:24:55 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[25-Jul-2025 19:27:11 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[25-Jul-2025 19:27:13 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[25-Jul-2025 20:03:03 UTC] Error en EliminarCuentaAPI.php: Usuario no encontrado | Línea: 90 | Archivo: /home/u881824383/domains/yopracticando.com/public_html/api/EliminarCuentaAPI.php
+[25-Jul-2025 20:09:38 UTC] Error en EliminarCuentaAPI.php: Usuario no encontrado | Línea: 90 | Archivo: /home/u881824383/domains/yopracticando.com/public_html/api/EliminarCuentaAPI.php
+[29-Jul-2025 20:35:40 UTC] Error en EliminarCuentaAPI.php: Usuario no encontrado | Línea: 90 | Archivo: /home/u881824383/domains/yopracticando.com/public_html/api/EliminarCuentaAPI.php
+[29-Jul-2025 22:06:39 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:06:41 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:16:55 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:16:57 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:20:14 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:20:18 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:32:49 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:32:51 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:45:52 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:45:54 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:47:48 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:47:50 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:50:39 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:50:41 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 22:58:44 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 22:58:46 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 23:27:24 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 23:27:26 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Jul-2025 23:55:38 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[29-Jul-2025 23:55:40 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 00:07:58 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 00:08:01 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 00:17:39 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 00:17:42 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 00:25:07 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 00:25:09 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 00:32:55 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 00:32:57 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 00:37:25 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 00:37:27 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 00:41:11 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 00:41:13 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[30-Jul-2025 01:50:07 UTC] Archivo eliminado correctamente: /home/u881824383/domains/yopracticando.com/public_html/api/../logoyportada/logo_43_68896bc87e466.png
+[30-Jul-2025 01:50:07 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[30-Jul-2025 01:50:09 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[01-Aug-2025 17:06:07 UTC] Correo enviado exitosamente a erari.mauricio@gmail.com para la postulación 74 (Estado: Rechazado)
+[01-Aug-2025 17:14:33 UTC] Correo enviado exitosamente a joseangelleon09@gmail.com para la postulación 76 (Estado: Aceptado)
+[07-Aug-2025 19:30:37 UTC] Correo enviado exitosamente a ludwigmao@gmail.com para la postulación 87 (Estado: Rechazado)
+[07-Aug-2025 19:30:43 UTC] Correo enviado exitosamente a danielolimon2@gmail.com para la postulación 78 (Estado: Rechazado)
+[12-Aug-2025 05:24:59 UTC] Preparando correo de confirmación para omarjgg@gmail.com
+[12-Aug-2025 05:25:01 UTC] Correo de confirmación de eliminación enviado exitosamente a omarjgg@gmail.com
+[15-Aug-2025 16:27:16 UTC] Preparando correo de confirmación para andrade.talamante.javier.cb11@gmail.com
+[15-Aug-2025 16:27:18 UTC] Correo de confirmación de eliminación enviado exitosamente a andrade.talamante.javier.cb11@gmail.com
+[15-Aug-2025 18:09:01 UTC] Preparando correo de confirmación para andrade.talamante.javier.cb11@gmail.com
+[15-Aug-2025 18:09:03 UTC] Correo de confirmación de eliminación enviado exitosamente a andrade.talamante.javier.cb11@gmail.com
+[15-Aug-2025 19:46:30 UTC] Preparando correo de confirmación para andrade.talamante.javier.cb11@gmail.com
+[15-Aug-2025 19:46:32 UTC] Correo de confirmación de eliminación enviado exitosamente a andrade.talamante.javier.cb11@gmail.com
+[15-Aug-2025 19:49:16 UTC] Preparando correo de confirmación para javierkarimandradetalamante@gmail.com
+[15-Aug-2025 19:49:18 UTC] Correo de confirmación de eliminación enviado exitosamente a javierkarimandradetalamante@gmail.com
+[21-Aug-2025 16:35:56 UTC] Archivo no encontrado en ninguna ruta: foto_11664_1755721305.jpg
+[21-Aug-2025 16:35:56 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[21-Aug-2025 16:36:02 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[21-Aug-2025 17:27:59 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[21-Aug-2025 17:28:01 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[21-Aug-2025 17:51:35 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[21-Aug-2025 17:51:41 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[22-Aug-2025 18:57:52 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[22-Aug-2025 18:57:54 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[23-Aug-2025 22:27:26 UTC] Correo enviado exitosamente a danielolimon2@gmail.com para la postulación 78 (Estado: Aceptado)
+[23-Aug-2025 22:27:36 UTC] Correo enviado exitosamente a credisilvia2024@gmail.com para la postulación 89 (Estado: Rechazado)
+[27-Aug-2025 20:36:02 UTC] Preparando correo de confirmación para javiandraft@gmail.com
+[27-Aug-2025 20:36:05 UTC] Correo de confirmación de eliminación enviado exitosamente a javiandraft@gmail.com
+[29-Aug-2025 19:56:56 UTC] Preparando correo de confirmación para p83795730@gmail.com
+[29-Aug-2025 19:56:58 UTC] Correo de confirmación de eliminación enviado exitosamente a p83795730@gmail.com
+[01-Sep-2025 18:17:53 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[01-Sep-2025 18:17:55 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[02-Sep-2025 17:24:10 UTC] Preparando correo de confirmación para p83795730@gmail.com
+[02-Sep-2025 17:24:12 UTC] Correo de confirmación de eliminación enviado exitosamente a p83795730@gmail.com
+[02-Sep-2025 17:58:34 UTC] Preparando correo de confirmación para edwardcuamea@gmail.com
+[02-Sep-2025 17:58:36 UTC] Correo de confirmación de eliminación enviado exitosamente a edwardcuamea@gmail.com
+[02-Sep-2025 18:02:44 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[02-Sep-2025 18:02:47 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[02-Sep-2025 18:05:27 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[02-Sep-2025 18:05:30 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[02-Sep-2025 18:15:11 UTC] Preparando correo de confirmación para edwardcuamea@gmail.com
+[02-Sep-2025 18:15:13 UTC] Correo de confirmación de eliminación enviado exitosamente a edwardcuamea@gmail.com
+[02-Sep-2025 19:15:10 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[02-Sep-2025 19:15:12 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[08-Sep-2025 19:14:46 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[08-Sep-2025 19:14:49 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[08-Sep-2025 19:17:35 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[08-Sep-2025 19:17:38 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[08-Sep-2025 19:20:46 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[08-Sep-2025 19:20:49 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[10-Sep-2025 19:38:05 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[10-Sep-2025 19:38:07 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[11-Sep-2025 18:51:41 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[11-Sep-2025 18:51:43 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[11-Sep-2025 18:55:10 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[11-Sep-2025 18:55:13 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 16:28:33 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[12-Sep-2025 16:28:36 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[12-Sep-2025 16:29:38 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[12-Sep-2025 16:29:40 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[12-Sep-2025 17:03:07 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[12-Sep-2025 17:03:09 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[12-Sep-2025 17:17:51 UTC] Error en EliminarCuentaAPI.php: Usuario no encontrado | Línea: 90 | Archivo: /home/u881824383/domains/yopracticando.com/public_html/api/EliminarCuentaAPI.php
+[12-Sep-2025 17:33:26 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 17:33:30 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 17:35:04 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 17:35:09 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 18:01:12 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 18:01:14 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 18:04:38 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 18:04:40 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 18:08:59 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 18:09:01 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 19:20:53 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 19:20:55 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 20:10:45 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 20:10:48 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[12-Sep-2025 20:27:50 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[12-Sep-2025 20:27:52 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[14-Sep-2025 00:30:13 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[14-Sep-2025 00:30:16 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[14-Sep-2025 00:33:07 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 00:33:09 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 00:50:12 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 00:50:15 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 00:51:14 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 00:51:17 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 02:02:55 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 02:02:57 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 02:05:23 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 02:05:25 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 20:44:07 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 20:44:09 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 21:11:29 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 21:11:32 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 21:12:52 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 21:12:55 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 22:00:14 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 22:00:16 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 22:01:32 UTC] Preparando correo de confirmación para juansystem03@gmail.com
+[14-Sep-2025 22:01:34 UTC] Correo de confirmación de eliminación enviado exitosamente a juansystem03@gmail.com
+[14-Sep-2025 23:00:42 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[14-Sep-2025 23:00:44 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[14-Sep-2025 23:01:44 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[14-Sep-2025 23:01:47 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[16-Sep-2025 03:42:16 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[16-Sep-2025 03:42:19 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[17-Sep-2025 16:17:06 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[17-Sep-2025 16:17:08 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[17-Sep-2025 16:53:32 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[17-Sep-2025 16:53:34 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[18-Sep-2025 18:52:36 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[18-Sep-2025 18:52:38 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[18-Sep-2025 23:09:57 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[18-Sep-2025 23:09:59 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[20-Sep-2025 07:02:43 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[20-Sep-2025 07:02:45 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[23-Sep-2025 05:59:53 UTC] Correo enviado exitosamente a credisilvia2024@gmail.com para la postulación 89 (Estado: Leído)
+[02-Oct-2025 16:05:04 UTC] Archivo eliminado correctamente: /home/u881824383/domains/yopracticando.com/public_html/api/../cv_y_fotos/cv_15540_1759021071.docx
+[02-Oct-2025 16:05:04 UTC] Preparando correo de confirmación para jportizm003@gmail.com
+[02-Oct-2025 16:05:07 UTC] Correo de confirmación de eliminación enviado exitosamente a jportizm003@gmail.com
+[30-Oct-2025 16:58:34 UTC] Correo enviado exitosamente a jportizm003@gmail.com para la postulación 126 (Estado: Aceptado)
+[30-Oct-2025 16:58:53 UTC] Correo enviado exitosamente a jportizm003@gmail.com para la postulación 126 (Estado: Entrevista)

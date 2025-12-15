@@ -1,0 +1,515 @@
+[08-Oct-2025 23:29:18 UTC] PDF Processor: Invalid JSON data received. Exiting.
+[08-Oct-2025 23:29:21 UTC] PDF Processor: Invalid JSON data received. Exiting.
+[08-Oct-2025 23:31:21 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 00:52:22 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:09:56 UTC] PDF Processor: [INFO] Invoice ID in_1SFK9OH0kpgdEo6Um4LmvgPk received successfully.
+[09-Oct-2025 01:09:56 UTC] PDF Processor: [STRIPE] Retrieving Customer cus_TBhYAH4LgnchQS and Subscription sub_1SFK9OH0kpgdEo6U93xdBQVB...
+[09-Oct-2025 01:09:56 UTC] PDF Processor: [STRIPE] Data retrieved. Target email: javierkarimandradetalamante@gmail.com.
+[09-Oct-2025 01:09:56 UTC] PDF Processor: [LOG] PDF content generated successfully.
+[09-Oct-2025 01:09:56 UTC] PDF Processor: [SMTP] Attempting to send email via smtp.hostinger.com:465...
+[09-Oct-2025 01:09:58 UTC] PDF Processor: [SUCCESS] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:16:29 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:16:29 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:16:29 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:16:29 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:16:30 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:16:30 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:16:30 UTC] PDF Processor: [ERROR] No data received (Missing 'invoice_data' POST parameter).
+[09-Oct-2025 01:20:39 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:20:39 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:20:39 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:20:42 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:20:42 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 01:20:58 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:20:58 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:20:58 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:21:01 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:21:01 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 01:21:23 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:21:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:21:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:21:25 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:21:25 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 01:26:04 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:26:04 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:26:04 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:26:07 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:26:07 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 01:28:44 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:28:44 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:28:44 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:28:47 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:28:47 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 01:32:56 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:32:56 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:32:56 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:36:09 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:36:09 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:36:09 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:36:12 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:36:12 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 01:48:41 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 01:48:41 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 01:48:41 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 01:48:44 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 01:48:44 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 04:29:28 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 04:29:28 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 04:29:28 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 04:29:31 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 04:29:31 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 04:32:04 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 04:32:04 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 04:32:04 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 04:32:07 UTC] Factura enviada exitosamente a: omarjgg@gmail.com (Asíncrono completado)
+[09-Oct-2025 04:32:07 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 04:32:23 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 04:32:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 04:32:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 04:32:26 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 04:32:26 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 04:42:23 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 04:42:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 04:42:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 04:42:26 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 04:42:26 UTC] PDF Processor: [END] Processing completed.
+[09-Oct-2025 04:48:45 UTC] PDF Processor: [START] Script execution started.
+[09-Oct-2025 04:48:45 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[09-Oct-2025 04:48:45 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[09-Oct-2025 04:48:48 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[09-Oct-2025 04:48:48 UTC] PDF Processor: [END] Processing completed.
+[10-Oct-2025 01:40:28 UTC] PDF Processor: [START] Script execution started.
+[10-Oct-2025 01:40:28 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Oct-2025 01:40:28 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Oct-2025 01:40:31 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[10-Oct-2025 01:40:31 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 17:02:28 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 17:02:28 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 17:02:28 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 17:02:28 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 17:02:28 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 17:02:28 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 17:02:31 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 17:02:31 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 17:02:37 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 17:02:37 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 17:33:09 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 17:33:09 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 17:33:09 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 17:33:09 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 17:33:09 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 17:33:09 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 17:33:12 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 17:33:12 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 17:33:12 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 17:33:12 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 17:50:39 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 17:50:39 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 17:50:39 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 17:50:39 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 17:50:39 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 17:50:39 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 17:50:42 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 17:50:42 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 17:50:42 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 17:50:42 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 18:06:21 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 18:06:21 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 18:06:21 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 18:06:22 UTC] PDF Processor: [START] Script execution started.
+[11-Oct-2025 18:06:22 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Oct-2025 18:06:22 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Oct-2025 18:06:24 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 18:06:24 UTC] PDF Processor: [END] Processing completed.
+[11-Oct-2025 18:06:25 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[11-Oct-2025 18:06:25 UTC] PDF Processor: [END] Processing completed.
+[12-Oct-2025 02:20:31 UTC] PDF Processor: [START] Script execution started.
+[12-Oct-2025 02:20:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[12-Oct-2025 02:20:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[12-Oct-2025 02:20:31 UTC] PDF Processor: [START] Script execution started.
+[12-Oct-2025 02:20:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[12-Oct-2025 02:20:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[12-Oct-2025 02:20:34 UTC] Factura enviada exitosamente a: omarjgg@hot.COM (Asíncrono completado)
+[12-Oct-2025 02:20:34 UTC] PDF Processor: [END] Processing completed.
+[12-Oct-2025 02:20:34 UTC] Factura enviada exitosamente a: omarjgg@hot.COM (Asíncrono completado)
+[12-Oct-2025 02:20:34 UTC] PDF Processor: [END] Processing completed.
+[14-Oct-2025 00:51:07 UTC] PDF Processor: [START] Script execution started.
+[14-Oct-2025 00:51:07 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Oct-2025 00:51:07 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Oct-2025 00:51:07 UTC] PDF Processor: [START] Script execution started.
+[14-Oct-2025 00:51:07 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Oct-2025 00:51:07 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Oct-2025 00:51:12 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[14-Oct-2025 00:51:12 UTC] PDF Processor: [END] Processing completed.
+[14-Oct-2025 00:51:12 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[14-Oct-2025 00:51:12 UTC] PDF Processor: [END] Processing completed.
+[14-Oct-2025 20:06:14 UTC] PDF Processor: [START] Script execution started.
+[14-Oct-2025 20:06:14 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Oct-2025 20:06:14 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Oct-2025 20:06:14 UTC] PDF Processor: [START] Script execution started.
+[14-Oct-2025 20:06:14 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Oct-2025 20:06:14 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Oct-2025 20:06:17 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[14-Oct-2025 20:06:17 UTC] PDF Processor: [END] Processing completed.
+[14-Oct-2025 20:06:17 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[14-Oct-2025 20:06:17 UTC] PDF Processor: [END] Processing completed.
+[15-Oct-2025 18:04:39 UTC] PDF Processor: [START] Script execution started.
+[15-Oct-2025 18:04:39 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[15-Oct-2025 18:04:39 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[15-Oct-2025 18:04:39 UTC] PDF Processor: [START] Script execution started.
+[15-Oct-2025 18:04:39 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[15-Oct-2025 18:04:39 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[15-Oct-2025 18:04:46 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[15-Oct-2025 18:04:46 UTC] PDF Processor: [END] Processing completed.
+[15-Oct-2025 18:04:46 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[15-Oct-2025 18:04:46 UTC] PDF Processor: [END] Processing completed.
+[15-Oct-2025 18:09:56 UTC] PDF Processor: [START] Script execution started.
+[15-Oct-2025 18:09:56 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[15-Oct-2025 18:09:56 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[15-Oct-2025 18:09:56 UTC] PDF Processor: [START] Script execution started.
+[15-Oct-2025 18:09:56 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[15-Oct-2025 18:09:56 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[15-Oct-2025 18:10:01 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[15-Oct-2025 18:10:01 UTC] PDF Processor: [END] Processing completed.
+[15-Oct-2025 18:10:03 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[15-Oct-2025 18:10:03 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 20:36:51 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 20:36:51 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 20:36:51 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 20:36:51 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 20:36:51 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 20:36:51 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 20:36:54 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 20:36:54 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 20:36:55 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 20:36:55 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 20:52:31 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 20:52:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 20:52:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 20:52:31 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 20:52:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 20:52:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 20:52:37 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 20:52:37 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 20:52:37 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 20:52:37 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:16:34 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:16:34 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:16:34 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:16:34 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:16:34 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:16:34 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:16:40 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:16:40 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:16:40 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:16:40 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:24:36 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:24:36 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:24:36 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:24:36 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:24:36 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:24:36 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:24:41 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:24:41 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:24:42 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:24:42 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:26:59 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:26:59 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:26:59 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:26:59 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:26:59 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:26:59 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:27:06 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:27:06 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:27:06 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:27:06 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:31:53 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:31:53 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:31:53 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:31:53 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:31:53 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:31:53 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:32:00 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:32:00 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:32:00 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:32:00 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:58:40 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:58:40 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:58:40 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:58:40 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 21:58:40 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 21:58:40 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 21:58:46 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:58:46 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 21:58:47 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 21:58:47 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 22:00:04 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 22:00:04 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 22:00:04 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 22:00:04 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 22:00:04 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 22:00:04 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 22:00:11 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 22:00:11 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 22:00:11 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 22:00:11 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 22:28:46 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 22:28:46 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 22:28:46 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 22:28:47 UTC] PDF Processor: [START] Script execution started.
+[16-Oct-2025 22:28:47 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[16-Oct-2025 22:28:47 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[16-Oct-2025 22:28:49 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 22:28:49 UTC] PDF Processor: [END] Processing completed.
+[16-Oct-2025 22:28:49 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[16-Oct-2025 22:28:49 UTC] PDF Processor: [END] Processing completed.
+[20-Oct-2025 16:32:38 UTC] PDF Processor: [START] Script execution started.
+[20-Oct-2025 16:32:38 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[20-Oct-2025 16:32:38 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[20-Oct-2025 16:32:38 UTC] PDF Processor: [START] Script execution started.
+[20-Oct-2025 16:32:38 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[20-Oct-2025 16:32:38 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[20-Oct-2025 16:32:45 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[20-Oct-2025 16:32:45 UTC] PDF Processor: [END] Processing completed.
+[20-Oct-2025 16:32:45 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[20-Oct-2025 16:32:45 UTC] PDF Processor: [END] Processing completed.
+[20-Oct-2025 16:38:07 UTC] PDF Processor: [START] Script execution started.
+[20-Oct-2025 16:38:07 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[20-Oct-2025 16:38:07 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[20-Oct-2025 16:38:07 UTC] PDF Processor: [START] Script execution started.
+[20-Oct-2025 16:38:07 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[20-Oct-2025 16:38:07 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[20-Oct-2025 16:38:14 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[20-Oct-2025 16:38:14 UTC] PDF Processor: [END] Processing completed.
+[20-Oct-2025 16:38:14 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[20-Oct-2025 16:38:14 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 00:04:18 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 00:04:18 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 00:04:18 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 00:04:18 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 00:04:18 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 00:04:18 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 00:04:22 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 00:04:22 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 00:04:22 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 00:04:22 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 12:02:14 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 12:02:14 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 12:02:14 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 12:02:14 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 12:02:14 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 12:02:14 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 12:02:16 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 12:02:16 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 12:02:17 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 12:02:17 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 12:07:51 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 12:07:51 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 12:07:51 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 12:07:51 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 12:07:51 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 12:07:51 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 12:07:54 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 12:07:54 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 12:07:54 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 12:07:54 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 12:49:45 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 12:49:45 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 12:49:45 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 12:49:45 UTC] PDF Processor: [START] Script execution started.
+[22-Oct-2025 12:49:45 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[22-Oct-2025 12:49:45 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[22-Oct-2025 12:49:47 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 12:49:47 UTC] PDF Processor: [END] Processing completed.
+[22-Oct-2025 12:49:47 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[22-Oct-2025 12:49:47 UTC] PDF Processor: [END] Processing completed.
+[23-Oct-2025 09:25:27 UTC] PDF Processor: [START] Script execution started.
+[23-Oct-2025 09:25:27 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[23-Oct-2025 09:25:27 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[23-Oct-2025 09:25:27 UTC] PDF Processor: [START] Script execution started.
+[23-Oct-2025 09:25:27 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[23-Oct-2025 09:25:27 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[23-Oct-2025 09:25:30 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[23-Oct-2025 09:25:30 UTC] PDF Processor: [END] Processing completed.
+[23-Oct-2025 09:25:30 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[23-Oct-2025 09:25:30 UTC] PDF Processor: [END] Processing completed.
+[25-Oct-2025 00:52:16 UTC] PDF Processor: [START] Script execution started.
+[25-Oct-2025 00:52:16 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[25-Oct-2025 00:52:16 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[25-Oct-2025 00:52:17 UTC] PDF Processor: [START] Script execution started.
+[25-Oct-2025 00:52:17 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[25-Oct-2025 00:52:17 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[25-Oct-2025 00:52:19 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[25-Oct-2025 00:52:19 UTC] PDF Processor: [END] Processing completed.
+[25-Oct-2025 00:52:20 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[25-Oct-2025 00:52:20 UTC] PDF Processor: [END] Processing completed.
+[03-Nov-2025 19:34:06 UTC] PDF Processor: [START] Script execution started.
+[03-Nov-2025 19:34:06 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[03-Nov-2025 19:34:06 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[03-Nov-2025 19:34:06 UTC] PDF Processor: [START] Script execution started.
+[03-Nov-2025 19:34:06 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[03-Nov-2025 19:34:06 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[03-Nov-2025 19:34:09 UTC] Factura enviada exitosamente a: omarjgg@gmail.com (Asíncrono completado)
+[03-Nov-2025 19:34:09 UTC] PDF Processor: [END] Processing completed.
+[03-Nov-2025 19:34:09 UTC] Factura enviada exitosamente a: omarjgg@gmail.com (Asíncrono completado)
+[03-Nov-2025 19:34:09 UTC] PDF Processor: [END] Processing completed.
+[06-Nov-2025 22:53:31 UTC] PDF Processor: [START] Script execution started.
+[06-Nov-2025 22:53:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[06-Nov-2025 22:53:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[06-Nov-2025 22:53:31 UTC] PDF Processor: [START] Script execution started.
+[06-Nov-2025 22:53:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[06-Nov-2025 22:53:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[06-Nov-2025 22:53:34 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[06-Nov-2025 22:53:34 UTC] PDF Processor: [END] Processing completed.
+[06-Nov-2025 22:53:34 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[06-Nov-2025 22:53:34 UTC] PDF Processor: [END] Processing completed.
+[08-Nov-2025 17:26:55 UTC] PDF Processor: [START] Script execution started.
+[08-Nov-2025 17:26:55 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[08-Nov-2025 17:26:55 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[08-Nov-2025 17:26:55 UTC] PDF Processor: [START] Script execution started.
+[08-Nov-2025 17:26:55 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[08-Nov-2025 17:26:55 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[08-Nov-2025 17:26:57 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[08-Nov-2025 17:26:57 UTC] PDF Processor: [END] Processing completed.
+[08-Nov-2025 17:26:57 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[08-Nov-2025 17:26:57 UTC] PDF Processor: [END] Processing completed.
+[08-Nov-2025 17:30:23 UTC] PDF Processor: [START] Script execution started.
+[08-Nov-2025 17:30:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[08-Nov-2025 17:30:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[08-Nov-2025 17:30:23 UTC] PDF Processor: [START] Script execution started.
+[08-Nov-2025 17:30:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[08-Nov-2025 17:30:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[08-Nov-2025 17:30:25 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[08-Nov-2025 17:30:25 UTC] PDF Processor: [END] Processing completed.
+[08-Nov-2025 17:30:25 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com (Asíncrono completado)
+[08-Nov-2025 17:30:25 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 18:19:20 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 18:19:20 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 18:19:20 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 18:19:20 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 18:19:20 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 18:19:20 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 18:19:24 UTC] Factura enviada exitosamente a: OMARJGG@GMAIL.COM (Asíncrono completado)
+[10-Nov-2025 18:19:24 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 18:19:24 UTC] Factura enviada exitosamente a: OMARJGG@GMAIL.COM (Asíncrono completado)
+[10-Nov-2025 18:19:24 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 18:43:04 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 18:43:04 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 18:43:04 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 18:43:04 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 18:43:04 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 18:43:04 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 18:43:06 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 18:43:06 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 18:43:07 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 18:43:07 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 18:56:41 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 18:56:41 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 18:56:41 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 18:56:41 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 18:56:41 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 18:56:41 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 18:56:43 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 18:56:43 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 18:56:43 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 18:56:43 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 19:06:32 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 19:06:32 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 19:06:32 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 19:06:32 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 19:06:32 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 19:06:32 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 19:06:34 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 19:06:34 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 19:06:34 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 19:06:34 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 19:23:28 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 19:23:28 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 19:23:28 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 19:23:28 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 19:23:28 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 19:23:28 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 19:23:30 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 19:23:30 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 19:23:30 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 19:23:30 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 19:28:00 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 19:28:00 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 19:28:00 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 19:28:00 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 19:28:00 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 19:28:00 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 19:28:02 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 19:28:02 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 19:28:02 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 19:28:02 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 23:34:29 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 23:34:29 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 23:34:29 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 23:34:29 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 23:34:29 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 23:34:29 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 23:34:32 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 23:34:32 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 23:34:32 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 23:34:32 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 23:38:31 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 23:38:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 23:38:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 23:38:31 UTC] PDF Processor: [START] Script execution started.
+[10-Nov-2025 23:38:31 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[10-Nov-2025 23:38:31 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[10-Nov-2025 23:38:34 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 23:38:34 UTC] PDF Processor: [END] Processing completed.
+[10-Nov-2025 23:38:36 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[10-Nov-2025 23:38:36 UTC] PDF Processor: [END] Processing completed.
+[11-Nov-2025 17:14:11 UTC] PDF Processor: [START] Script execution started.
+[11-Nov-2025 17:14:11 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Nov-2025 17:14:11 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Nov-2025 17:14:11 UTC] PDF Processor: [START] Script execution started.
+[11-Nov-2025 17:14:11 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Nov-2025 17:14:11 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Nov-2025 17:14:14 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[11-Nov-2025 17:14:14 UTC] PDF Processor: [END] Processing completed.
+[11-Nov-2025 17:14:14 UTC] Factura enviada exitosamente a: omar@economiahermosillo.mx (Asíncrono completado)
+[11-Nov-2025 17:14:14 UTC] PDF Processor: [END] Processing completed.
+[11-Nov-2025 18:02:34 UTC] PDF Processor: [START] Script execution started.
+[11-Nov-2025 18:02:34 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Nov-2025 18:02:34 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Nov-2025 18:02:34 UTC] PDF Processor: [START] Script execution started.
+[11-Nov-2025 18:02:34 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[11-Nov-2025 18:02:34 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[11-Nov-2025 18:02:37 UTC] Factura enviada exitosamente a: macsmacen@gmail.com (Asíncrono completado)
+[11-Nov-2025 18:02:37 UTC] PDF Processor: [END] Processing completed.
+[11-Nov-2025 18:02:37 UTC] Factura enviada exitosamente a: macsmacen@gmail.com (Asíncrono completado)
+[11-Nov-2025 18:02:37 UTC] PDF Processor: [END] Processing completed.
+[13-Nov-2025 19:14:23 UTC] PDF Processor: [START] Script execution started.
+[13-Nov-2025 19:14:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[13-Nov-2025 19:14:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[13-Nov-2025 19:14:23 UTC] PDF Processor: [START] Script execution started.
+[13-Nov-2025 19:14:23 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[13-Nov-2025 19:14:23 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[13-Nov-2025 19:14:25 UTC] Factura enviada exitosamente a: macsmacen@gmail.com (Asíncrono completado)
+[13-Nov-2025 19:14:25 UTC] PDF Processor: [END] Processing completed.
+[13-Nov-2025 19:14:26 UTC] Factura enviada exitosamente a: macsmacen@gmail.com (Asíncrono completado)
+[13-Nov-2025 19:14:26 UTC] PDF Processor: [END] Processing completed.
+[14-Nov-2025 19:34:42 UTC] PDF Processor: [START] Script execution started.
+[14-Nov-2025 19:34:42 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Nov-2025 19:34:42 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Nov-2025 19:34:42 UTC] PDF Processor: [START] Script execution started.
+[14-Nov-2025 19:34:42 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Nov-2025 19:34:42 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Nov-2025 19:34:45 UTC] Factura enviada exitosamente a: OMARJGG@GMAIL.COM (Asíncrono completado)
+[14-Nov-2025 19:34:45 UTC] PDF Processor: [END] Processing completed.
+[14-Nov-2025 19:34:45 UTC] Factura enviada exitosamente a: OMARJGG@GMAIL.COM (Asíncrono completado)
+[14-Nov-2025 19:34:45 UTC] PDF Processor: [END] Processing completed.
+[14-Dec-2025 20:35:42 UTC] PDF Processor: [START] Script execution started.
+[14-Dec-2025 20:35:42 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Dec-2025 20:35:42 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Dec-2025 20:35:42 UTC] PDF Processor: [START] Script execution started.
+[14-Dec-2025 20:35:42 UTC] PDF Processor: Data received successfully. Sending immediate response.
+[14-Dec-2025 20:35:42 UTC] PDF Processor: Fallback flush used - attempting background continuation.
+[14-Dec-2025 20:35:45 UTC] ✅ Recibo enviado exitosamente a: OMARJGG@GMAIL.COM (Factura #QU8LISMV-0003)
+[14-Dec-2025 20:35:45 UTC] PDF Processor: [END] Processing completed.
+[14-Dec-2025 20:35:46 UTC] ✅ Recibo enviado exitosamente a: OMARJGG@GMAIL.COM (Factura #QU8LISMV-0003)
+[14-Dec-2025 20:35:46 UTC] PDF Processor: [END] Processing completed.

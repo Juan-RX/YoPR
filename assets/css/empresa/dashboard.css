@@ -1,0 +1,134 @@
+ :root{
+            /* Anchos de tu sidebar */
+            --sb-lg: 250px;
+            --sb-sm: 70px;
+            /* Altura aproximada de la userbar */
+            --userbar-h: 72px;
+        }
+
+        *{
+            margin:0; padding:0; box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        /* IMPORTANTE: no usamos display:flex en body */
+        body{
+            background: linear-gradient(135deg, #f4f7fe 0%, #eef1f9 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Contenedor que respeta userbar y sidebar */
+        .container{
+            /* espacio para que la userbar no lo tape */
+            padding: calc(var(--userbar-h) + 20px) 30px 30px 30px;
+            margin-left: var(--sb-sm);
+            width: calc(100% - var(--sb-sm));
+            transition: margin-left .25s ease, width .25s ease, padding-top .25s ease;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        /* Cuando la sidebar se expande o está fija */
+        body.sidebar-expanded .container,
+        body.sidebar-pinned .container{
+            margin-left: var(--sb-lg);
+            width: calc(100% - var(--sb-lg));
+        }
+
+        /* Responsive: en móvil el contenido ocupa 100% (sidebar suele ser overlay) */
+        @media (max-width: 768px){
+            .container{
+                margin-left: 0;
+                width: 100%;
+                padding: calc(var(--userbar-h) + 12px) 16px 20px 16px;
+            }
+            body.sidebar-expanded .container,
+            body.sidebar-pinned .container{
+                margin-left: 0;
+                width: 100%;
+            }
+        }
+
+        .dashboard-header{
+            display:flex; justify-content:space-between; align-items:center; margin-bottom:2rem;
+        }
+        .header-title h1{ font-size:1.8rem; font-weight:600; color:#1f2937; }
+        .header-subtitle{ color:#6b7280; font-size:.9rem; margin-top:5px; }
+
+        .btn-primary{
+            background: linear-gradient(90deg, #3b82f6, #2563eb);
+            color:#fff; padding:.5rem 1.2rem; border:none; border-radius:8px; font-size:.9rem; font-weight:500;
+            cursor:pointer; display:flex; align-items:center; gap:8px; text-decoration:none; transition:.2s;
+        }
+        .btn-primary:hover{ background: linear-gradient(90deg, #2563eb, #1d4ed8); transform: translateY(-2px); box-shadow:0 4px 6px rgba(37,99,235,.1); }
+
+        .stats-container{ display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; margin-bottom:30px; }
+        .stat-card{ background:#fff; border-radius:12px; padding:1.5rem; box-shadow:0 4px 6px rgba(0,0,0,.05); display:flex; flex-direction:column; border:1px solid rgba(0,0,0,.05); }
+        .stat-header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+        .stat-title{ color:#6b7280; font-size:.9rem; font-weight:500; }
+        .stat-icon{ width:40px; height:40px; border-radius:10px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:1.2rem; }
+        .stat-value{ font-size:1.8rem; font-weight:600; color:#1f2937; margin:10px 0; }
+        .stat-change{ display:flex; align-items:center; gap:5px; font-size:.8rem; }
+        .stat-change.positive{ color:#10b981; }
+        .stat-change.negative{ color:#ef4444; }
+        .stat-change.neutral{ color:#6b7280; }
+
+        .chart-container{ background:#fff; border-radius:12px; box-shadow:0 4px 6px rgba(0,0,0,.05); padding:1.5rem; margin-bottom:30px; border:1px solid rgba(0,0,0,.05); }
+        .chart-header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+        .chart-title{ font-size:1.1rem; font-weight:600; color:#1f2937; }
+        .chart-content{ height:300px; position:relative; }
+
+        .vacancies-container{ display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:20px; margin-bottom:30px; }
+        .vacancy-card{ background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 4px 6px rgba(0,0,0,.05); display:flex; flex-direction:column; border:1px solid rgba(0,0,0,.05); }
+        .vacancy-header{ padding:1.5rem; display:flex; align-items:center; gap:15px; }
+        .vacancy-logo{ width:50px; height:50px; border-radius:8px; background:#f3f4f6; display:flex; align-items:center; justify-content:center; color:#6b7280; font-size:1.2rem; flex-shrink:0; }
+        .vacancy-info{ flex-grow:1; }
+        .vacancy-title{ font-size:1.1rem; font-weight:600; color:#1f2937; }
+        .vacancy-company{ color:#6b7280; font-size:.9rem; margin-top:3px; }
+        .vacancy-stats{ padding:1rem 1.5rem; display:flex; background:#f9fafb; border-top:1px solid #f3f4f6; }
+        .vacancy-stat{ flex:1; display:flex; flex-direction:column; align-items:center; }
+        .vacancy-stat-value{ font-size:1.1rem; font-weight:600; color:#1f2937; }
+        .vacancy-stat-label{ color:#6b7280; font-size:.8rem; margin-top:3px; }
+
+        .analytics-section{ display:grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap:30px; margin-bottom:30px; }
+        .list-section{ background:#fff; border-radius:12px; box-shadow:0 4px 6px rgba(0,0,0,.05); padding:1.5rem; border:1px solid rgba(0,0,0,.05); }
+        .list-header{ margin-bottom:1.5rem; }
+        .list-title{ font-size:1.1rem; font-weight:600; color:#1f2937; margin-bottom:5px; }
+        .list-subtitle{ color:#6b7280; font-size:.9rem; }
+        .list-content{ display:flex; flex-direction:column; gap:12px; }
+        .list-item{ display:flex; justify-content:space-between; align-items:center; padding:12px 15px; border-radius:8px; background:#f9fafb; }
+        .list-item-info{ display:flex; align-items:center; gap:12px; flex:1; }
+        .list-item-icon{ width:32px; height:32px; border-radius:6px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:.9rem; flex-shrink:0; }
+        .list-item-text{ display:flex; flex-direction:column; flex:1; }
+        .list-item-title{ font-size:.95rem; font-weight:500; color:#1f2937; }
+        .list-item-subtitle{ color:#6b7280; font-size:.8rem; margin-top:2px; }
+        .list-item-value{ font-size:1rem; font-weight:600; min-width:60px; text-align:right; }
+        .progress-bar{ height:6px; background:#e5e7eb; border-radius:3px; overflow:hidden; margin-top:6px; }
+        .progress-value{ height:100%; border-radius:3px; transition: width .3s ease; }
+
+        .empty-state{ text-align:center; padding:3rem 1rem; color:#6b7280; }
+        .empty-state i{ font-size:3rem; margin-bottom:1rem; opacity:.5; }
+        .empty-state p{ font-size:1rem; margin-bottom:.5rem; }
+        .empty-state small{ font-size:.9rem; }
+
+        .bg-blue{ background: linear-gradient(45deg, #3b82f6, #2563eb); }
+        .bg-purple{ background: linear-gradient(45deg, #8b5cf6, #7c3aed); }
+        .bg-green{ background: linear-gradient(45deg, #10b981, #059669); }
+        .bg-orange{ background: linear-gradient(45deg, #f59e0b, #d97706); }
+        .bg-red{ background: linear-gradient(45deg, #ef4444, #dc2626); }
+        .bg-indigo{ background: linear-gradient(45deg, #6366f1, #4f46e5); }
+        .bg-pink{ background: linear-gradient(45deg, #ec4899, #db2777); }
+        .bg-teal{ background: linear-gradient(45deg, #14b8a6, #0d9488); }
+
+        @media (max-width: 1200px){
+            .analytics-section{ grid-template-columns:1fr; }
+        }
+        @media (max-width: 992px){
+            .stats-container{ grid-template-columns: repeat(2, 1fr); }
+            .vacancies-container{ grid-template-columns:1fr; }
+        }
+        @media (max-width: 576px){
+            .stats-container{ grid-template-columns:1fr; }
+            .chart-header{ flex-direction:column; align-items:flex-start; gap:10px; }
+        }

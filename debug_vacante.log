@@ -1,0 +1,316 @@
+[2025-10-28 17:07:04] === INICIO PROCESAMIENTO VACANTE ===
+[2025-10-28 11:07:04] Tiene evaluación: si
+[2025-10-28 11:07:04] JSON evaluación: {"tipo":"personalizado","tipo_preguntas":"abiertas","titulo":"lol","descripcion":"jn","preguntas":[{"pregunta":"kjn","tipo":"abierta"}]}...
+[2025-10-28 11:07:04] Conexión a BD exitosa
+[2025-10-28 11:07:04] Empresa encontrada: ID=1, nombre=CME
+[2025-10-28 11:07:04] Transacción iniciada
+[2025-10-28 11:07:04] Procesando evaluación...
+[2025-10-28 11:07:04] JSON decodificado correctamente. Tipo: personalizado
+[2025-10-28 11:07:04] Creando evaluación personalizada...
+[2025-10-28 11:07:04] Título eval: lol, Tipo preguntas: abiertas
+[2025-10-28 11:07:04] ERROR EN TRANSACCIÓN: Cannot add or update a child row: a foreign key constraint fails (`u881824383_yopracticandoo`.`evaluaciones`, CONSTRAINT `evaluaciones_ibfk_2` FOREIGN KEY (`usuario_id`) REFERENCES `usuarios` (`id`) ON DELETE CASCADE)
+[2025-10-28 11:07:04] === FIN PROCESAMIENTO CON ERROR ===
+[2025-10-28 17:32:11] === INICIO PROCESAMIENTO VACANTE ===
+[2025-10-28 11:32:11] Tiene evaluación: si
+[2025-10-28 11:32:11] JSON evaluación: {"tipo":"personalizado","tipo_preguntas":"abiertas","titulo":"diles","descripcion":"que yo me se ","preguntas":[{"pregunta":"tus poses favoritas","tipo":"abierta"}]}...
+[2025-10-28 11:32:11] Conexión a BD exitosa
+[2025-10-28 11:32:11] Usuario ID de sesión (registro_usuarios): 4
+[2025-10-28 11:32:11] Empresa encontrada: ID=1, nombre=CME
+[2025-10-28 11:32:11] Transacción iniciada
+[2025-10-28 11:32:11] Procesando evaluación...
+[2025-10-28 11:32:11] JSON decodificado correctamente. Tipo: personalizado
+[2025-10-28 11:32:11] Creando evaluación personalizada...
+[2025-10-28 11:32:11] Título eval: diles, Tipo preguntas: abiertas
+[2025-10-28 11:32:11] Usando usuario_id: 4 (de registro_usuarios)
+[2025-10-28 11:32:11] Evaluación personalizada creada con ID: 10
+[2025-10-28 11:32:11] Insertando 1 preguntas
+[2025-10-28 11:32:11] Insertando pregunta 1: tus poses favoritas...
+[2025-10-28 11:32:11] Pregunta creada con ID: 14
+[2025-10-28 11:32:11] Evaluacion ID final antes de insertar vacante: 10
+[2025-10-28 11:32:11] Vacante creada con ID: 142
+[2025-10-28 11:32:11] Actualizando evaluación personalizada con vacante_id: 142
+[2025-10-28 11:32:11] Evaluación actualizada correctamente
+[2025-10-28 11:32:11] Transacción confirmada exitosamente
+[2025-10-28 11:32:11] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-04 19:49:27] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-04 13:49:27] Tiene evaluación: no
+[2025-11-04 13:49:27] JSON evaluación: ...
+[2025-11-04 13:49:27] Conexión a BD exitosa
+[2025-11-04 13:49:27] Usuario ID de sesión (registro_usuarios): 18686
+[2025-11-04 13:49:27] Empresa encontrada: ID=89, nombre=Foto Rosas
+[2025-11-04 13:49:27] Transacción iniciada
+[2025-11-04 13:49:27] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-04 13:49:27] Vacante creada con ID: 143
+[2025-11-04 13:49:27] Transacción confirmada exitosamente
+[2025-11-04 13:49:27] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-04 19:57:53] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-04 13:57:53] Tiene evaluación: no
+[2025-11-04 13:57:53] JSON evaluación: ...
+[2025-11-04 13:57:53] Conexión a BD exitosa
+[2025-11-04 13:57:53] Usuario ID de sesión (registro_usuarios): 18686
+[2025-11-04 13:57:53] Empresa encontrada: ID=89, nombre=Foto Rosas
+[2025-11-04 13:57:53] Transacción iniciada
+[2025-11-04 13:57:53] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-04 13:57:53] Vacante creada con ID: 144
+[2025-11-04 13:57:53] Transacción confirmada exitosamente
+[2025-11-04 13:57:53] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-04 20:03:38] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-04 14:03:38] Tiene evaluación: no
+[2025-11-04 14:03:38] JSON evaluación: ...
+[2025-11-04 14:03:38] Conexión a BD exitosa
+[2025-11-04 14:03:38] Usuario ID de sesión (registro_usuarios): 18686
+[2025-11-04 14:03:38] Empresa encontrada: ID=89, nombre=Foto Rosas
+[2025-11-04 14:03:38] Transacción iniciada
+[2025-11-04 14:03:38] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-04 14:03:38] Vacante creada con ID: 145
+[2025-11-04 14:03:38] Transacción confirmada exitosamente
+[2025-11-04 14:03:38] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-05 17:00:16] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-05 11:00:16] Tiene evaluación: no
+[2025-11-05 11:00:16] JSON evaluación: ...
+[05-Nov-2025 11:00:16 America/Mexico_City] PHP Warning:  Undefined variable $conexion in /home/u881824383/domains/yopracticando.com/public_html/manager-procesar-vacante.php on line 153
+[05-Nov-2025 11:00:16 America/Mexico_City] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/u881824383/domains/yopracticando.com/public_html/manager-procesar-vacante.php:153
+Stack trace:
+#0 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/manager-procesar-vacante.php on line 153
+[2025-11-05 18:31:04] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-05 12:31:04] Tiene evaluación: no
+[2025-11-05 12:31:04] JSON evaluación: ...
+[2025-11-05 12:31:04] Conexión a BD exitosa
+[2025-11-05 12:31:04] Usuario ID obtenido de empresa: 4
+[2025-11-05 12:31:04] Empresa encontrada: ID=1, nombre=CME
+[2025-11-05 12:31:04] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-05 12:31:04] Vacante creada con ID: 146
+[2025-11-05 12:31:04] Transacción confirmada exitosamente
+[2025-11-05 12:31:04] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-06 16:37:08] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-06 10:37:08] Tiene evaluación: no
+[2025-11-06 10:37:08] JSON evaluación: ...
+[2025-11-06 10:37:08] Conexión a BD exitosa
+[2025-11-06 10:37:08] Usuario ID obtenido de empresa: 4
+[2025-11-06 10:37:08] Empresa encontrada: ID=1, nombre=CME
+[2025-11-06 10:37:08] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-06 10:37:08] Vacante creada con ID: 147
+[2025-11-06 10:37:08] Transacción confirmada exitosamente
+[2025-11-06 10:37:08] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-10 03:56:33] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-09 21:56:33] Tiene evaluación: no
+[2025-11-09 21:56:33] JSON evaluación: ...
+[2025-11-09 21:56:33] Conexión a BD exitosa
+[2025-11-09 21:56:33] Usuario ID de sesión (registro_usuarios): 16834
+[2025-11-09 21:56:33] Empresa encontrada: ID=86, nombre=Mochibite
+[2025-11-09 21:56:33] Transacción iniciada
+[2025-11-09 21:56:33] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-09 21:56:33] Vacante creada con ID: 148
+[2025-11-09 21:56:33] Transacción confirmada exitosamente
+[2025-11-09 21:56:33] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-14 21:00:49] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-14 15:00:49] Tiene evaluación: no
+[2025-11-14 15:00:49] JSON evaluación: ...
+[2025-11-14 15:00:49] Conexión a BD exitosa
+[2025-11-14 15:00:49] Usuario ID de sesión (registro_usuarios): 18738
+[2025-11-14 15:00:49] Empresa encontrada: ID=91, nombre=CONSTY
+[2025-11-14 15:00:49] Transacción iniciada
+[2025-11-14 15:00:49] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-14 15:00:49] Vacante creada con ID: 149
+[2025-11-14 15:00:49] Transacción confirmada exitosamente
+[2025-11-14 15:00:49] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-19 17:18:34] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-19 11:18:34] Tiene evaluación: si
+[2025-11-19 11:18:34] JSON evaluación: {"tipo":"psicometrico","plantilla":true}...
+[2025-11-19 11:18:34] Conexión a BD exitosa
+[2025-11-19 11:18:34] Usuario ID de sesión (registro_usuarios): 18752
+[2025-11-19 11:18:34] Empresa encontrada: ID=92, nombre=Empresa-test
+[2025-11-19 11:18:34] Transacción iniciada
+[2025-11-19 11:18:34] Procesando evaluación...
+[2025-11-19 11:18:34] JSON decodificado correctamente. Tipo: psicometrico
+[2025-11-19 11:18:34] Buscando plantilla predefinida tipo: psicometrico
+[2025-11-19 11:18:34] Plantilla encontrada con ID: 3
+[2025-11-19 11:18:34] Evaluacion ID final antes de insertar vacante: 3
+[2025-11-19 11:18:34] Vacante creada con ID: 150
+[2025-11-19 11:18:34] Transacción confirmada exitosamente
+[2025-11-19 11:18:34] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-19 17:49:00] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-19 11:49:00] Tiene evaluación: si
+[2025-11-19 11:49:00] JSON evaluación: {"tipo":"psicometrico","plantilla":true}...
+[2025-11-19 11:49:00] Conexión a BD exitosa
+[2025-11-19 11:49:00] Usuario ID de sesión (registro_usuarios): 18752
+[2025-11-19 11:49:00] Empresa encontrada: ID=92, nombre=Empresa-test
+[2025-11-19 11:49:00] Transacción iniciada
+[2025-11-19 11:49:00] Procesando evaluación...
+[2025-11-19 11:49:00] JSON decodificado correctamente. Tipo: psicometrico
+[2025-11-19 11:49:00] Buscando plantilla predefinida tipo: psicometrico
+[2025-11-19 11:49:00] Plantilla encontrada con ID: 3
+[2025-11-19 11:49:00] Evaluacion ID final antes de insertar vacante: 3
+[2025-11-19 11:49:00] Vacante creada con ID: 151
+[2025-11-19 11:49:00] Transacción confirmada exitosamente
+[2025-11-19 11:49:00] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-19 18:15:41] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-19 12:15:41] Tiene evaluación: si
+[2025-11-19 12:15:41] JSON evaluación: {"tipo":"psicometrico","plantilla":true}...
+[2025-11-19 12:15:41] Conexión a BD exitosa
+[2025-11-19 12:15:41] Usuario ID de sesión (registro_usuarios): 18752
+[2025-11-19 12:15:41] Empresa encontrada: ID=92, nombre=Empresa-test
+[2025-11-19 12:15:41] Transacción iniciada
+[2025-11-19 12:15:41] Procesando evaluación...
+[2025-11-19 12:15:41] JSON decodificado correctamente. Tipo: psicometrico
+[2025-11-19 12:15:41] Buscando plantilla predefinida tipo: psicometrico
+[2025-11-19 12:15:41] Plantilla encontrada con ID: 3
+[2025-11-19 12:15:41] Evaluacion ID final antes de insertar vacante: 3
+[2025-11-19 12:15:41] Vacante creada con ID: 152
+[2025-11-19 12:15:41] Transacción confirmada exitosamente
+[2025-11-19 12:15:41] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-19 19:57:46] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-19 13:57:46] Tiene evaluación: si
+[2025-11-19 13:57:46] JSON evaluación: {"tipo":"psicometrico","plantilla":true}...
+[2025-11-19 13:57:46] Conexión a BD exitosa
+[2025-11-19 13:57:46] Usuario ID de sesión (registro_usuarios): 18752
+[2025-11-19 13:57:46] Empresa encontrada: ID=92, nombre=Empresa-test
+[2025-11-19 13:57:46] Transacción iniciada
+[2025-11-19 13:57:46] Procesando evaluación...
+[2025-11-19 13:57:46] JSON decodificado correctamente. Tipo: psicometrico
+[2025-11-19 13:57:46] Buscando plantilla predefinida tipo: psicometrico
+[2025-11-19 13:57:46] Plantilla encontrada con ID: 3
+[2025-11-19 13:57:46] Evaluacion ID final antes de insertar vacante: 3
+[2025-11-19 13:57:46] Vacante creada con ID: 153
+[2025-11-19 13:57:46] Transacción confirmada exitosamente
+[2025-11-19 13:57:46] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-19 21:15:03] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-19 15:15:03] Tiene evaluación: si
+[2025-11-19 15:15:03] JSON evaluación: {"tipo":"psicometrico","plantilla":true}...
+[2025-11-19 15:15:03] Conexión a BD exitosa
+[2025-11-19 15:15:03] Usuario ID de sesión (registro_usuarios): 18738
+[2025-11-19 15:15:03] Empresa encontrada: ID=91, nombre=CONSTY
+[2025-11-19 15:15:03] Transacción iniciada
+[2025-11-19 15:15:03] Procesando evaluación...
+[2025-11-19 15:15:03] JSON decodificado correctamente. Tipo: psicometrico
+[2025-11-19 15:15:03] Buscando plantilla predefinida tipo: psicometrico
+[2025-11-19 15:15:03] Plantilla encontrada con ID: 3
+[2025-11-19 15:15:03] Evaluacion ID final antes de insertar vacante: 3
+[2025-11-19 15:15:03] Vacante creada con ID: 154
+[2025-11-19 15:15:03] Transacción confirmada exitosamente
+[2025-11-19 15:15:03] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-20 16:24:20] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-20 10:24:20] Tiene evaluación: si
+[2025-11-20 10:24:20] JSON evaluación: {"tipo":"confianza","plantilla":true}...
+[2025-11-20 10:24:20] Conexión a BD exitosa
+[2025-11-20 10:24:20] Usuario ID de sesión (registro_usuarios): 18752
+[2025-11-20 10:24:20] Empresa encontrada: ID=92, nombre=Empresa-test
+[2025-11-20 10:24:20] Transacción iniciada
+[2025-11-20 10:24:20] Procesando evaluación...
+[2025-11-20 10:24:20] JSON decodificado correctamente. Tipo: confianza
+[2025-11-20 10:24:20] Buscando plantilla predefinida tipo: confianza
+[2025-11-20 10:24:20] Plantilla encontrada con ID: 2
+[2025-11-20 10:24:20] Evaluacion ID final antes de insertar vacante: 2
+[2025-11-20 10:24:20] Vacante creada con ID: 155
+[2025-11-20 10:24:20] Transacción confirmada exitosamente
+[2025-11-20 10:24:20] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-20 16:53:55] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-20 10:53:55] Tiene evaluación: si
+[2025-11-20 10:53:55] JSON evaluación: {"tipo":"personalizado","tipo_preguntas":"multiple","titulo":"Evaluación de evaluaciones","descripcion":"Esta es una descripción muy simple","preguntas":[{"pregunta":"¿Considera usted que es eficie...
+[2025-11-20 10:53:55] Conexión a BD exitosa
+[2025-11-20 10:53:55] Usuario ID de sesión (registro_usuarios): 18752
+[2025-11-20 10:53:55] Empresa encontrada: ID=92, nombre=Empresa-test
+[2025-11-20 10:53:55] Transacción iniciada
+[2025-11-20 10:53:55] Procesando evaluación...
+[2025-11-20 10:53:55] JSON decodificado correctamente. Tipo: personalizado
+[2025-11-20 10:53:55] Creando evaluación personalizada...
+[2025-11-20 10:53:55] Título eval: Evaluación de evaluaciones, Tipo preguntas: multiple
+[2025-11-20 10:53:55] Usando usuario_id: 18752 (de registro_usuarios)
+[2025-11-20 10:53:55] Evaluación personalizada creada con ID: 11
+[2025-11-20 10:53:55] Insertando 3 preguntas
+[2025-11-20 10:53:55] Insertando pregunta 1: ¿Considera usted que es eficiente para trabajar?...
+[2025-11-20 10:53:55] Pregunta creada con ID: 77
+[2025-11-20 10:53:55] Insertando 4 opciones para pregunta 77
+[2025-11-20 10:53:55] Opciones creadas para pregunta ID: 77
+[2025-11-20 10:53:55] Insertando pregunta 2: Ha trabajado con anterioridad...
+[2025-11-20 10:53:55] Pregunta creada con ID: 78
+[2025-11-20 10:53:55] Insertando 4 opciones para pregunta 78
+[2025-11-20 10:53:55] Opciones creadas para pregunta ID: 78
+[2025-11-20 10:53:55] Insertando pregunta 3: ¿Cuanto tiempo está dispuesto a quedarse aquí?...
+[2025-11-20 10:53:55] Pregunta creada con ID: 79
+[2025-11-20 10:53:55] Insertando 4 opciones para pregunta 79
+[2025-11-20 10:53:55] Opciones creadas para pregunta ID: 79
+[2025-11-20 10:53:55] Evaluacion ID final antes de insertar vacante: 11
+[2025-11-20 10:53:55] Vacante creada con ID: 156
+[2025-11-20 10:53:55] Actualizando evaluación personalizada con vacante_id: 156
+[2025-11-20 10:53:55] Evaluación actualizada correctamente
+[2025-11-20 10:53:55] Transacción confirmada exitosamente
+[2025-11-20 10:53:55] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-26 03:07:29] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-25 21:07:29] Tiene evaluación: no
+[2025-11-25 21:07:29] JSON evaluación: ...
+[2025-11-25 21:07:29] Conexión a BD exitosa
+[2025-11-25 21:07:29] Usuario ID de sesión (registro_usuarios): 18770
+[2025-11-25 21:07:29] Empresa encontrada: ID=93, nombre=Terrazahmo
+[2025-11-25 21:07:29] Transacción iniciada
+[2025-11-25 21:07:29] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-25 21:07:29] Vacante creada con ID: 157
+[2025-11-25 21:07:29] Transacción confirmada exitosamente
+[2025-11-25 21:07:29] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-26 20:16:58] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-26 14:16:58] Tiene evaluación: no
+[2025-11-26 14:16:58] JSON evaluación: ...
+[2025-11-26 14:16:58] Conexión a BD exitosa
+[2025-11-26 14:16:58] Usuario ID de sesión (registro_usuarios): 18770
+[2025-11-26 14:16:58] Empresa encontrada: ID=93, nombre=Terrazahmo
+[2025-11-26 14:16:58] Transacción iniciada
+[2025-11-26 14:16:58] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-26 14:16:58] Vacante creada con ID: 158
+[2025-11-26 14:16:58] Transacción confirmada exitosamente
+[2025-11-26 14:16:58] === FIN PROCESAMIENTO EXITOSO ===
+[2025-11-26 21:05:41] === INICIO PROCESAMIENTO VACANTE ===
+[2025-11-26 15:05:41] Tiene evaluación: no
+[2025-11-26 15:05:41] JSON evaluación: ...
+[2025-11-26 15:05:41] Conexión a BD exitosa
+[2025-11-26 15:05:41] Usuario ID de sesión (registro_usuarios): 18770
+[2025-11-26 15:05:41] Empresa encontrada: ID=93, nombre=Terrazahmo
+[2025-11-26 15:05:41] Transacción iniciada
+[2025-11-26 15:05:41] Evaluacion ID final antes de insertar vacante: NULL
+[2025-11-26 15:05:41] Vacante creada con ID: 159
+[2025-11-26 15:05:41] Transacción confirmada exitosamente
+[2025-11-26 15:05:41] === FIN PROCESAMIENTO EXITOSO ===
+[2025-12-02 22:46:19] === INICIO PROCESAMIENTO VACANTE ===
+[2025-12-02 16:46:19] Tiene evaluación: no
+[2025-12-02 16:46:19] JSON evaluación: ...
+[2025-12-02 16:46:19] Conexión a BD exitosa
+[2025-12-02 16:46:19] Usuario ID de sesión (registro_usuarios): 18774
+[2025-12-02 16:46:19] Empresa encontrada: ID=94, nombre=datdata
+[2025-12-02 16:46:19] Transacción iniciada
+[2025-12-02 16:46:19] Evaluacion ID final antes de insertar vacante: NULL
+[2025-12-02 16:46:19] Vacante creada con ID: 160
+[2025-12-02 16:46:19] Transacción confirmada exitosamente
+[2025-12-02 16:46:19] === FIN PROCESAMIENTO EXITOSO ===
+[2025-12-02 22:56:30] === INICIO PROCESAMIENTO VACANTE ===
+[2025-12-02 16:56:30] Tiene evaluación: no
+[2025-12-02 16:56:30] JSON evaluación: ...
+[2025-12-02 16:56:30] Conexión a BD exitosa
+[2025-12-02 16:56:30] Usuario ID de sesión (registro_usuarios): 18774
+[2025-12-02 16:56:30] Empresa encontrada: ID=94, nombre=datdata
+[2025-12-02 16:56:30] Transacción iniciada
+[2025-12-02 16:56:30] Evaluacion ID final antes de insertar vacante: NULL
+[2025-12-02 16:56:30] Vacante creada con ID: 161
+[2025-12-02 16:56:30] Transacción confirmada exitosamente
+[2025-12-02 16:56:30] === FIN PROCESAMIENTO EXITOSO ===
+[2025-12-05 20:38:04] === INICIO PROCESAMIENTO VACANTE ===
+[2025-12-05 14:38:04] Tiene evaluación: no
+[2025-12-05 14:38:04] JSON evaluación: ...
+[2025-12-05 14:38:04] Conexión a BD exitosa
+[2025-12-05 14:38:04] Usuario ID de sesión (registro_usuarios): 18789
+[2025-12-05 14:38:04] Empresa encontrada: ID=95, nombre=ASISTIAN
+[2025-12-05 14:38:04] Transacción iniciada
+[2025-12-05 14:38:04] Evaluacion ID final antes de insertar vacante: NULL
+[2025-12-05 14:38:04] Vacante creada con ID: 162
+[2025-12-05 14:38:04] Transacción confirmada exitosamente
+[2025-12-05 14:38:04] === FIN PROCESAMIENTO EXITOSO ===
+[2025-12-11 04:30:16] === INICIO PROCESAMIENTO VACANTE ===
+[2025-12-10 22:30:16] Tiene evaluación: no
+[2025-12-10 22:30:16] JSON evaluación: ...
+[2025-12-10 22:30:16] Conexión a BD exitosa
+[2025-12-10 22:30:16] Usuario ID de sesión (registro_usuarios): 18774
+[2025-12-10 22:30:16] Empresa encontrada: ID=94, nombre=datdata
+[2025-12-10 22:30:16] Transacción iniciada
+[2025-12-10 22:30:16] Evaluacion ID final antes de insertar vacante: NULL
+[2025-12-10 22:30:16] Vacante creada con ID: 163
+[2025-12-10 22:30:16] Transacción confirmada exitosamente
+[2025-12-10 22:30:16] === FIN PROCESAMIENTO EXITOSO ===

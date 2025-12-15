@@ -1,0 +1,425 @@
+/* ============================================
+   Estilos para página de Ajustes de Cuenta
+   Ruta: assets/css/common/ajustes.css
+   ============================================ */
+
+/* Estilos base unificados del dashboard */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f0f5ff;
+}
+
+.contenedor-principal {
+    position: absolute;
+    left: 70px; /* Base del sidebar colapsado */
+    right: 0;
+    transition: left 0.3s ease-in-out;
+    min-height: 100vh;
+    padding: 20px;
+    width: auto;
+    overflow-x: hidden;
+}
+
+.sidebar:hover + .contenedor-principal {
+    left: 250px;
+}
+
+.contenido {
+    max-width: 1000px; /* Ancho máximo de referencia */
+    margin: 0 auto;
+}
+
+/* Estilo del Header de la Sección */
+.header-seccion {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 20px 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.titulo {
+    color: #2563eb;
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+
+/* Estilos de las Tarjetas de Contenido */
+.section-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    color: #1a1a1a;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e0e7ff;
+}
+
+/* Estilos de Formulario */
+.formulario-grupos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 769px) {
+    .formulario-grupos {
+        grid-template-columns: 1fr 1fr;
+    }
+    .section-card {
+        padding: 40px;
+    }
+    .header-seccion {
+        padding: 30px 40px;
+    }
+}
+
+.grupo-formulario {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.input-password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: 1.5px solid #e0e7ff;
+    border-radius: 10px;
+    font-size: 14px;
+    background-color: #f8fafc;
+    color: #000000;
+    transition: all 0.3s ease;
+}
+
+input[type="password"]:focus,
+input[type="text"]:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+    background-color: #fff;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #6b7280;
+    transition: color 0.3s ease;
+    z-index: 10;
+}
+
+.toggle-password:hover {
+    color: #2563eb;
+}
+
+/* Botones */
+.botones {
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.boton-guardar {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.25s;
+    box-shadow: 0 4px 6px rgba(37, 99, 235, 0.3);
+}
+
+.boton-guardar:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(37, 99, 235, 0.4);
+}
+
+@media (min-width: 769px) {
+    .boton-guardar {
+        width: auto;
+        min-width: 180px;
+    }
+}
+
+/* Mensajes de alerta */
+.mensaje-alerta {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: slideDown 0.3s ease-out;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.mensaje-exito {
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 1.5px solid #6ee7b7;
+}
+
+.mensaje-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1.5px solid #fecaca;
+}
+
+/* Eliminar cuenta */
+.advertencia {
+    color: #991b1b;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #fef2f2;
+    border-radius: 10px;
+    border: 1.5px solid #fecaca;
+    line-height: 1.6;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.4s ease, max-height 0.4s ease;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.advertencia.visible {
+    display: block;
+    opacity: 1;
+    max-height: 200px;
+}
+
+.soporte-contacto {
+    background: #f0f9ff;
+    border: 1.5px solid #bae6fd;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.soporte-contacto i {
+    color: #0284c7;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.soporte-texto {
+    flex: 1;
+    min-width: 150px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.soporte-texto p {
+    margin: 0;
+    color: #0c4a6e;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.boton-whatsapp {
+    background: #25d366;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 0.2s;
+}
+
+.boton-whatsapp:hover {
+    background: #1fb855;
+}
+
+.boton-whatsapp i {
+    font-size: 1rem;
+    color: white;
+}
+
+.boton-eliminar {
+    width: 100%;
+    background: #dc2626;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 25px;
+}
+
+.boton-eliminar:hover {
+    background: #b91c1c;
+}
+
+.boton-eliminar:disabled {
+    background: #e5e7eb;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+@media (min-width: 769px) {
+    .boton-eliminar {
+        width: auto;
+        min-width: 180px;
+        margin-top: 25px;
+        margin-left: auto;
+    }
+    .soporte-contacto {
+        justify-content: space-between;
+        gap: 25px;
+    }
+    .soporte-texto {
+        flex-grow: 1;
+        justify-content: flex-start;
+    }
+    .soporte-contacto > i {
+        display: none;
+    }
+    .soporte-texto i {
+        display: none;
+    }
+}
+
+/* Console log */
+#console-log {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #f8fafc;
+    color: #1f2937;
+    font-size: 0.9rem;
+    border: 1px solid #e0e7ff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.console-animation {
+    animation: slideIn 0.5s ease-in-out;
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.loader {
+    border: 4px solid #e0e7ff;
+    border-top: 4px solid #2563eb;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    animation: spin 1s linear infinite;
+    margin: 0;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.console-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.console-content p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #1f2937;
+}
+
+/* Media Queries móvil */
+@media (max-width: 768px) {
+    .contenedor-principal {
+        left: 0 !important;
+        padding: 15px 10px;
+        width: 100%;
+        padding-top: 80px; /* Espacio para userbar */
+    }
+    .soporte-texto i {
+        display: inline;
+        color: #0284c7;
+        font-size: 1.2rem;
+        margin-right: 5px;
+    }
+    .soporte-contacto > i {
+        display: none;
+    }
+}

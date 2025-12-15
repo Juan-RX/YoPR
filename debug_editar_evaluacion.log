@@ -1,0 +1,39 @@
+[2025-10-29 15:40:37] === INICIO PROCESAMIENTO EDITAR EVALUACIÓN ===
+[2025-10-29 15:40:37] Evaluación ID: 10
+[2025-10-29 15:40:37] Título: diles
+[2025-10-29 15:40:37] Tipo: personalizado
+[2025-10-29 15:40:37] Empresa ID: 1
+[2025-10-29 15:40:37] Transacción iniciada
+[2025-10-29 15:40:37] Evaluación actualizada correctamente
+[2025-10-29 15:40:37] Actualizando 1 preguntas existentes
+[2025-10-29 15:40:37] Pregunta 14 actualizada
+[2025-10-29 15:40:37] Insertando 1 preguntas nuevas
+[2025-10-29 15:40:37] Nueva pregunta creada con ID: 15
+[2025-10-29 15:40:37] Transacción confirmada exitosamente
+[2025-10-29 15:40:37] === FIN PROCESAMIENTO EXITOSO ===
+[2025-10-29 15:40:50] === INICIO PROCESAMIENTO EDITAR EVALUACIÓN ===
+[2025-10-29 15:40:50] Evaluación ID: 10
+[2025-10-29 15:40:50] Título: diles
+[2025-10-29 15:40:50] Tipo: personalizado
+[2025-10-29 15:40:50] Empresa ID: 1
+[2025-10-29 15:40:50] Transacción iniciada
+[2025-10-29 15:40:50] Evaluación actualizada correctamente
+[2025-10-29 15:40:50] Eliminando 1 preguntas
+[2025-10-29 15:40:50] Pregunta 14 eliminada
+[2025-10-29 15:40:50] Actualizando 1 preguntas existentes
+[2025-10-29 15:40:50] Pregunta 14 actualizada
+[2025-10-29 15:40:50] Transacción confirmada exitosamente
+[2025-10-29 15:40:50] === FIN PROCESAMIENTO EXITOSO ===
+[2025-10-29 15:40:58] === INICIO PROCESAMIENTO EDITAR EVALUACIÓN ===
+[2025-10-29 15:40:58] Evaluación ID: 10
+[2025-10-29 15:40:58] Título: diles
+[2025-10-29 15:40:58] Tipo: personalizado
+[2025-10-29 15:40:58] Empresa ID: 1
+[2025-10-29 15:40:58] Transacción iniciada
+[2025-10-29 15:40:58] Evaluación actualizada correctamente
+[2025-10-29 15:40:58] Actualizando 1 preguntas existentes
+[2025-10-29 15:40:58] Pregunta 15 actualizada
+[2025-10-29 15:40:58] Insertando 1 preguntas nuevas
+[2025-10-29 15:40:58] Nueva pregunta creada con ID: 16
+[2025-10-29 15:40:58] Transacción confirmada exitosamente
+[2025-10-29 15:40:58] === FIN PROCESAMIENTO EXITOSO ===

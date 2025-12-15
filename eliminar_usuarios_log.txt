@@ -1,0 +1,416 @@
+[22-May-2025 21:46:06 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-22 21:46:06 ===
+[22-May-2025 21:46:06 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[22-May-2025 21:46:06 UTC] Eliminados 266 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[22-May-2025 21:46:06 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[22-May-2025 21:46:06 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[22-May-2025 21:46:06 UTC] Eliminación completada exitosamente.
+[22-May-2025 21:46:06 UTC] === Prueba finalizada: 2025-05-22 21:46:06 ===
+
+[22-May-2025 22:08:17 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-22 22:08:17 ===
+[22-May-2025 22:08:17 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[22-May-2025 22:08:17 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[22-May-2025 22:08:17 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[22-May-2025 22:08:17 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[22-May-2025 22:08:17 UTC] Eliminación completada exitosamente.
+[22-May-2025 22:08:17 UTC] === Prueba finalizada: 2025-05-22 22:08:17 ===
+
+[22-May-2025 22:12:30 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-22 22:12:30 ===
+[22-May-2025 22:12:30 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[22-May-2025 22:12:30 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[22-May-2025 22:12:30 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[22-May-2025 22:12:30 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[22-May-2025 22:12:30 UTC] Eliminación completada exitosamente.
+[22-May-2025 22:12:30 UTC] === Prueba finalizada: 2025-05-22 22:12:30 ===
+
+[22-May-2025 22:44:44 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-22 22:44:44 ===
+[22-May-2025 22:44:44 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[22-May-2025 22:44:44 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[22-May-2025 22:44:44 UTC] Eliminados 1 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[22-May-2025 22:44:44 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[22-May-2025 22:44:44 UTC] Eliminación completada exitosamente.
+[22-May-2025 22:44:44 UTC] === Prueba finalizada: 2025-05-22 22:44:44 ===
+
+[23-May-2025 00:38:52 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-23 00:38:52 ===
+[23-May-2025 00:38:52 UTC] Eliminados 2 registros de registro_temporal (más de 5 minutos).
+[23-May-2025 00:38:52 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[23-May-2025 00:38:52 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[23-May-2025 00:38:52 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[23-May-2025 00:38:52 UTC] Eliminación completada exitosamente.
+[23-May-2025 00:38:52 UTC] === Prueba finalizada: 2025-05-23 00:38:52 ===
+
+[23-May-2025 08:12:35 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-23 08:12:35 ===
+[23-May-2025 08:12:35 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[23-May-2025 08:12:35 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[23-May-2025 08:12:35 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[23-May-2025 08:12:35 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[23-May-2025 08:12:35 UTC] Eliminación completada exitosamente.
+[23-May-2025 08:12:35 UTC] === Prueba finalizada: 2025-05-23 08:12:35 ===
+
+[23-May-2025 11:31:48 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-23 11:31:48 ===
+[23-May-2025 11:31:48 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[23-May-2025 11:31:48 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[23-May-2025 11:31:48 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[23-May-2025 11:31:48 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[23-May-2025 11:31:48 UTC] Eliminación completada exitosamente.
+[23-May-2025 11:31:48 UTC] === Prueba finalizada: 2025-05-23 11:31:48 ===
+
+[23-May-2025 17:35:21 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-23 17:35:21 ===
+[23-May-2025 17:35:21 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[23-May-2025 17:35:21 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[23-May-2025 17:35:21 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[23-May-2025 17:35:21 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[23-May-2025 17:35:21 UTC] Eliminación completada exitosamente.
+[23-May-2025 17:35:21 UTC] === Prueba finalizada: 2025-05-23 17:35:21 ===
+
+[23-May-2025 17:46:23 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-23 17:46:23 ===
+[23-May-2025 17:46:23 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[23-May-2025 17:46:23 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[23-May-2025 17:46:23 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[23-May-2025 17:46:23 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[23-May-2025 17:46:23 UTC] Eliminación completada exitosamente.
+[23-May-2025 17:46:23 UTC] === Prueba finalizada: 2025-05-23 17:46:23 ===
+
+[23-May-2025 18:36:21 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-23 18:36:21 ===
+[23-May-2025 18:36:21 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[23-May-2025 18:36:21 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[23-May-2025 18:36:21 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[23-May-2025 18:36:21 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[23-May-2025 18:36:21 UTC] Eliminación completada exitosamente.
+[23-May-2025 18:36:21 UTC] === Prueba finalizada: 2025-05-23 18:36:21 ===
+
+[27-May-2025 21:16:36 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 21:16:36 ===
+[27-May-2025 21:16:36 UTC] Eliminados 51 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 21:16:36 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 21:16:36 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 21:16:36 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 21:16:36 UTC] Eliminación completada exitosamente.
+[27-May-2025 21:16:36 UTC] === Prueba finalizada: 2025-05-27 21:16:36 ===
+
+[27-May-2025 21:43:27 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 21:43:27 ===
+[27-May-2025 21:43:27 UTC] Eliminados 2 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 21:43:27 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 21:43:27 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 21:43:27 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 21:43:27 UTC] Eliminación completada exitosamente.
+[27-May-2025 21:43:27 UTC] === Prueba finalizada: 2025-05-27 21:43:27 ===
+
+[27-May-2025 21:50:46 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 21:50:46 ===
+[27-May-2025 21:50:46 UTC] Eliminados 2 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 21:50:46 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 21:50:46 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 21:50:46 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 21:50:46 UTC] Eliminación completada exitosamente.
+[27-May-2025 21:50:46 UTC] === Prueba finalizada: 2025-05-27 21:50:46 ===
+
+[27-May-2025 21:54:12 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 21:54:12 ===
+[27-May-2025 21:54:12 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 21:54:12 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 21:54:12 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 21:54:12 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 21:54:12 UTC] Eliminación completada exitosamente.
+[27-May-2025 21:54:12 UTC] === Prueba finalizada: 2025-05-27 21:54:12 ===
+
+[27-May-2025 21:58:01 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 21:58:01 ===
+[27-May-2025 21:58:01 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 21:58:01 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 21:58:01 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 21:58:01 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 21:58:01 UTC] Eliminación completada exitosamente.
+[27-May-2025 21:58:01 UTC] === Prueba finalizada: 2025-05-27 21:58:01 ===
+
+[27-May-2025 22:30:17 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 22:30:17 ===
+[27-May-2025 22:30:17 UTC] Eliminados 2 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 22:30:17 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 22:30:17 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 22:30:17 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 22:30:17 UTC] Eliminación completada exitosamente.
+[27-May-2025 22:30:17 UTC] === Prueba finalizada: 2025-05-27 22:30:17 ===
+
+[27-May-2025 22:42:34 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 22:42:34 ===
+[27-May-2025 22:42:34 UTC] Eliminados 2 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 22:42:34 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 22:42:34 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 22:42:34 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 22:42:34 UTC] Eliminación completada exitosamente.
+[27-May-2025 22:42:34 UTC] === Prueba finalizada: 2025-05-27 22:42:34 ===
+
+[27-May-2025 23:04:21 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-05-27 23:04:21 ===
+[27-May-2025 23:04:21 UTC] Eliminados 3 registros de registro_temporal (más de 5 minutos).
+[27-May-2025 23:04:21 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-May-2025 23:04:21 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-May-2025 23:04:21 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-May-2025 23:04:21 UTC] Eliminación completada exitosamente.
+[27-May-2025 23:04:21 UTC] === Prueba finalizada: 2025-05-27 23:04:21 ===
+
+[03-Jun-2025 21:42:31 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-06-03 21:42:31 ===
+[03-Jun-2025 21:42:31 UTC] Eliminados 200 registros de registro_temporal (más de 5 minutos).
+[03-Jun-2025 21:42:31 UTC] Eliminados 7 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[03-Jun-2025 21:42:31 UTC] Eliminados 7 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[03-Jun-2025 21:42:31 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[03-Jun-2025 21:42:31 UTC] Eliminación completada exitosamente.
+[03-Jun-2025 21:42:31 UTC] === Prueba finalizada: 2025-06-03 21:42:31 ===
+
+[17-Jun-2025 01:38:24 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-06-17 01:38:24 ===
+[17-Jun-2025 01:38:24 UTC] Eliminados 19 registros de registro_temporal (más de 5 minutos).
+[17-Jun-2025 01:38:24 UTC] Eliminados 1 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[17-Jun-2025 01:38:24 UTC] Eliminados 1 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[17-Jun-2025 01:38:24 UTC] Eliminados 11 tokens huérfanos de verificacion_cuenta.
+[17-Jun-2025 01:38:24 UTC] Eliminación completada exitosamente.
+[17-Jun-2025 01:38:24 UTC] === Prueba finalizada: 2025-06-17 01:38:24 ===
+
+[17-Jun-2025 21:15:06 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-06-17 21:15:06 ===
+[17-Jun-2025 21:15:06 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[17-Jun-2025 21:15:06 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[17-Jun-2025 21:15:06 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[17-Jun-2025 21:15:06 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[17-Jun-2025 21:15:06 UTC] Eliminación completada exitosamente.
+[17-Jun-2025 21:15:06 UTC] === Prueba finalizada: 2025-06-17 21:15:06 ===
+
+[17-Jun-2025 21:54:40 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-06-17 21:54:40 ===
+[17-Jun-2025 21:54:40 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[17-Jun-2025 21:54:40 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[17-Jun-2025 21:54:40 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[17-Jun-2025 21:54:40 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[17-Jun-2025 21:54:40 UTC] Eliminación completada exitosamente.
+[17-Jun-2025 21:54:40 UTC] === Prueba finalizada: 2025-06-17 21:54:40 ===
+
+[02-Jul-2025 17:41:19 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-02 17:41:19 ===
+[02-Jul-2025 17:41:19 UTC] Eliminados 11 registros de registro_temporal (más de 5 minutos).
+[02-Jul-2025 17:41:19 UTC] Eliminados 2 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[02-Jul-2025 17:41:19 UTC] Eliminados 5 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[02-Jul-2025 17:41:19 UTC] Eliminados 15 tokens huérfanos de verificacion_cuenta.
+[02-Jul-2025 17:41:19 UTC] Eliminación completada exitosamente.
+[02-Jul-2025 17:41:19 UTC] === Prueba finalizada: 2025-07-02 17:41:19 ===
+
+[02-Jul-2025 17:56:56 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-02 17:56:56 ===
+[02-Jul-2025 17:56:56 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[02-Jul-2025 17:56:56 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[02-Jul-2025 17:56:56 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[02-Jul-2025 17:56:56 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[02-Jul-2025 17:56:56 UTC] Eliminación completada exitosamente.
+[02-Jul-2025 17:56:56 UTC] === Prueba finalizada: 2025-07-02 17:56:56 ===
+
+[02-Jul-2025 18:03:45 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-02 18:03:45 ===
+[02-Jul-2025 18:03:45 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[02-Jul-2025 18:03:45 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[02-Jul-2025 18:03:45 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[02-Jul-2025 18:03:45 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[02-Jul-2025 18:03:45 UTC] Eliminación completada exitosamente.
+[02-Jul-2025 18:03:45 UTC] === Prueba finalizada: 2025-07-02 18:03:45 ===
+
+[02-Jul-2025 18:10:27 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-02 18:10:27 ===
+[02-Jul-2025 18:10:27 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[02-Jul-2025 18:10:27 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[02-Jul-2025 18:10:27 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[02-Jul-2025 18:10:27 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[02-Jul-2025 18:10:27 UTC] Eliminación completada exitosamente.
+[02-Jul-2025 18:10:27 UTC] === Prueba finalizada: 2025-07-02 18:10:27 ===
+
+[02-Jul-2025 18:17:48 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-02 18:17:48 ===
+[02-Jul-2025 18:17:48 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[02-Jul-2025 18:17:48 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[02-Jul-2025 18:17:48 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[02-Jul-2025 18:17:48 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[02-Jul-2025 18:17:48 UTC] Eliminación completada exitosamente.
+[02-Jul-2025 18:17:48 UTC] === Prueba finalizada: 2025-07-02 18:17:48 ===
+
+[02-Jul-2025 18:22:35 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-02 18:22:35 ===
+[02-Jul-2025 18:22:35 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[02-Jul-2025 18:22:35 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[02-Jul-2025 18:22:35 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[02-Jul-2025 18:22:35 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[02-Jul-2025 18:22:35 UTC] Eliminación completada exitosamente.
+[02-Jul-2025 18:22:35 UTC] === Prueba finalizada: 2025-07-02 18:22:35 ===
+
+[25-Jul-2025 18:06:17 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-25 18:06:17 ===
+[25-Jul-2025 18:06:17 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[25-Jul-2025 18:06:17 UTC] Eliminados 1 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[25-Jul-2025 18:06:17 UTC] Eliminados 1 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[25-Jul-2025 18:06:17 UTC] Eliminados 2 tokens huérfanos de verificacion_cuenta.
+[25-Jul-2025 18:06:17 UTC] Eliminación completada exitosamente.
+[25-Jul-2025 18:06:17 UTC] === Prueba finalizada: 2025-07-25 18:06:17 ===
+
+[25-Jul-2025 18:38:50 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-25 18:38:50 ===
+[25-Jul-2025 18:38:50 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[25-Jul-2025 18:38:50 UTC] Eliminados 1 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[25-Jul-2025 18:38:50 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[25-Jul-2025 18:38:50 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[25-Jul-2025 18:38:50 UTC] Eliminación completada exitosamente.
+[25-Jul-2025 18:38:50 UTC] === Prueba finalizada: 2025-07-25 18:38:50 ===
+
+[25-Jul-2025 18:45:19 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-25 18:45:19 ===
+[25-Jul-2025 18:45:19 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[25-Jul-2025 18:45:19 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[25-Jul-2025 18:45:19 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[25-Jul-2025 18:45:19 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[25-Jul-2025 18:45:19 UTC] Eliminación completada exitosamente.
+[25-Jul-2025 18:45:19 UTC] === Prueba finalizada: 2025-07-25 18:45:19 ===
+
+[25-Jul-2025 19:15:59 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-25 19:15:59 ===
+[25-Jul-2025 19:15:59 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[25-Jul-2025 19:15:59 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[25-Jul-2025 19:15:59 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[25-Jul-2025 19:15:59 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[25-Jul-2025 19:15:59 UTC] Eliminación completada exitosamente.
+[25-Jul-2025 19:15:59 UTC] === Prueba finalizada: 2025-07-25 19:15:59 ===
+
+[25-Jul-2025 19:21:20 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-25 19:21:20 ===
+[25-Jul-2025 19:21:20 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[25-Jul-2025 19:21:20 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[25-Jul-2025 19:21:20 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[25-Jul-2025 19:21:20 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[25-Jul-2025 19:21:20 UTC] Eliminación completada exitosamente.
+[25-Jul-2025 19:21:20 UTC] === Prueba finalizada: 2025-07-25 19:21:20 ===
+
+[27-Jul-2025 00:51:05 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-27 00:51:05 ===
+[27-Jul-2025 00:51:05 UTC] Eliminados 432 registros de registro_temporal (más de 5 minutos).
+[27-Jul-2025 00:51:05 UTC] Eliminados 1 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[27-Jul-2025 00:51:05 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[27-Jul-2025 00:51:05 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[27-Jul-2025 00:51:05 UTC] Eliminación completada exitosamente.
+[27-Jul-2025 00:51:05 UTC] === Prueba finalizada: 2025-07-27 00:51:05 ===
+
+[29-Jul-2025 20:00:02 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 20:00:02 ===
+[29-Jul-2025 20:00:02 UTC] Eliminados 4875 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 20:00:02 UTC] Eliminados 1 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 20:00:02 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 20:00:02 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 20:00:02 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 20:00:02 UTC] === Prueba finalizada: 2025-07-29 20:00:02 ===
+
+[29-Jul-2025 20:35:53 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 20:35:53 ===
+[29-Jul-2025 20:35:53 UTC] Eliminados 37 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 20:35:53 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 20:35:53 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 20:35:53 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 20:35:53 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 20:35:53 UTC] === Prueba finalizada: 2025-07-29 20:35:53 ===
+
+[29-Jul-2025 20:51:03 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 20:51:03 ===
+[29-Jul-2025 20:51:03 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 20:51:03 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 20:51:03 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 20:51:03 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 20:51:03 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 20:51:03 UTC] === Prueba finalizada: 2025-07-29 20:51:03 ===
+
+[29-Jul-2025 21:19:28 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 21:19:28 ===
+[29-Jul-2025 21:19:28 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 21:19:28 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 21:19:28 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 21:19:28 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 21:19:28 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 21:19:28 UTC] === Prueba finalizada: 2025-07-29 21:19:28 ===
+
+[29-Jul-2025 21:42:09 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 21:42:09 ===
+[29-Jul-2025 21:42:09 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 21:42:09 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 21:42:09 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 21:42:09 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 21:42:09 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 21:42:09 UTC] === Prueba finalizada: 2025-07-29 21:42:09 ===
+
+[29-Jul-2025 21:53:26 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 21:53:26 ===
+[29-Jul-2025 21:53:26 UTC] Eliminados 2 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 21:53:26 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 21:53:26 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 21:53:26 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 21:53:26 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 21:53:26 UTC] === Prueba finalizada: 2025-07-29 21:53:26 ===
+
+[29-Jul-2025 22:01:33 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 22:01:33 ===
+[29-Jul-2025 22:01:33 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 22:01:33 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 22:01:33 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 22:01:33 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 22:01:33 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 22:01:33 UTC] === Prueba finalizada: 2025-07-29 22:01:33 ===
+
+[29-Jul-2025 22:13:54 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-29 22:13:54 ===
+[29-Jul-2025 22:13:54 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[29-Jul-2025 22:13:54 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[29-Jul-2025 22:13:54 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[29-Jul-2025 22:13:54 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[29-Jul-2025 22:13:54 UTC] Eliminación completada exitosamente.
+[29-Jul-2025 22:13:54 UTC] === Prueba finalizada: 2025-07-29 22:13:54 ===
+
+[30-Jul-2025 04:23:37 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-07-30 04:23:37 ===
+[30-Jul-2025 04:23:37 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[30-Jul-2025 04:23:37 UTC] Eliminados 1 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[30-Jul-2025 04:23:37 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[30-Jul-2025 04:23:37 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[30-Jul-2025 04:23:37 UTC] Eliminación completada exitosamente.
+[30-Jul-2025 04:23:37 UTC] === Prueba finalizada: 2025-07-30 04:23:37 ===
+
+[10-Aug-2025 10:36:25 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-10 10:36:25 ===
+[10-Aug-2025 10:36:25 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[10-Aug-2025 10:36:25 UTC] Eliminados 3 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[10-Aug-2025 10:36:25 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[10-Aug-2025 10:36:25 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[10-Aug-2025 10:36:25 UTC] Eliminación completada exitosamente.
+[10-Aug-2025 10:36:25 UTC] === Prueba finalizada: 2025-08-10 10:36:25 ===
+
+[10-Aug-2025 10:36:45 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-10 10:36:45 ===
+[10-Aug-2025 10:36:45 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[10-Aug-2025 10:36:45 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[10-Aug-2025 10:36:45 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[10-Aug-2025 10:36:45 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[10-Aug-2025 10:36:45 UTC] Eliminación completada exitosamente.
+[10-Aug-2025 10:36:45 UTC] === Prueba finalizada: 2025-08-10 10:36:45 ===
+
+[10-Aug-2025 14:00:05 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-10 14:00:05 ===
+[10-Aug-2025 14:00:05 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[10-Aug-2025 14:00:05 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[10-Aug-2025 14:00:05 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[10-Aug-2025 14:00:05 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[10-Aug-2025 14:00:05 UTC] Eliminación completada exitosamente.
+[10-Aug-2025 14:00:05 UTC] === Prueba finalizada: 2025-08-10 14:00:05 ===
+
+[14-Aug-2025 20:36:06 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-14 20:36:06 ===
+[14-Aug-2025 20:36:06 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[14-Aug-2025 20:36:06 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[14-Aug-2025 20:36:06 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[14-Aug-2025 20:36:06 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[14-Aug-2025 20:36:06 UTC] Eliminación completada exitosamente.
+[14-Aug-2025 20:36:06 UTC] === Prueba finalizada: 2025-08-14 20:36:06 ===
+
+[14-Aug-2025 21:14:18 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-14 21:14:18 ===
+[14-Aug-2025 21:14:18 UTC] Eliminados 1 registros de registro_temporal (más de 5 minutos).
+[14-Aug-2025 21:14:18 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[14-Aug-2025 21:14:18 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[14-Aug-2025 21:14:18 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[14-Aug-2025 21:14:18 UTC] Eliminación completada exitosamente.
+[14-Aug-2025 21:14:18 UTC] === Prueba finalizada: 2025-08-14 21:14:18 ===
+
+[14-Aug-2025 21:14:27 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-14 21:14:27 ===
+[14-Aug-2025 21:14:27 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[14-Aug-2025 21:14:27 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[14-Aug-2025 21:14:27 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[14-Aug-2025 21:14:27 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[14-Aug-2025 21:14:27 UTC] Eliminación completada exitosamente.
+[14-Aug-2025 21:14:27 UTC] === Prueba finalizada: 2025-08-14 21:14:27 ===
+
+[14-Aug-2025 21:14:31 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-14 21:14:31 ===
+[14-Aug-2025 21:14:31 UTC] Eliminados 0 registros de registro_temporal (más de 5 minutos).
+[14-Aug-2025 21:14:31 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[14-Aug-2025 21:14:31 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[14-Aug-2025 21:14:31 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[14-Aug-2025 21:14:31 UTC] Eliminación completada exitosamente.
+[14-Aug-2025 21:14:31 UTC] === Prueba finalizada: 2025-08-14 21:14:31 ===
+
+[14-Aug-2025 23:35:31 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-08-14 23:35:31 ===
+[14-Aug-2025 23:35:31 UTC] Eliminados 13 registros de registro_temporal (más de 5 minutos).
+[14-Aug-2025 23:35:31 UTC] Eliminados 0 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[14-Aug-2025 23:35:31 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[14-Aug-2025 23:35:31 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[14-Aug-2025 23:35:31 UTC] Eliminación completada exitosamente.
+[14-Aug-2025 23:35:31 UTC] === Prueba finalizada: 2025-08-14 23:35:31 ===
+
+[08-Oct-2025 22:20:00 UTC] === Iniciando prueba de eliminación de usuarios no verificados: 2025-10-08 22:20:00 ===
+[08-Oct-2025 22:20:00 UTC] Eliminados 7 registros de registro_temporal (más de 5 minutos).
+[08-Oct-2025 22:20:00 UTC] Eliminados 11 usuarios no verificados de registro_usuarios (más de 5 minutos).
+[08-Oct-2025 22:20:00 UTC] Eliminados 0 tokens expirados de verificacion_cuenta (más de 5 minutos).
+[08-Oct-2025 22:20:00 UTC] Eliminados 0 tokens huérfanos de verificacion_cuenta.
+[08-Oct-2025 22:20:00 UTC] Eliminación completada exitosamente.
+[08-Oct-2025 22:20:00 UTC] === Prueba finalizada: 2025-10-08 22:20:00 ===
+

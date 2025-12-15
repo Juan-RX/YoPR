@@ -1,0 +1,87 @@
+# ====== Mantener tu auto_prepend_file para el guard ======
+<IfModule lsapi_module>
+  php_value auto_prepend_file "/home/u881824383/domains/yopracticando.com/public_html/auth_guard.php"
+</IfModule>
+<IfModule mod_php.c>
+  php_value auto_prepend_file "/home/u881824383/domains/yopracticando.com/public_html/auth_guard.php"
+</IfModule>
+
+# Evitar que MultiViews interfiera con las rutas "limpias"
+<IfModule mod_negotiation.c>
+  Options -MultiViews
+</IfModule>
+
+# ====== Reescrituras ======
+RewriteEngine On
+RewriteCond %{REQUEST_URI} =/
+RewriteRule ^$ /Principal [R=301,L]
+RewriteRule ^index/?$ /Principal [R=301,L]
+RewriteRule ^index\.php$ /Principal [R=301,L]
+
+# Servir /Principal desde index.php (reescritura interna)
+RewriteRule ^Principal/?$ index.php [L,QSA]
+
+# CAMBIAR NOMBRE DE PÁGINA
+# Nivel Interno
+RewriteRule ^mi-empresa/?$ /Mi-Empresa [R=301,L] 
+# Nivel Externo
+RewriteRule ^Mi-Empresa/?$ mi-empresa.php [L,QSA]
+
+
+
+RewriteRule ^vacantes/?$ /Vacantes [R=301, L]
+
+RewriteRule ^Vacantes/?$ vacantes.php [L,QSA]
+
+RewriteRule ^listado_empresas/?$ /Listado_Empresas [R=301, L]
+
+RewriteRule ^Listado_Empresas/?$ listado_empresas.php [L,QSA]
+
+# ===== Reglas canónicas (minúsculas, sin acentos) =====
+# /perfil  -> perfil.php
+RewriteRule ^Mi-Perfil/?$ perfil.php [L,QSA]
+
+# /registro -> registro.php
+RewriteRule ^registro/?$ registro.php [L,QSA]
+
+# /iniciar_sesion -> iniciar_sesion.php
+RewriteRule ^iniciar_sesion/?$ iniciar_sesion.php [L,QSA]
+
+# ===== Redirecciones 301 para deshacer las URLs antiguas =====
+# /Perfil           -> /perfil
+RewriteRule ^Perfil/?$ /perfil [R=301,L]
+
+# /Registro         -> /registro
+RewriteRule ^Registro/?$ /registro [R=301,L]
+
+# /Iniciar_Sesión   -> /iniciar_sesion
+RewriteRule ^Iniciar_Sesión/?$ /iniciar_sesion [R=301,L]
+
+
+# 1) 301 de /x.php -> /x SOLO EN GET
+#    (excluir solo endpoints típicos de POST/AJAX/webhooks)
+RewriteCond %{REQUEST_METHOD} =GET
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteCond %1 !^(procesar_.*|enviar_mensaje|actualizar_sesion|check_user_type|acciones_conversacion|gestionar_favorito|actualizar_estado_(vacante|postulacion)|check-connection|enviar_correo|api/.*|ajax/.*|webhook_.*)$ [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# 1.1) Canonicalizar guion medio -> guion bajo para el login (si alguien pide /iniciar-sesion)
+RewriteRule ^iniciar-sesion/?$ /iniciar_sesion [R=301,L]
+
+# 2) No tocar archivos/directorios reales (css, js, imágenes, etc.)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# 3) URL bonita -> archivo .php (interna; funciona en GET y POST)
+#    (Deja esta después de la regla específica de /Principal)
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L,QSA]
+
+# ====== Endurecimiento básico (opcional) ======
+RedirectMatch 403 ^/(vendor/|composer\.(json|lock)|\.env)
+<FilesMatch "^(config|functions|check-connection)\.php$">
+  Require all denied
+</FilesMatch>
+
+ErrorDocument 404 /404

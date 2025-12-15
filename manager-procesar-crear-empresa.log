@@ -1,0 +1,54 @@
+[2025-11-04 19:01:25] [INFO] === INICIO DE PROCESAMIENTO DE EMPRESA ===
+[2025-11-04 19:01:25] [INFO] Manager ID: 1
+[2025-11-04 19:01:25] [INFO] Email: juanmika@gmail.com
+[2025-11-04 19:01:25] [INFO] Teléfono: +52 1234567890
+[2025-11-04 19:01:25] [INFO] Nombre empresa: saladitas
+[2025-11-04 19:01:25] [INFO] Categoría: Ventas y Comercio
+[2025-11-04 19:01:25] [INFO] Tamaño: Pequeña
+[2025-11-04 19:01:25] [INFO] Conectando a base de datos...
+[2025-11-04 19:01:25] [INFO] ✓ Conexión exitosa
+[2025-11-04 19:01:25] [INFO] Verificando existencia de email...
+[2025-11-04 19:01:25] [INFO] ✓ Email disponible
+[2025-11-04 19:01:25] [INFO] Encriptando contraseña...
+[2025-11-04 19:01:25] [INFO] ✓ Contraseña encriptada
+[2025-11-04 19:01:25] [INFO] === INICIANDO TRANSACCIÓN ===
+[2025-11-04 19:01:25] [INFO] Insertando en registro_usuarios...
+[2025-11-04 19:01:25] [INFO] ✓ Usuario creado con ID: 17417
+[2025-11-04 19:01:25] [INFO] Insertando en tabla empresas...
+[2025-11-04 19:01:25] [INFO] Datos a insertar:
+[2025-11-04 19:01:25] [INFO]   - usuario_id: 17417
+[2025-11-04 19:01:25] [INFO]   - nombre_empresa: saladitas
+[2025-11-04 19:01:25] [INFO]   - email: juanmika@gmail.com
+[2025-11-04 19:01:25] [INFO]   - categorias: Ventas y Comercio
+[2025-11-04 19:01:25] [INFO]   - tamanio_empresa: Pequeña
+[2025-11-04 19:07:15] [INFO] === INICIO DE PROCESAMIENTO DE EMPRESA ===
+[2025-11-04 19:07:15] [INFO] Manager ID: 1
+[2025-11-04 19:07:15] [INFO] Email: juaneren@gmail.com
+[2025-11-04 19:07:15] [INFO] Teléfono: +52 1234567890
+[2025-11-04 19:07:15] [INFO] Nombre empresa: mikasa
+[2025-11-04 19:07:15] [INFO] Categoría: Atención a Clientes y Call Centers
+[2025-11-04 19:07:15] [INFO] Tamaño: Pequeña
+[2025-11-04 19:07:15] [INFO] Descripción (length): 10 caracteres
+[2025-11-04 19:07:15] [INFO] Página web: https://yopracticando.com/
+[2025-11-04 19:07:15] [INFO] Año fundación: 1951
+[2025-11-04 19:07:15] [INFO] Dirección: NULL
+[2025-11-04 19:07:15] [INFO] Ubicación: NULL
+[2025-11-04 19:07:15] [INFO] Redes sociales - FB: NULL, IG: NULL, X: NULL, TT: NULL
+[2025-11-04 19:07:15] [INFO] Conectando a base de datos...
+[2025-11-04 19:07:15] [INFO] ✓ Conexión exitosa
+[2025-11-04 19:07:15] [INFO] Verificando existencia de email...
+[2025-11-04 19:07:15] [INFO] ✓ Email disponible
+[2025-11-04 19:07:15] [INFO] Encriptando contraseña...
+[2025-11-04 19:07:15] [INFO] ✓ Contraseña encriptada
+[2025-11-04 19:07:16] [INFO] === INICIANDO TRANSACCIÓN ===
+[2025-11-04 19:07:16] [INFO] Insertando en registro_usuarios...
+[2025-11-04 19:07:16] [INFO] ✓ Usuario creado con ID: 17418
+[2025-11-04 19:07:16] [INFO] Año de fundación: 1951
+[2025-11-04 19:07:16] [INFO] Insertando en tabla empresas...
+[2025-11-04 19:07:16] [INFO] Datos a insertar:
+[2025-11-04 19:07:16] [INFO]   - usuario_id: 17418
+[2025-11-04 19:07:16] [INFO]   - nombre_empresa: mikasa
+[2025-11-04 19:07:16] [INFO]   - email: juaneren@gmail.com
+[2025-11-04 19:07:16] [INFO]   - categorias: Atención a Clientes y Call Centers
+[2025-11-04 19:07:16] [INFO]   - tamanio_empresa: Pequeña
+[2025-11-04 19:07:16] [INFO]   - descripcion (length): 10

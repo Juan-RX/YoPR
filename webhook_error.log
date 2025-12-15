@@ -1,0 +1,1862 @@
+[16-Apr-2025 21:27:58 UTC] Webhook Recibido - ID: evt_1REdUwH0kpgdEo6UTzNwCGSS, Tipo: checkout.session.completed
+[16-Apr-2025 21:27:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'stripe_session_id' in 'WHERE' in /home/u881824383/domains/yopracticando.com/public_html/functions.php:87
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/functions.php(87): mysqli->prepare()
+#1 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(70): yaFueProcesado()
+#2 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/functions.php on line 87
+[20-Apr-2025 15:36:45 UTC] Webhook Recibido - ID: evt_1RFzvEH0kpgdEo6UQDIiRUzf, Tipo: checkout.session.completed
+[20-Apr-2025 15:36:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'stripe_session_id' in 'WHERE' in /home/u881824383/domains/yopracticando.com/public_html/functions.php:87
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/functions.php(87): mysqli->prepare()
+#1 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(70): yaFueProcesado()
+#2 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/functions.php on line 87
+[21-Apr-2025 23:04:13 UTC] Webhook Recibido - ID: evt_1RGTNpH0kpgdEo6Uie9qExbd, Tipo: checkout.session.completed
+[21-Apr-2025 23:04:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'stripe_session_id' in 'WHERE' in /home/u881824383/domains/yopracticando.com/public_html/functions.php:87
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/functions.php(87): mysqli->prepare()
+#1 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(70): yaFueProcesado()
+#2 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/functions.php on line 87
+[22-Apr-2025 11:01:51 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 11:02:08 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 11:06:28 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 11:48:28 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 12:02:13 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 12:05:50 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 12:47:34 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 14:06:05 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 14:47:40 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 16:04:31 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 16:07:00 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[22-Apr-2025 16:46:19 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 05:58:35 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 08:13:00 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 08:24:42 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 08:44:03 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 09:25:01 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 11:25:24 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[23-Apr-2025 13:23:12 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[24-Apr-2025 05:36:48 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[24-Apr-2025 05:40:34 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[24-Apr-2025 07:47:54 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[24-Apr-2025 08:59:18 UTC] Error Crítico Webhook: $stripeWebhookSecret no definida en secrets.php
+[08-May-2025 16:25:26 UTC] Webhook Recibido - ID: evt_1RMXGDH0kpgdEo6UfdMwfVc5, Tipo: checkout.session.completed
+[08-May-2025 16:25:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'u881824383_yopracticandoo.dashboard' doesn't exist in /home/u881824383/domains/yopracticando.com/public_html/functions.php:87
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/functions.php(87): mysqli->prepare()
+#1 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(70): yaFueProcesado()
+#2 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/functions.php on line 87
+[08-May-2025 16:28:38 UTC] Webhook Recibido - ID: evt_1RMXJJH0kpgdEo6Ui3qgJ0ma, Tipo: checkout.session.completed
+[08-May-2025 16:28:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'u881824383_yopracticandoo.dashboard' doesn't exist in /home/u881824383/domains/yopracticando.com/public_html/functions.php:87
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/functions.php(87): mysqli->prepare()
+#1 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(70): yaFueProcesado()
+#2 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/functions.php on line 87
+[08-Oct-2025 17:27:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'updated_at' in 'UPDATE' in /home/u881824383/domains/yopracticando.com/public_html/webhook.php:170
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(170): mysqli->prepare()
+#1 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/webhook.php on line 170
+[08-Oct-2025 17:27:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'updated_at' in 'UPDATE' in /home/u881824383/domains/yopracticando.com/public_html/webhook.php:170
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(170): mysqli->prepare()
+#1 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/webhook.php on line 170
+[08-Oct-2025 17:29:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'updated_at' in 'UPDATE' in /home/u881824383/domains/yopracticando.com/public_html/webhook.php:170
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(170): mysqli->prepare()
+#1 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/webhook.php on line 170
+[08-Oct-2025 18:27:14 UTC] No DB record found for sub_id: sub_1RMXG7H0kpgdEo6UpD77azQf
+[08-Oct-2025 18:29:43 UTC] No DB record found for sub_id: sub_1RMXJGH0kpgdEo6UW0H1Ut9m
+[08-Oct-2025 18:30:13 UTC] Updated DB for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku to status: active
+[08-Oct-2025 18:30:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function verifyAndUpdateSuccessfulPayments() in /home/u881824383/domains/yopracticando.com/public_html/webhook.php:117
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(54): handleSubscriptionUpdate()
+#1 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/webhook.php on line 117
+[08-Oct-2025 18:30:25 UTC] Updated DB for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku to status: active
+[08-Oct-2025 18:30:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function verifyAndUpdateSuccessfulPayments() in /home/u881824383/domains/yopracticando.com/public_html/webhook.php:117
+Stack trace:
+#0 /home/u881824383/domains/yopracticando.com/public_html/webhook.php(38): handleSubscriptionUpdate()
+#1 {main}
+  thrown in /home/u881824383/domains/yopracticando.com/public_html/webhook.php on line 117
+[08-Oct-2025 22:44:16 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 22:44:16 UTC] Updated DB for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku to status: active
+[08-Oct-2025 22:44:16 UTC] Error in verifyAndUpdateSuccessfulPayments for user_id: 4 - Table 'u881824383_yopracticandoo.usuarios' doesn't exist
+[08-Oct-2025 22:44:17 UTC] Factura enviada exitosamente a: omarjgg@gmail.com para transacción: pi_3SG0nqH0kpgdEo6U0LlbLs5l
+[08-Oct-2025 22:46:57 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 22:46:57 UTC] No DB record found for sub_id: sub_1RB17BH0kpgdEo6UdIENuZJw. This might be a new subscription not logged yet.
+[08-Oct-2025 22:46:57 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com para transacción: 
+[08-Oct-2025 22:51:52 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 22:51:52 UTC] No DB record found for sub_id: sub_1RB17BH0kpgdEo6UdIENuZJw. This might be a new subscription not logged yet.
+[08-Oct-2025 22:51:53 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com para transacción: 
+[08-Oct-2025 22:56:35 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 22:56:35 UTC] No DB record found for sub_id: sub_1RMXJGH0kpgdEo6UW0H1Ut9m. This might be a new subscription not logged yet.
+[08-Oct-2025 22:56:36 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com para transacción: 
+[08-Oct-2025 22:58:19 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 22:58:20 UTC] Updated DB for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku to status: active
+[08-Oct-2025 22:58:20 UTC] User 4 marked as verified (1) for subscription: sub_1SG0npH0kpgdEo6UiCJwTnku
+[08-Oct-2025 22:58:21 UTC] Factura enviada exitosamente a: omarjgg@gmail.com para transacción: pi_3SG0nqH0kpgdEo6U0LlbLs5l
+[08-Oct-2025 23:04:09 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:04:09 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active
+[08-Oct-2025 23:04:09 UTC] User 16765 marked as verified (1) for subscription: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[08-Oct-2025 23:04:10 UTC] Factura enviada exitosamente a: javierkarimandradetalamante@gmail.com para transacción: pi_3SFK9OH0kpgdEo6U03n0t9Ou
+[08-Oct-2025 23:09:05 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:09:05 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active
+[08-Oct-2025 23:09:05 UTC] User 16765 marked as verified (1) for subscription: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[08-Oct-2025 23:15:20 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:15:29 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:15:39 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:15:40 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active
+[08-Oct-2025 23:15:40 UTC] User 16765 marked as verified (1) for subscription: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[08-Oct-2025 23:32:24 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:32:24 UTC] Stripe Notice: Undefined property of Stripe\Event instance: type
+[08-Oct-2025 23:41:15 UTC] Webhook Error: Invalid signature - Unable to extract timestamp and signatures from header
+[08-Oct-2025 23:41:17 UTC] Webhook Error: Invalid signature - Unable to extract timestamp and signatures from header
+[08-Oct-2025 23:41:34 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[08-Oct-2025 23:41:34 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[08-Oct-2025 23:41:34 UTC] User 16765 marked as verified (1) based on status: active
+[08-Oct-2025 23:41:34 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 00:51:00 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 00:51:00 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 00:51:00 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 00:51:00 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 00:54:05 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 00:54:05 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 00:54:05 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 00:54:05 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:02:20 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:02:20 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:02:20 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:02:20 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:02:53 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:02:53 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:02:53 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:02:53 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:08:31 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:08:31 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:08:31 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:08:32 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:20:58 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:20:58 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:20:58 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:21:00 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 01:21:00 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:21:23 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:21:23 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:21:23 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:21:25 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2001 milliseconds with 21 bytes received
+[09-Oct-2025 01:21:25 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:26:04 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:26:04 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:26:04 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:26:06 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 01:26:06 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:28:44 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:28:44 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:28:44 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:28:46 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 01:28:46 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:32:56 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:32:56 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:32:56 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:32:57 UTC] cURL trigger SUCCESS for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk. Response: {"status":"received"}
+[09-Oct-2025 01:32:57 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:36:09 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:36:09 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:36:09 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:36:11 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 01:36:11 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 01:48:36 UTC] Webhook Error: Payload no es JSON válido para la prueba manual.
+[09-Oct-2025 01:48:41 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 01:48:41 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 01:48:41 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 01:48:43 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 01:48:43 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 04:29:22 UTC] Webhook Error: Payload no es JSON válido para la prueba manual.
+[09-Oct-2025 04:29:28 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 04:29:28 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 04:29:28 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 04:29:30 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2001 milliseconds with 21 bytes received
+[09-Oct-2025 04:29:30 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 04:32:04 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 04:32:04 UTC] Updated DB for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku to status: active (Fast mode).
+[09-Oct-2025 04:32:04 UTC] User 4 marked as verified (1) based on status: active
+[09-Oct-2025 04:32:06 UTC] cURL trigger ERROR for invoice in_1SG0npH0kpgdEo6Uy921dHU2: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 04:32:06 UTC] PDF processing for invoice in_1SG0npH0kpgdEo6Uy921dHU2 **triggered asynchronously**.
+[09-Oct-2025 04:32:23 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 04:32:23 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 04:32:23 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 04:32:25 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2008 milliseconds with 21 bytes received
+[09-Oct-2025 04:32:25 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 04:42:23 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 04:42:23 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 04:42:23 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 04:42:25 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[09-Oct-2025 04:42:25 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[09-Oct-2025 04:48:45 UTC] Webhook: Modo de PRUEBA MANUAL activado. Firma omitida.
+[09-Oct-2025 04:48:45 UTC] Updated DB for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB to status: active (Fast mode).
+[09-Oct-2025 04:48:45 UTC] User 16765 marked as verified (1) based on status: active
+[09-Oct-2025 04:48:47 UTC] cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2001 milliseconds with 21 bytes received
+[09-Oct-2025 04:48:47 UTC] PDF processing for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk **triggered asynchronously**.
+[10-Oct-2025 01:40:28 UTC] === WEBHOOK RECEIVED 2025-10-10 01:40:28 ===
+[10-Oct-2025 01:40:28 UTC] ⚠️  MODO DE PRUEBA MANUAL - Firma omitida
+[10-Oct-2025 01:40:28 UTC] 📨 Event Type: invoice.paid
+[10-Oct-2025 01:40:28 UTC] 🆔 Event ID: evt_1SFK9SH0kpgdEo6UUwSgXHeC
+[10-Oct-2025 01:40:28 UTC] 💳 Invoice paid for subscription: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[10-Oct-2025 01:40:28 UTC] 📊 Current status: active → New status: active
+[10-Oct-2025 01:40:28 UTC] 📅 Using invoice object for dates
+[10-Oct-2025 01:40:28 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[10-Oct-2025 01:40:28 UTC] 👤 Updating user 16765 - Verified: 1 (Status: active)
+[10-Oct-2025 01:40:28 UTC] ✅ User 16765 access updated: GRANTED (1 row(s) affected)
+[10-Oct-2025 01:40:30 UTC] ❌ cURL trigger ERROR for invoice in_1SFK9OH0kpgdEo6Um4LmvgPk: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Oct-2025 01:40:30 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SFK9OH0kpgdEo6Um4LmvgPk
+[10-Oct-2025 01:40:30 UTC] ✅ Webhook processed successfully in 2.025416135788s
+[10-Oct-2025 18:54:59 UTC] === WEBHOOK RECEIVED 2025-10-10 18:54:59 ===
+[10-Oct-2025 18:54:59 UTC] ✅ Firma verificada correctamente
+[10-Oct-2025 18:54:59 UTC] 📨 Event Type: invoice.payment_failed
+[10-Oct-2025 18:54:59 UTC] 🆔 Event ID: evt_1SGlSwH0kpgdEo6UxdDfVowb
+[10-Oct-2025 18:54:59 UTC] ⚠️  Invoice payment failed for subscription: sub_1SGlStH0kpgdEo6Up0gYI3W5
+[10-Oct-2025 18:54:59 UTC] 📊 Current status: incomplete → New status: past_due
+[10-Oct-2025 18:54:59 UTC] 📅 Using invoice object for dates
+[10-Oct-2025 18:54:59 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SGlStH0kpgdEo6Up0gYI3W5
+[10-Oct-2025 18:54:59 UTC] 👤 Updating user 16803 - Verified: 0 (Status: past_due)
+[10-Oct-2025 18:54:59 UTC] ✅ User 16803 access updated: REVOKED (1 row(s) affected)
+[10-Oct-2025 18:54:59 UTC] ✅ Webhook processed successfully in 0.0090930461883545s
+[11-Oct-2025 16:01:17 UTC] === WEBHOOK RECEIVED 2025-10-11 16:01:17 ===
+[11-Oct-2025 16:01:17 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 16:01:17 UTC] 📨 Event Type: customer.subscription.updated
+[11-Oct-2025 16:01:17 UTC] 🆔 Event ID: evt_1SH5EOH0kpgdEo6UhSwr7FT2
+[11-Oct-2025 16:01:17 UTC] 🔄 Subscription updated: sub_1RCjzpH0kpgdEo6UrURWg2GB - Status: active
+[11-Oct-2025 16:01:17 UTC] ⚠️  No DB record found for sub_id: sub_1RCjzpH0kpgdEo6UrURWg2GB in event: 
+[11-Oct-2025 16:01:17 UTC] ✅ Webhook processed successfully in 0.11139488220215s
+[11-Oct-2025 16:32:34 UTC] === WEBHOOK RECEIVED 2025-10-11 16:32:34 ===
+[11-Oct-2025 16:32:34 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 16:32:34 UTC] 📨 Event Type: customer.subscription.updated
+[11-Oct-2025 16:32:34 UTC] 🆔 Event ID: evt_1SH5igH0kpgdEo6UMhHmCWBp
+[11-Oct-2025 16:32:34 UTC] 🔄 Subscription updated: sub_1RCkVBH0kpgdEo6U6eHse9ME - Status: active
+[11-Oct-2025 16:32:34 UTC] ⚠️  No DB record found for sub_id: sub_1RCkVBH0kpgdEo6U6eHse9ME in event: 
+[11-Oct-2025 16:32:34 UTC] ✅ Webhook processed successfully in 0.13116216659546s
+[11-Oct-2025 16:49:49 UTC] === WEBHOOK RECEIVED 2025-10-11 16:49:49 ===
+[11-Oct-2025 16:49:49 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 16:49:49 UTC] 📨 Event Type: customer.subscription.updated
+[11-Oct-2025 16:49:49 UTC] 🆔 Event ID: evt_1SH5zMH0kpgdEo6U3pYF1DXY
+[11-Oct-2025 16:49:49 UTC] 🔄 Subscription updated: sub_1RCklvH0kpgdEo6UPLhbGE2L - Status: active
+[11-Oct-2025 16:49:49 UTC] ⚠️  No DB record found for sub_id: sub_1RCklvH0kpgdEo6UPLhbGE2L in event: 
+[11-Oct-2025 16:49:49 UTC] ✅ Webhook processed successfully in 0.011149883270264s
+[11-Oct-2025 17:02:28 UTC] === WEBHOOK RECEIVED 2025-10-11 17:02:28 ===
+[11-Oct-2025 17:02:28 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:02:28 UTC] 📨 Event Type: invoice.payment_succeeded
+[11-Oct-2025 17:02:28 UTC] 🆔 Event ID: evt_1SH6BcH0kpgdEo6U17cSM75D
+[11-Oct-2025 17:02:28 UTC] 💳 Invoice paid for subscription: sub_1RCjzpH0kpgdEo6UrURWg2GB
+[11-Oct-2025 17:02:28 UTC] ⚠️  No DB record found for sub_id: sub_1RCjzpH0kpgdEo6UrURWg2GB in event: 
+[11-Oct-2025 17:02:28 UTC] === WEBHOOK RECEIVED 2025-10-11 17:02:28 ===
+[11-Oct-2025 17:02:28 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:02:28 UTC] 📨 Event Type: invoice.paid
+[11-Oct-2025 17:02:28 UTC] 🆔 Event ID: evt_1SH6BbH0kpgdEo6UKeX1OlBv
+[11-Oct-2025 17:02:28 UTC] 💳 Invoice paid for subscription: sub_1RCjzpH0kpgdEo6UrURWg2GB
+[11-Oct-2025 17:02:28 UTC] ⚠️  No DB record found for sub_id: sub_1RCjzpH0kpgdEo6UrURWg2GB in event: 
+[11-Oct-2025 17:02:30 UTC] ❌ cURL trigger ERROR for invoice in_1SH5ENH0kpgdEo6UmbHgkhI5: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Oct-2025 17:02:30 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH5ENH0kpgdEo6UmbHgkhI5
+[11-Oct-2025 17:02:30 UTC] ✅ Webhook processed successfully in 2.0132601261139s
+[11-Oct-2025 17:02:30 UTC] ❌ cURL trigger ERROR for invoice in_1SH5ENH0kpgdEo6UmbHgkhI5: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Oct-2025 17:02:30 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH5ENH0kpgdEo6UmbHgkhI5
+[11-Oct-2025 17:02:30 UTC] ✅ Webhook processed successfully in 2.0082819461823s
+[11-Oct-2025 17:05:54 UTC] === WEBHOOK RECEIVED 2025-10-11 17:05:54 ===
+[11-Oct-2025 17:05:54 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:05:54 UTC] 📨 Event Type: customer.subscription.updated
+[11-Oct-2025 17:05:54 UTC] 🆔 Event ID: evt_1SH6EwH0kpgdEo6UnuJH8I6L
+[11-Oct-2025 17:05:54 UTC] 🔄 Subscription updated: sub_1RCl11H0kpgdEo6UONKrFADJ - Status: active
+[11-Oct-2025 17:05:54 UTC] ⚠️  No DB record found for sub_id: sub_1RCl11H0kpgdEo6UONKrFADJ in event: 
+[11-Oct-2025 17:05:54 UTC] ✅ Webhook processed successfully in 0.0099060535430908s
+[11-Oct-2025 17:33:09 UTC] === WEBHOOK RECEIVED 2025-10-11 17:33:09 ===
+[11-Oct-2025 17:33:09 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:33:09 UTC] 📨 Event Type: invoice.paid
+[11-Oct-2025 17:33:09 UTC] 🆔 Event ID: evt_1SH6fIH0kpgdEo6UBae4JYXt
+[11-Oct-2025 17:33:09 UTC] 💳 Invoice paid for subscription: sub_1RCkVBH0kpgdEo6U6eHse9ME
+[11-Oct-2025 17:33:09 UTC] ⚠️  No DB record found for sub_id: sub_1RCkVBH0kpgdEo6U6eHse9ME in event: 
+[11-Oct-2025 17:33:09 UTC] === WEBHOOK RECEIVED 2025-10-11 17:33:09 ===
+[11-Oct-2025 17:33:09 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:33:09 UTC] 📨 Event Type: invoice.payment_succeeded
+[11-Oct-2025 17:33:09 UTC] 🆔 Event ID: evt_1SH6fIH0kpgdEo6UbQtQuUUZ
+[11-Oct-2025 17:33:09 UTC] 💳 Invoice paid for subscription: sub_1RCkVBH0kpgdEo6U6eHse9ME
+[11-Oct-2025 17:33:09 UTC] ⚠️  No DB record found for sub_id: sub_1RCkVBH0kpgdEo6U6eHse9ME in event: 
+[11-Oct-2025 17:33:11 UTC] ❌ cURL trigger ERROR for invoice in_1SH5ifH0kpgdEo6U6oE0IRJ5: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Oct-2025 17:33:11 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH5ifH0kpgdEo6U6oE0IRJ5
+[11-Oct-2025 17:33:11 UTC] ✅ Webhook processed successfully in 2.0122470855713s
+[11-Oct-2025 17:33:11 UTC] ❌ cURL trigger ERROR for invoice in_1SH5ifH0kpgdEo6U6oE0IRJ5: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Oct-2025 17:33:11 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH5ifH0kpgdEo6U6oE0IRJ5
+[11-Oct-2025 17:33:11 UTC] ✅ Webhook processed successfully in 2.010370016098s
+[11-Oct-2025 17:50:39 UTC] === WEBHOOK RECEIVED 2025-10-11 17:50:39 ===
+[11-Oct-2025 17:50:39 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:50:39 UTC] 📨 Event Type: invoice.paid
+[11-Oct-2025 17:50:39 UTC] 🆔 Event ID: evt_1SH6wEH0kpgdEo6UkLLxF4Oz
+[11-Oct-2025 17:50:39 UTC] 💳 Invoice paid for subscription: sub_1RCklvH0kpgdEo6UPLhbGE2L
+[11-Oct-2025 17:50:39 UTC] ⚠️  No DB record found for sub_id: sub_1RCklvH0kpgdEo6UPLhbGE2L in event: 
+[11-Oct-2025 17:50:39 UTC] === WEBHOOK RECEIVED 2025-10-11 17:50:39 ===
+[11-Oct-2025 17:50:39 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:50:39 UTC] 📨 Event Type: invoice.payment_succeeded
+[11-Oct-2025 17:50:39 UTC] 🆔 Event ID: evt_1SH6wEH0kpgdEo6UR6OokG1s
+[11-Oct-2025 17:50:39 UTC] 💳 Invoice paid for subscription: sub_1RCklvH0kpgdEo6UPLhbGE2L
+[11-Oct-2025 17:50:39 UTC] ⚠️  No DB record found for sub_id: sub_1RCklvH0kpgdEo6UPLhbGE2L in event: 
+[11-Oct-2025 17:50:41 UTC] ❌ cURL trigger ERROR for invoice in_1SH5zLH0kpgdEo6UTU9ea406: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Oct-2025 17:50:41 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH5zLH0kpgdEo6UTU9ea406
+[11-Oct-2025 17:50:41 UTC] ✅ Webhook processed successfully in 2.0152089595795s
+[11-Oct-2025 17:50:41 UTC] ❌ cURL trigger ERROR for invoice in_1SH5zLH0kpgdEo6UTU9ea406: Operation timed out after 2001 milliseconds with 21 bytes received
+[11-Oct-2025 17:50:41 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH5zLH0kpgdEo6UTU9ea406
+[11-Oct-2025 17:50:41 UTC] ✅ Webhook processed successfully in 2.008632183075s
+[11-Oct-2025 17:55:56 UTC] === WEBHOOK RECEIVED 2025-10-11 17:55:56 ===
+[11-Oct-2025 17:55:56 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 17:55:56 UTC] 📨 Event Type: customer.subscription.updated
+[11-Oct-2025 17:55:56 UTC] 🆔 Event ID: evt_1SH71LH0kpgdEo6Uyvmxin6p
+[11-Oct-2025 17:55:56 UTC] 🔄 Subscription updated: sub_1SGlStH0kpgdEo6Up0gYI3W5 - Status: incomplete_expired
+[11-Oct-2025 17:55:56 UTC] 📊 Current status: past_due → New status: incomplete_expired
+[11-Oct-2025 17:55:56 UTC] 📅 Using subscription object for dates
+[11-Oct-2025 17:55:56 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SGlStH0kpgdEo6Up0gYI3W5
+[11-Oct-2025 17:55:56 UTC] 👤 Updating user 16803 - Verified: 0 (Status: incomplete_expired)
+[11-Oct-2025 17:55:56 UTC] ✅ User 16803 access updated: REVOKED (1 row(s) affected)
+[11-Oct-2025 17:55:56 UTC] ✅ Webhook processed successfully in 0.013570070266724s
+[11-Oct-2025 18:06:21 UTC] === WEBHOOK RECEIVED 2025-10-11 18:06:21 ===
+[11-Oct-2025 18:06:21 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 18:06:21 UTC] 📨 Event Type: invoice.paid
+[11-Oct-2025 18:06:21 UTC] 🆔 Event ID: evt_1SH7BQH0kpgdEo6U4MQRBDSr
+[11-Oct-2025 18:06:21 UTC] 💳 Invoice paid for subscription: sub_1RCl11H0kpgdEo6UONKrFADJ
+[11-Oct-2025 18:06:21 UTC] ⚠️  No DB record found for sub_id: sub_1RCl11H0kpgdEo6UONKrFADJ in event: 
+[11-Oct-2025 18:06:22 UTC] === WEBHOOK RECEIVED 2025-10-11 18:06:22 ===
+[11-Oct-2025 18:06:22 UTC] ✅ Firma verificada correctamente
+[11-Oct-2025 18:06:22 UTC] 📨 Event Type: invoice.payment_succeeded
+[11-Oct-2025 18:06:22 UTC] 🆔 Event ID: evt_1SH7BRH0kpgdEo6U93FLBdCa
+[11-Oct-2025 18:06:22 UTC] 💳 Invoice paid for subscription: sub_1RCl11H0kpgdEo6UONKrFADJ
+[11-Oct-2025 18:06:22 UTC] ⚠️  No DB record found for sub_id: sub_1RCl11H0kpgdEo6UONKrFADJ in event: 
+[11-Oct-2025 18:06:23 UTC] ❌ cURL trigger ERROR for invoice in_1SH6EvH0kpgdEo6UtQrVhTYX: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Oct-2025 18:06:23 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH6EvH0kpgdEo6UtQrVhTYX
+[11-Oct-2025 18:06:23 UTC] ✅ Webhook processed successfully in 2.0285789966583s
+[11-Oct-2025 18:06:24 UTC] ❌ cURL trigger ERROR for invoice in_1SH6EvH0kpgdEo6UtQrVhTYX: Operation timed out after 2001 milliseconds with 21 bytes received
+[11-Oct-2025 18:06:24 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SH6EvH0kpgdEo6UtQrVhTYX
+[11-Oct-2025 18:06:24 UTC] ✅ Webhook processed successfully in 2.0093700885773s
+[12-Oct-2025 01:19:58 UTC] === WEBHOOK RECEIVED 2025-10-12 01:19:58 ===
+[12-Oct-2025 01:19:58 UTC] ✅ Firma verificada correctamente
+[12-Oct-2025 01:19:58 UTC] 📨 Event Type: customer.subscription.updated
+[12-Oct-2025 01:19:58 UTC] 🆔 Event ID: evt_1SHDx3H0kpgdEo6U7gmyICtc
+[12-Oct-2025 01:19:58 UTC] 🔄 Subscription updated: sub_1RCsiwH0kpgdEo6UzvP3L8pC - Status: active
+[12-Oct-2025 01:19:58 UTC] ⚠️  No DB record found for sub_id: sub_1RCsiwH0kpgdEo6UzvP3L8pC in event: 
+[12-Oct-2025 01:19:58 UTC] ✅ Webhook processed successfully in 0.11564493179321s
+[12-Oct-2025 02:20:31 UTC] === WEBHOOK RECEIVED 2025-10-12 02:20:31 ===
+[12-Oct-2025 02:20:31 UTC] ✅ Firma verificada correctamente
+[12-Oct-2025 02:20:31 UTC] 📨 Event Type: invoice.paid
+[12-Oct-2025 02:20:31 UTC] 🆔 Event ID: evt_1SHEteH0kpgdEo6UavBYSZSk
+[12-Oct-2025 02:20:31 UTC] 💳 Invoice paid for subscription: sub_1RCsiwH0kpgdEo6UzvP3L8pC
+[12-Oct-2025 02:20:31 UTC] ⚠️  No DB record found for sub_id: sub_1RCsiwH0kpgdEo6UzvP3L8pC in event: 
+[12-Oct-2025 02:20:31 UTC] === WEBHOOK RECEIVED 2025-10-12 02:20:31 ===
+[12-Oct-2025 02:20:31 UTC] ✅ Firma verificada correctamente
+[12-Oct-2025 02:20:31 UTC] 📨 Event Type: invoice.payment_succeeded
+[12-Oct-2025 02:20:31 UTC] 🆔 Event ID: evt_1SHEteH0kpgdEo6UtWFca6Ye
+[12-Oct-2025 02:20:31 UTC] 💳 Invoice paid for subscription: sub_1RCsiwH0kpgdEo6UzvP3L8pC
+[12-Oct-2025 02:20:31 UTC] ⚠️  No DB record found for sub_id: sub_1RCsiwH0kpgdEo6UzvP3L8pC in event: 
+[12-Oct-2025 02:20:33 UTC] ❌ cURL trigger ERROR for invoice in_1SHDx2H0kpgdEo6UpRWe8oaZ: Operation timed out after 2002 milliseconds with 21 bytes received
+[12-Oct-2025 02:20:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SHDx2H0kpgdEo6UpRWe8oaZ
+[12-Oct-2025 02:20:33 UTC] ✅ Webhook processed successfully in 2.1115529537201s
+[12-Oct-2025 02:20:33 UTC] ❌ cURL trigger ERROR for invoice in_1SHDx2H0kpgdEo6UpRWe8oaZ: Operation timed out after 2002 milliseconds with 21 bytes received
+[12-Oct-2025 02:20:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SHDx2H0kpgdEo6UpRWe8oaZ
+[12-Oct-2025 02:20:33 UTC] ✅ Webhook processed successfully in 2.0281140804291s
+[13-Oct-2025 23:50:24 UTC] === WEBHOOK RECEIVED 2025-10-13 23:50:24 ===
+[13-Oct-2025 23:50:24 UTC] ✅ Firma verificada correctamente
+[13-Oct-2025 23:50:24 UTC] 📨 Event Type: customer.subscription.updated
+[13-Oct-2025 23:50:24 UTC] 🆔 Event ID: evt_1SHvVUH0kpgdEo6UhmIHGRK8
+[13-Oct-2025 23:50:24 UTC] 🔄 Subscription updated: sub_1RDaH8H0kpgdEo6UGYlr6Awg - Status: active
+[13-Oct-2025 23:50:24 UTC] ⚠️  No DB record found for sub_id: sub_1RDaH8H0kpgdEo6UGYlr6Awg in event: 
+[13-Oct-2025 23:50:24 UTC] ✅ Webhook processed successfully in 0.12877893447876s
+[14-Oct-2025 00:51:07 UTC] === WEBHOOK RECEIVED 2025-10-14 00:51:07 ===
+[14-Oct-2025 00:51:07 UTC] === WEBHOOK RECEIVED 2025-10-14 00:51:07 ===
+[14-Oct-2025 00:51:07 UTC] ✅ Firma verificada correctamente
+[14-Oct-2025 00:51:07 UTC] ✅ Firma verificada correctamente
+[14-Oct-2025 00:51:07 UTC] 📨 Event Type: invoice.paid
+[14-Oct-2025 00:51:07 UTC] 📨 Event Type: invoice.payment_succeeded
+[14-Oct-2025 00:51:07 UTC] 🆔 Event ID: evt_1SHwSEH0kpgdEo6U40I3DHX7
+[14-Oct-2025 00:51:07 UTC] 🆔 Event ID: evt_1SHwSDH0kpgdEo6UHnUtmG4j
+[14-Oct-2025 00:51:07 UTC] 💳 Invoice paid for subscription: sub_1RDaH8H0kpgdEo6UGYlr6Awg
+[14-Oct-2025 00:51:07 UTC] 💳 Invoice paid for subscription: sub_1RDaH8H0kpgdEo6UGYlr6Awg
+[14-Oct-2025 00:51:07 UTC] ⚠️  No DB record found for sub_id: sub_1RDaH8H0kpgdEo6UGYlr6Awg in event: 
+[14-Oct-2025 00:51:07 UTC] ⚠️  No DB record found for sub_id: sub_1RDaH8H0kpgdEo6UGYlr6Awg in event: 
+[14-Oct-2025 00:51:09 UTC] ❌ cURL trigger ERROR for invoice in_1SHvVPH0kpgdEo6UlV4D3wOP: Operation timed out after 2002 milliseconds with 21 bytes received
+[14-Oct-2025 00:51:09 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SHvVPH0kpgdEo6UlV4D3wOP
+[14-Oct-2025 00:51:09 UTC] ❌ cURL trigger ERROR for invoice in_1SHvVPH0kpgdEo6UlV4D3wOP: Operation timed out after 2002 milliseconds with 21 bytes received
+[14-Oct-2025 00:51:09 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SHvVPH0kpgdEo6UlV4D3wOP
+[14-Oct-2025 00:51:09 UTC] ✅ Webhook processed successfully in 2.1171929836273s
+[14-Oct-2025 00:51:09 UTC] ✅ Webhook processed successfully in 2.1004519462585s
+[14-Oct-2025 19:05:21 UTC] === WEBHOOK RECEIVED 2025-10-14 19:05:21 ===
+[14-Oct-2025 19:05:21 UTC] ✅ Firma verificada correctamente
+[14-Oct-2025 19:05:21 UTC] 📨 Event Type: customer.subscription.updated
+[14-Oct-2025 19:05:21 UTC] 🆔 Event ID: evt_1SIDXAH0kpgdEo6Ur2yOO4kg
+[14-Oct-2025 19:05:21 UTC] 🔄 Subscription updated: sub_1RDsIvH0kpgdEo6UBDkUH1aV - Status: active
+[14-Oct-2025 19:05:21 UTC] ⚠️  No DB record found for sub_id: sub_1RDsIvH0kpgdEo6UBDkUH1aV in event: 
+[14-Oct-2025 19:05:21 UTC] ✅ Webhook processed successfully in 0.038772821426392s
+[14-Oct-2025 20:06:14 UTC] === WEBHOOK RECEIVED 2025-10-14 20:06:14 ===
+[14-Oct-2025 20:06:14 UTC] ✅ Firma verificada correctamente
+[14-Oct-2025 20:06:14 UTC] 📨 Event Type: invoice.paid
+[14-Oct-2025 20:06:14 UTC] 🆔 Event ID: evt_1SIEU5H0kpgdEo6UzOEdO7nz
+[14-Oct-2025 20:06:14 UTC] 💳 Invoice paid for subscription: sub_1RDsIvH0kpgdEo6UBDkUH1aV
+[14-Oct-2025 20:06:14 UTC] ⚠️  No DB record found for sub_id: sub_1RDsIvH0kpgdEo6UBDkUH1aV in event: 
+[14-Oct-2025 20:06:14 UTC] === WEBHOOK RECEIVED 2025-10-14 20:06:14 ===
+[14-Oct-2025 20:06:14 UTC] ✅ Firma verificada correctamente
+[14-Oct-2025 20:06:14 UTC] 📨 Event Type: invoice.payment_succeeded
+[14-Oct-2025 20:06:14 UTC] 🆔 Event ID: evt_1SIEU5H0kpgdEo6UwUfDJcq4
+[14-Oct-2025 20:06:14 UTC] 💳 Invoice paid for subscription: sub_1RDsIvH0kpgdEo6UBDkUH1aV
+[14-Oct-2025 20:06:14 UTC] ⚠️  No DB record found for sub_id: sub_1RDsIvH0kpgdEo6UBDkUH1aV in event: 
+[14-Oct-2025 20:06:16 UTC] ❌ cURL trigger ERROR for invoice in_1SIDX9H0kpgdEo6UXStgtE7t: Operation timed out after 2002 milliseconds with 21 bytes received
+[14-Oct-2025 20:06:16 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIDX9H0kpgdEo6UXStgtE7t
+[14-Oct-2025 20:06:16 UTC] ✅ Webhook processed successfully in 2.1320600509644s
+[14-Oct-2025 20:06:16 UTC] ❌ cURL trigger ERROR for invoice in_1SIDX9H0kpgdEo6UXStgtE7t: Operation timed out after 2002 milliseconds with 21 bytes received
+[14-Oct-2025 20:06:16 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIDX9H0kpgdEo6UXStgtE7t
+[14-Oct-2025 20:06:16 UTC] ✅ Webhook processed successfully in 2.010440826416s
+[15-Oct-2025 17:04:04 UTC] === WEBHOOK RECEIVED 2025-10-15 17:04:04 ===
+[15-Oct-2025 17:04:04 UTC] ✅ Firma verificada correctamente
+[15-Oct-2025 17:04:04 UTC] 📨 Event Type: customer.subscription.updated
+[15-Oct-2025 17:04:04 UTC] 🆔 Event ID: evt_1SIY7MH0kpgdEo6UPWFCRfTV
+[15-Oct-2025 17:04:04 UTC] 🔄 Subscription updated: sub_1RECtqH0kpgdEo6U4Z03tHWp - Status: active
+[15-Oct-2025 17:04:04 UTC] ⚠️  No DB record found for sub_id: sub_1RECtqH0kpgdEo6U4Z03tHWp in event: 
+[15-Oct-2025 17:04:04 UTC] ✅ Webhook processed successfully in 0.11623907089233s
+[15-Oct-2025 17:09:31 UTC] === WEBHOOK RECEIVED 2025-10-15 17:09:31 ===
+[15-Oct-2025 17:09:32 UTC] ✅ Firma verificada correctamente
+[15-Oct-2025 17:09:32 UTC] 📨 Event Type: customer.subscription.updated
+[15-Oct-2025 17:09:32 UTC] 🆔 Event ID: evt_1SIYCdH0kpgdEo6U59ibQ3a3
+[15-Oct-2025 17:09:32 UTC] 🔄 Subscription updated: sub_1RECz8H0kpgdEo6UoDMeEPJ0 - Status: active
+[15-Oct-2025 17:09:32 UTC] ⚠️  No DB record found for sub_id: sub_1RECz8H0kpgdEo6UoDMeEPJ0 in event: 
+[15-Oct-2025 17:09:32 UTC] ✅ Webhook processed successfully in 0.07325291633606s
+[15-Oct-2025 18:04:39 UTC] === WEBHOOK RECEIVED 2025-10-15 18:04:39 ===
+[15-Oct-2025 18:04:39 UTC] ✅ Firma verificada correctamente
+[15-Oct-2025 18:04:39 UTC] 📨 Event Type: invoice.paid
+[15-Oct-2025 18:04:39 UTC] 🆔 Event ID: evt_1SIZ3zH0kpgdEo6UkUPhvbr0
+[15-Oct-2025 18:04:39 UTC] 💳 Invoice paid for subscription: sub_1RECtqH0kpgdEo6U4Z03tHWp
+[15-Oct-2025 18:04:39 UTC] ⚠️  No DB record found for sub_id: sub_1RECtqH0kpgdEo6U4Z03tHWp in event: 
+[15-Oct-2025 18:04:39 UTC] === WEBHOOK RECEIVED 2025-10-15 18:04:39 ===
+[15-Oct-2025 18:04:39 UTC] ✅ Firma verificada correctamente
+[15-Oct-2025 18:04:39 UTC] 📨 Event Type: invoice.payment_succeeded
+[15-Oct-2025 18:04:39 UTC] 🆔 Event ID: evt_1SIZ3zH0kpgdEo6UgBKsMXEP
+[15-Oct-2025 18:04:39 UTC] 💳 Invoice paid for subscription: sub_1RECtqH0kpgdEo6U4Z03tHWp
+[15-Oct-2025 18:04:39 UTC] ⚠️  No DB record found for sub_id: sub_1RECtqH0kpgdEo6U4Z03tHWp in event: 
+[15-Oct-2025 18:04:41 UTC] ❌ cURL trigger ERROR for invoice in_1SIY7LH0kpgdEo6U3HB3rcog: Operation timed out after 2002 milliseconds with 21 bytes received
+[15-Oct-2025 18:04:41 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIY7LH0kpgdEo6U3HB3rcog
+[15-Oct-2025 18:04:41 UTC] ✅ Webhook processed successfully in 2.1065809726715s
+[15-Oct-2025 18:04:41 UTC] ❌ cURL trigger ERROR for invoice in_1SIY7LH0kpgdEo6U3HB3rcog: Operation timed out after 2002 milliseconds with 21 bytes received
+[15-Oct-2025 18:04:41 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIY7LH0kpgdEo6U3HB3rcog
+[15-Oct-2025 18:04:41 UTC] ✅ Webhook processed successfully in 2.0095598697662s
+[15-Oct-2025 18:09:56 UTC] === WEBHOOK RECEIVED 2025-10-15 18:09:56 ===
+[15-Oct-2025 18:09:56 UTC] ✅ Firma verificada correctamente
+[15-Oct-2025 18:09:56 UTC] 📨 Event Type: invoice.paid
+[15-Oct-2025 18:09:56 UTC] 🆔 Event ID: evt_1SIZ95H0kpgdEo6UwLD385kJ
+[15-Oct-2025 18:09:56 UTC] 💳 Invoice paid for subscription: sub_1RECz8H0kpgdEo6UoDMeEPJ0
+[15-Oct-2025 18:09:56 UTC] ⚠️  No DB record found for sub_id: sub_1RECz8H0kpgdEo6UoDMeEPJ0 in event: 
+[15-Oct-2025 18:09:56 UTC] === WEBHOOK RECEIVED 2025-10-15 18:09:56 ===
+[15-Oct-2025 18:09:56 UTC] ✅ Firma verificada correctamente
+[15-Oct-2025 18:09:56 UTC] 📨 Event Type: invoice.payment_succeeded
+[15-Oct-2025 18:09:56 UTC] 🆔 Event ID: evt_1SIZ95H0kpgdEo6UxS4VVrra
+[15-Oct-2025 18:09:56 UTC] 💳 Invoice paid for subscription: sub_1RECz8H0kpgdEo6UoDMeEPJ0
+[15-Oct-2025 18:09:56 UTC] ⚠️  No DB record found for sub_id: sub_1RECz8H0kpgdEo6UoDMeEPJ0 in event: 
+[15-Oct-2025 18:09:58 UTC] ❌ cURL trigger ERROR for invoice in_1SIYCcH0kpgdEo6Uj0s7oes7: Operation timed out after 2002 milliseconds with 21 bytes received
+[15-Oct-2025 18:09:58 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIYCcH0kpgdEo6Uj0s7oes7
+[15-Oct-2025 18:09:58 UTC] ✅ Webhook processed successfully in 2.0125408172607s
+[15-Oct-2025 18:09:58 UTC] ❌ cURL trigger ERROR for invoice in_1SIYCcH0kpgdEo6Uj0s7oes7: Operation timed out after 2001 milliseconds with 21 bytes received
+[15-Oct-2025 18:09:58 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIYCcH0kpgdEo6Uj0s7oes7
+[15-Oct-2025 18:09:58 UTC] ✅ Webhook processed successfully in 2.00940990448s
+[16-Oct-2025 19:36:22 UTC] === WEBHOOK RECEIVED 2025-10-16 19:36:22 ===
+[16-Oct-2025 19:36:22 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 19:36:22 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 19:36:22 UTC] 🆔 Event ID: evt_1SIwyHH0kpgdEo6UPSG89ruK
+[16-Oct-2025 19:36:22 UTC] 🔄 Subscription updated: sub_1REbkHH0kpgdEo6UHAprgoS7 - Status: active
+[16-Oct-2025 19:36:22 UTC] ⚠️  No DB record found for sub_id: sub_1REbkHH0kpgdEo6UHAprgoS7 in event: 
+[16-Oct-2025 19:36:22 UTC] ✅ Webhook processed successfully in 0.042838096618652s
+[16-Oct-2025 19:51:58 UTC] === WEBHOOK RECEIVED 2025-10-16 19:51:58 ===
+[16-Oct-2025 19:51:58 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 19:51:58 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 19:51:58 UTC] 🆔 Event ID: evt_1SIxDOH0kpgdEo6UKjouzDVI
+[16-Oct-2025 19:51:58 UTC] 🔄 Subscription updated: sub_1REbzDH0kpgdEo6UkuFzueIQ - Status: active
+[16-Oct-2025 19:51:58 UTC] ⚠️  No DB record found for sub_id: sub_1REbzDH0kpgdEo6UkuFzueIQ in event: 
+[16-Oct-2025 19:51:58 UTC] ✅ Webhook processed successfully in 0.0076799392700195s
+[16-Oct-2025 20:15:58 UTC] === WEBHOOK RECEIVED 2025-10-16 20:15:58 ===
+[16-Oct-2025 20:15:59 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:15:59 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 20:15:59 UTC] 🆔 Event ID: evt_1SIxacH0kpgdEo6UcJI3lnRD
+[16-Oct-2025 20:15:59 UTC] 🔄 Subscription updated: sub_1REcMcH0kpgdEo6UtaoKsBw4 - Status: active
+[16-Oct-2025 20:15:59 UTC] ⚠️  No DB record found for sub_id: sub_1REcMcH0kpgdEo6UtaoKsBw4 in event: 
+[16-Oct-2025 20:15:59 UTC] ✅ Webhook processed successfully in 0.11975312232971s
+[16-Oct-2025 20:23:57 UTC] === WEBHOOK RECEIVED 2025-10-16 20:23:57 ===
+[16-Oct-2025 20:23:57 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:23:57 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 20:23:57 UTC] 🆔 Event ID: evt_1SIxiKH0kpgdEo6USBcd7haC
+[16-Oct-2025 20:23:57 UTC] 🔄 Subscription updated: sub_1REcUkH0kpgdEo6UwZUmVvYx - Status: active
+[16-Oct-2025 20:23:57 UTC] ⚠️  No DB record found for sub_id: sub_1REcUkH0kpgdEo6UwZUmVvYx in event: 
+[16-Oct-2025 20:23:57 UTC] ✅ Webhook processed successfully in 0.11234188079834s
+[16-Oct-2025 20:26:27 UTC] === WEBHOOK RECEIVED 2025-10-16 20:26:27 ===
+[16-Oct-2025 20:26:27 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:26:27 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 20:26:27 UTC] 🆔 Event ID: evt_1SIxkkH0kpgdEo6Uma1H0nGF
+[16-Oct-2025 20:26:27 UTC] 🔄 Subscription updated: sub_1REcWaH0kpgdEo6UOfMAjAnz - Status: active
+[16-Oct-2025 20:26:27 UTC] ⚠️  No DB record found for sub_id: sub_1REcWaH0kpgdEo6UOfMAjAnz in event: 
+[16-Oct-2025 20:26:27 UTC] ✅ Webhook processed successfully in 0.0081930160522461s
+[16-Oct-2025 20:31:00 UTC] === WEBHOOK RECEIVED 2025-10-16 20:31:00 ===
+[16-Oct-2025 20:31:00 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:31:00 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 20:31:00 UTC] 🆔 Event ID: evt_1SIxp9H0kpgdEo6UClgyz3QW
+[16-Oct-2025 20:31:00 UTC] 🔄 Subscription updated: sub_1REcaqH0kpgdEo6U6ZbvMH2z - Status: active
+[16-Oct-2025 20:31:00 UTC] ⚠️  No DB record found for sub_id: sub_1REcaqH0kpgdEo6U6ZbvMH2z in event: 
+[16-Oct-2025 20:31:00 UTC] ✅ Webhook processed successfully in 0.034584045410156s
+[16-Oct-2025 20:36:51 UTC] === WEBHOOK RECEIVED 2025-10-16 20:36:51 ===
+[16-Oct-2025 20:36:51 UTC] === WEBHOOK RECEIVED 2025-10-16 20:36:51 ===
+[16-Oct-2025 20:36:51 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:36:51 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:36:51 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 20:36:51 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 20:36:51 UTC] 🆔 Event ID: evt_1SIxuoH0kpgdEo6UZnnHJL28
+[16-Oct-2025 20:36:51 UTC] 🆔 Event ID: evt_1SIxuoH0kpgdEo6UjM0Ixo2a
+[16-Oct-2025 20:36:51 UTC] 💳 Invoice paid for subscription: sub_1REbkHH0kpgdEo6UHAprgoS7
+[16-Oct-2025 20:36:51 UTC] 💳 Invoice paid for subscription: sub_1REbkHH0kpgdEo6UHAprgoS7
+[16-Oct-2025 20:36:51 UTC] ⚠️  No DB record found for sub_id: sub_1REbkHH0kpgdEo6UHAprgoS7 in event: 
+[16-Oct-2025 20:36:51 UTC] ⚠️  No DB record found for sub_id: sub_1REbkHH0kpgdEo6UHAprgoS7 in event: 
+[16-Oct-2025 20:36:53 UTC] ❌ cURL trigger ERROR for invoice in_1SIwyGH0kpgdEo6UTt8t8xm5: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 20:36:53 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIwyGH0kpgdEo6UTt8t8xm5
+[16-Oct-2025 20:36:53 UTC] ✅ Webhook processed successfully in 2.0127251148224s
+[16-Oct-2025 20:36:53 UTC] ❌ cURL trigger ERROR for invoice in_1SIwyGH0kpgdEo6UTt8t8xm5: Operation timed out after 2005 milliseconds with 21 bytes received
+[16-Oct-2025 20:36:53 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIwyGH0kpgdEo6UTt8t8xm5
+[16-Oct-2025 20:36:53 UTC] ✅ Webhook processed successfully in 2.0192091464996s
+[16-Oct-2025 20:52:31 UTC] === WEBHOOK RECEIVED 2025-10-16 20:52:31 ===
+[16-Oct-2025 20:52:31 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:52:31 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 20:52:31 UTC] 🆔 Event ID: evt_1SIy9yH0kpgdEo6U7lc50cUw
+[16-Oct-2025 20:52:31 UTC] 💳 Invoice paid for subscription: sub_1REbzDH0kpgdEo6UkuFzueIQ
+[16-Oct-2025 20:52:31 UTC] ⚠️  No DB record found for sub_id: sub_1REbzDH0kpgdEo6UkuFzueIQ in event: 
+[16-Oct-2025 20:52:31 UTC] === WEBHOOK RECEIVED 2025-10-16 20:52:31 ===
+[16-Oct-2025 20:52:31 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:52:31 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 20:52:31 UTC] 🆔 Event ID: evt_1SIy9yH0kpgdEo6UgJx1xUOf
+[16-Oct-2025 20:52:31 UTC] 💳 Invoice paid for subscription: sub_1REbzDH0kpgdEo6UkuFzueIQ
+[16-Oct-2025 20:52:31 UTC] ⚠️  No DB record found for sub_id: sub_1REbzDH0kpgdEo6UkuFzueIQ in event: 
+[16-Oct-2025 20:52:33 UTC] ❌ cURL trigger ERROR for invoice in_1SIxDNH0kpgdEo6Ux8NLYrFd: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 20:52:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxDNH0kpgdEo6Ux8NLYrFd
+[16-Oct-2025 20:52:33 UTC] ✅ Webhook processed successfully in 2.023430109024s
+[16-Oct-2025 20:52:33 UTC] ❌ cURL trigger ERROR for invoice in_1SIxDNH0kpgdEo6Ux8NLYrFd: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 20:52:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxDNH0kpgdEo6Ux8NLYrFd
+[16-Oct-2025 20:52:33 UTC] ✅ Webhook processed successfully in 2.008355140686s
+[16-Oct-2025 20:58:33 UTC] === WEBHOOK RECEIVED 2025-10-16 20:58:33 ===
+[16-Oct-2025 20:58:33 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:58:33 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 20:58:33 UTC] 🆔 Event ID: evt_1SIyFpH0kpgdEo6UVSCZUqLd
+[16-Oct-2025 20:58:33 UTC] 🔄 Subscription updated: sub_1REd2JH0kpgdEo6Uee1EYwVT - Status: active
+[16-Oct-2025 20:58:33 UTC] ⚠️  No DB record found for sub_id: sub_1REd2JH0kpgdEo6Uee1EYwVT in event: 
+[16-Oct-2025 20:58:33 UTC] ✅ Webhook processed successfully in 0.0090041160583496s
+[16-Oct-2025 20:59:33 UTC] === WEBHOOK RECEIVED 2025-10-16 20:59:33 ===
+[16-Oct-2025 20:59:33 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 20:59:33 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 20:59:33 UTC] 🆔 Event ID: evt_1SIyGnH0kpgdEo6U3cuSfJWh
+[16-Oct-2025 20:59:33 UTC] 🔄 Subscription updated: sub_1REd2yH0kpgdEo6UOKzXCeXz - Status: active
+[16-Oct-2025 20:59:33 UTC] ⚠️  No DB record found for sub_id: sub_1REd2yH0kpgdEo6UOKzXCeXz in event: 
+[16-Oct-2025 20:59:33 UTC] ✅ Webhook processed successfully in 0.014083862304688s
+[16-Oct-2025 21:16:33 UTC] === WEBHOOK RECEIVED 2025-10-16 21:16:33 ===
+[16-Oct-2025 21:16:33 UTC] === WEBHOOK RECEIVED 2025-10-16 21:16:33 ===
+[16-Oct-2025 21:16:33 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:16:33 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 21:16:33 UTC] 🆔 Event ID: evt_1SIyXEH0kpgdEo6UCTFsEG6A
+[16-Oct-2025 21:16:33 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:16:33 UTC] 💳 Invoice paid for subscription: sub_1REcMcH0kpgdEo6UtaoKsBw4
+[16-Oct-2025 21:16:33 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 21:16:33 UTC] 🆔 Event ID: evt_1SIyXFH0kpgdEo6UdWt2gyLn
+[16-Oct-2025 21:16:33 UTC] 💳 Invoice paid for subscription: sub_1REcMcH0kpgdEo6UtaoKsBw4
+[16-Oct-2025 21:16:33 UTC] ⚠️  No DB record found for sub_id: sub_1REcMcH0kpgdEo6UtaoKsBw4 in event: 
+[16-Oct-2025 21:16:33 UTC] ⚠️  No DB record found for sub_id: sub_1REcMcH0kpgdEo6UtaoKsBw4 in event: 
+[16-Oct-2025 21:16:35 UTC] ❌ cURL trigger ERROR for invoice in_1SIxabH0kpgdEo6UwtqmkDJW: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 21:16:35 UTC] ❌ cURL trigger ERROR for invoice in_1SIxabH0kpgdEo6UwtqmkDJW: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 21:16:35 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxabH0kpgdEo6UwtqmkDJW
+[16-Oct-2025 21:16:35 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxabH0kpgdEo6UwtqmkDJW
+[16-Oct-2025 21:16:35 UTC] ✅ Webhook processed successfully in 2.0761229991913s
+[16-Oct-2025 21:16:35 UTC] ✅ Webhook processed successfully in 2.0334599018097s
+[16-Oct-2025 21:24:36 UTC] === WEBHOOK RECEIVED 2025-10-16 21:24:36 ===
+[16-Oct-2025 21:24:36 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:24:36 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 21:24:36 UTC] 🆔 Event ID: evt_1SIyf1H0kpgdEo6U6yCTztZe
+[16-Oct-2025 21:24:36 UTC] 💳 Invoice paid for subscription: sub_1REcUkH0kpgdEo6UwZUmVvYx
+[16-Oct-2025 21:24:36 UTC] ⚠️  No DB record found for sub_id: sub_1REcUkH0kpgdEo6UwZUmVvYx in event: 
+[16-Oct-2025 21:24:36 UTC] === WEBHOOK RECEIVED 2025-10-16 21:24:36 ===
+[16-Oct-2025 21:24:36 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:24:36 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 21:24:36 UTC] 🆔 Event ID: evt_1SIyf2H0kpgdEo6UJX9PpucR
+[16-Oct-2025 21:24:36 UTC] 💳 Invoice paid for subscription: sub_1REcUkH0kpgdEo6UwZUmVvYx
+[16-Oct-2025 21:24:36 UTC] ⚠️  No DB record found for sub_id: sub_1REcUkH0kpgdEo6UwZUmVvYx in event: 
+[16-Oct-2025 21:24:38 UTC] ❌ cURL trigger ERROR for invoice in_1SIxiJH0kpgdEo6U55TVInIF: Operation timed out after 2003 milliseconds with 21 bytes received
+[16-Oct-2025 21:24:38 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxiJH0kpgdEo6U55TVInIF
+[16-Oct-2025 21:24:38 UTC] ✅ Webhook processed successfully in 2.0229811668396s
+[16-Oct-2025 21:24:38 UTC] ❌ cURL trigger ERROR for invoice in_1SIxiJH0kpgdEo6U55TVInIF: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 21:24:38 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxiJH0kpgdEo6U55TVInIF
+[16-Oct-2025 21:24:38 UTC] ✅ Webhook processed successfully in 2.007532119751s
+[16-Oct-2025 21:26:59 UTC] === WEBHOOK RECEIVED 2025-10-16 21:26:59 ===
+[16-Oct-2025 21:26:59 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:26:59 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 21:26:59 UTC] 🆔 Event ID: evt_1SIyhKH0kpgdEo6UdXNzIfm3
+[16-Oct-2025 21:26:59 UTC] 💳 Invoice paid for subscription: sub_1REcWaH0kpgdEo6UOfMAjAnz
+[16-Oct-2025 21:26:59 UTC] ⚠️  No DB record found for sub_id: sub_1REcWaH0kpgdEo6UOfMAjAnz in event: 
+[16-Oct-2025 21:26:59 UTC] === WEBHOOK RECEIVED 2025-10-16 21:26:59 ===
+[16-Oct-2025 21:26:59 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:26:59 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 21:26:59 UTC] 🆔 Event ID: evt_1SIyhLH0kpgdEo6UsLs6nlRB
+[16-Oct-2025 21:26:59 UTC] 💳 Invoice paid for subscription: sub_1REcWaH0kpgdEo6UOfMAjAnz
+[16-Oct-2025 21:26:59 UTC] ⚠️  No DB record found for sub_id: sub_1REcWaH0kpgdEo6UOfMAjAnz in event: 
+[16-Oct-2025 21:27:01 UTC] ❌ cURL trigger ERROR for invoice in_1SIxkjH0kpgdEo6UuGvHMnXB: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 21:27:01 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxkjH0kpgdEo6UuGvHMnXB
+[16-Oct-2025 21:27:01 UTC] ✅ Webhook processed successfully in 2.0126030445099s
+[16-Oct-2025 21:27:01 UTC] ❌ cURL trigger ERROR for invoice in_1SIxkjH0kpgdEo6UuGvHMnXB: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 21:27:01 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxkjH0kpgdEo6UuGvHMnXB
+[16-Oct-2025 21:27:01 UTC] ✅ Webhook processed successfully in 2.0086510181427s
+[16-Oct-2025 21:28:06 UTC] === WEBHOOK RECEIVED 2025-10-16 21:28:06 ===
+[16-Oct-2025 21:28:06 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:28:06 UTC] 📨 Event Type: customer.subscription.updated
+[16-Oct-2025 21:28:06 UTC] 🆔 Event ID: evt_1SIyiQH0kpgdEo6UEWRGsSgj
+[16-Oct-2025 21:28:06 UTC] 🔄 Subscription updated: sub_1REdUtH0kpgdEo6UlON3eKxR - Status: active
+[16-Oct-2025 21:28:06 UTC] ⚠️  No DB record found for sub_id: sub_1REdUtH0kpgdEo6UlON3eKxR in event: 
+[16-Oct-2025 21:28:06 UTC] ✅ Webhook processed successfully in 0.0093040466308594s
+[16-Oct-2025 21:31:53 UTC] === WEBHOOK RECEIVED 2025-10-16 21:31:53 ===
+[16-Oct-2025 21:31:53 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:31:53 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 21:31:53 UTC] 🆔 Event ID: evt_1SIym5H0kpgdEo6UynOH5oXL
+[16-Oct-2025 21:31:53 UTC] 💳 Invoice paid for subscription: sub_1REcaqH0kpgdEo6U6ZbvMH2z
+[16-Oct-2025 21:31:53 UTC] ⚠️  No DB record found for sub_id: sub_1REcaqH0kpgdEo6U6ZbvMH2z in event: 
+[16-Oct-2025 21:31:53 UTC] === WEBHOOK RECEIVED 2025-10-16 21:31:53 ===
+[16-Oct-2025 21:31:53 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:31:53 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 21:31:53 UTC] 🆔 Event ID: evt_1SIym5H0kpgdEo6U05pWU2HG
+[16-Oct-2025 21:31:53 UTC] 💳 Invoice paid for subscription: sub_1REcaqH0kpgdEo6U6ZbvMH2z
+[16-Oct-2025 21:31:53 UTC] ⚠️  No DB record found for sub_id: sub_1REcaqH0kpgdEo6U6ZbvMH2z in event: 
+[16-Oct-2025 21:31:55 UTC] ❌ cURL trigger ERROR for invoice in_1SIxp9H0kpgdEo6UAIN5FJmE: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 21:31:55 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxp9H0kpgdEo6UAIN5FJmE
+[16-Oct-2025 21:31:55 UTC] ✅ Webhook processed successfully in 2.0149140357971s
+[16-Oct-2025 21:31:55 UTC] ❌ cURL trigger ERROR for invoice in_1SIxp9H0kpgdEo6UAIN5FJmE: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 21:31:55 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIxp9H0kpgdEo6UAIN5FJmE
+[16-Oct-2025 21:31:55 UTC] ✅ Webhook processed successfully in 2.0092821121216s
+[16-Oct-2025 21:58:40 UTC] === WEBHOOK RECEIVED 2025-10-16 21:58:40 ===
+[16-Oct-2025 21:58:40 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:58:40 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 21:58:40 UTC] 🆔 Event ID: evt_1SIzBzH0kpgdEo6UfJ7BrmvU
+[16-Oct-2025 21:58:40 UTC] 💳 Invoice paid for subscription: sub_1REd2JH0kpgdEo6Uee1EYwVT
+[16-Oct-2025 21:58:40 UTC] ⚠️  No DB record found for sub_id: sub_1REd2JH0kpgdEo6Uee1EYwVT in event: 
+[16-Oct-2025 21:58:40 UTC] === WEBHOOK RECEIVED 2025-10-16 21:58:40 ===
+[16-Oct-2025 21:58:40 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 21:58:40 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 21:58:40 UTC] 🆔 Event ID: evt_1SIzBzH0kpgdEo6U9omPcjuR
+[16-Oct-2025 21:58:40 UTC] 💳 Invoice paid for subscription: sub_1REd2JH0kpgdEo6Uee1EYwVT
+[16-Oct-2025 21:58:40 UTC] ⚠️  No DB record found for sub_id: sub_1REd2JH0kpgdEo6Uee1EYwVT in event: 
+[16-Oct-2025 21:58:42 UTC] ❌ cURL trigger ERROR for invoice in_1SIyFoH0kpgdEo6UO8lKlFCT: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 21:58:42 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIyFoH0kpgdEo6UO8lKlFCT
+[16-Oct-2025 21:58:42 UTC] ✅ Webhook processed successfully in 2.0862181186676s
+[16-Oct-2025 21:58:42 UTC] ❌ cURL trigger ERROR for invoice in_1SIyFoH0kpgdEo6UO8lKlFCT: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 21:58:42 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIyFoH0kpgdEo6UO8lKlFCT
+[16-Oct-2025 21:58:42 UTC] ✅ Webhook processed successfully in 2.0082638263702s
+[16-Oct-2025 22:00:04 UTC] === WEBHOOK RECEIVED 2025-10-16 22:00:04 ===
+[16-Oct-2025 22:00:04 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 22:00:04 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 22:00:04 UTC] 🆔 Event ID: evt_1SIzDLH0kpgdEo6U6faPCQKO
+[16-Oct-2025 22:00:04 UTC] 💳 Invoice paid for subscription: sub_1REd2yH0kpgdEo6UOKzXCeXz
+[16-Oct-2025 22:00:04 UTC] ⚠️  No DB record found for sub_id: sub_1REd2yH0kpgdEo6UOKzXCeXz in event: 
+[16-Oct-2025 22:00:04 UTC] === WEBHOOK RECEIVED 2025-10-16 22:00:04 ===
+[16-Oct-2025 22:00:04 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 22:00:04 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 22:00:04 UTC] 🆔 Event ID: evt_1SIzDMH0kpgdEo6UoAQcSa41
+[16-Oct-2025 22:00:04 UTC] 💳 Invoice paid for subscription: sub_1REd2yH0kpgdEo6UOKzXCeXz
+[16-Oct-2025 22:00:04 UTC] ⚠️  No DB record found for sub_id: sub_1REd2yH0kpgdEo6UOKzXCeXz in event: 
+[16-Oct-2025 22:00:06 UTC] ❌ cURL trigger ERROR for invoice in_1SIyGmH0kpgdEo6URAMEpPgQ: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 22:00:06 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIyGmH0kpgdEo6URAMEpPgQ
+[16-Oct-2025 22:00:06 UTC] ✅ Webhook processed successfully in 2.0149159431458s
+[16-Oct-2025 22:00:06 UTC] ❌ cURL trigger ERROR for invoice in_1SIyGmH0kpgdEo6URAMEpPgQ: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 22:00:06 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIyGmH0kpgdEo6URAMEpPgQ
+[16-Oct-2025 22:00:06 UTC] ✅ Webhook processed successfully in 2.0079820156097s
+[16-Oct-2025 22:28:46 UTC] === WEBHOOK RECEIVED 2025-10-16 22:28:46 ===
+[16-Oct-2025 22:28:46 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 22:28:46 UTC] 📨 Event Type: invoice.payment_succeeded
+[16-Oct-2025 22:28:46 UTC] 🆔 Event ID: evt_1SIzf7H0kpgdEo6U3DwwgbGx
+[16-Oct-2025 22:28:46 UTC] 💳 Invoice paid for subscription: sub_1REdUtH0kpgdEo6UlON3eKxR
+[16-Oct-2025 22:28:46 UTC] ⚠️  No DB record found for sub_id: sub_1REdUtH0kpgdEo6UlON3eKxR in event: 
+[16-Oct-2025 22:28:47 UTC] === WEBHOOK RECEIVED 2025-10-16 22:28:47 ===
+[16-Oct-2025 22:28:47 UTC] ✅ Firma verificada correctamente
+[16-Oct-2025 22:28:47 UTC] 📨 Event Type: invoice.paid
+[16-Oct-2025 22:28:47 UTC] 🆔 Event ID: evt_1SIzf7H0kpgdEo6UNnvkZpcp
+[16-Oct-2025 22:28:47 UTC] 💳 Invoice paid for subscription: sub_1REdUtH0kpgdEo6UlON3eKxR
+[16-Oct-2025 22:28:47 UTC] ⚠️  No DB record found for sub_id: sub_1REdUtH0kpgdEo6UlON3eKxR in event: 
+[16-Oct-2025 22:28:48 UTC] ❌ cURL trigger ERROR for invoice in_1SIyiPH0kpgdEo6U21YK5mMC: Operation timed out after 2001 milliseconds with 21 bytes received
+[16-Oct-2025 22:28:48 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIyiPH0kpgdEo6U21YK5mMC
+[16-Oct-2025 22:28:48 UTC] ✅ Webhook processed successfully in 2.0840950012207s
+[16-Oct-2025 22:28:49 UTC] ❌ cURL trigger ERROR for invoice in_1SIyiPH0kpgdEo6U21YK5mMC: Operation timed out after 2002 milliseconds with 21 bytes received
+[16-Oct-2025 22:28:49 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SIyiPH0kpgdEo6U21YK5mMC
+[16-Oct-2025 22:28:49 UTC] ✅ Webhook processed successfully in 2.0104279518127s
+[20-Oct-2025 15:32:15 UTC] === WEBHOOK RECEIVED 2025-10-20 15:32:15 ===
+[20-Oct-2025 15:32:15 UTC] ✅ Firma verificada correctamente
+[20-Oct-2025 15:32:15 UTC] 📨 Event Type: customer.subscription.updated
+[20-Oct-2025 15:32:15 UTC] 🆔 Event ID: evt_1SKL4EH0kpgdEo6Ur7NBze0r
+[20-Oct-2025 15:32:15 UTC] 🔄 Subscription updated: sub_1RQs8OH0kpgdEo6U00FwL9ty - Status: active
+[20-Oct-2025 15:32:15 UTC] ⚠️  No DB record found for sub_id: sub_1RQs8OH0kpgdEo6U00FwL9ty in event: 
+[20-Oct-2025 15:32:15 UTC] ✅ Webhook processed successfully in 0.087345123291016s
+[20-Oct-2025 15:36:57 UTC] === WEBHOOK RECEIVED 2025-10-20 15:36:57 ===
+[20-Oct-2025 15:36:57 UTC] ✅ Firma verificada correctamente
+[20-Oct-2025 15:36:57 UTC] 📨 Event Type: customer.subscription.updated
+[20-Oct-2025 15:36:57 UTC] 🆔 Event ID: evt_1SKL8mH0kpgdEo6UC6mf14co
+[20-Oct-2025 15:36:57 UTC] 🔄 Subscription updated: sub_1RFzvAH0kpgdEo6UO99ZqnK9 - Status: active
+[20-Oct-2025 15:36:57 UTC] ⚠️  No DB record found for sub_id: sub_1RFzvAH0kpgdEo6UO99ZqnK9 in event: 
+[20-Oct-2025 15:36:57 UTC] ✅ Webhook processed successfully in 0.0085201263427734s
+[20-Oct-2025 16:32:38 UTC] === WEBHOOK RECEIVED 2025-10-20 16:32:38 ===
+[20-Oct-2025 16:32:38 UTC] ✅ Firma verificada correctamente
+[20-Oct-2025 16:32:38 UTC] 📨 Event Type: invoice.paid
+[20-Oct-2025 16:32:38 UTC] 🆔 Event ID: evt_1SKM0fH0kpgdEo6Un2oq6QZO
+[20-Oct-2025 16:32:38 UTC] 💳 Invoice paid for subscription: sub_1RQs8OH0kpgdEo6U00FwL9ty
+[20-Oct-2025 16:32:38 UTC] ⚠️  No DB record found for sub_id: sub_1RQs8OH0kpgdEo6U00FwL9ty in event: 
+[20-Oct-2025 16:32:38 UTC] === WEBHOOK RECEIVED 2025-10-20 16:32:38 ===
+[20-Oct-2025 16:32:38 UTC] ✅ Firma verificada correctamente
+[20-Oct-2025 16:32:38 UTC] 📨 Event Type: invoice.payment_succeeded
+[20-Oct-2025 16:32:38 UTC] 🆔 Event ID: evt_1SKM0fH0kpgdEo6UPGObYUwY
+[20-Oct-2025 16:32:38 UTC] 💳 Invoice paid for subscription: sub_1RQs8OH0kpgdEo6U00FwL9ty
+[20-Oct-2025 16:32:38 UTC] ⚠️  No DB record found for sub_id: sub_1RQs8OH0kpgdEo6U00FwL9ty in event: 
+[20-Oct-2025 16:32:40 UTC] ❌ cURL trigger ERROR for invoice in_1SKL4EH0kpgdEo6U0K9RX3IS: Operation timed out after 2002 milliseconds with 21 bytes received
+[20-Oct-2025 16:32:40 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKL4EH0kpgdEo6U0K9RX3IS
+[20-Oct-2025 16:32:40 UTC] ✅ Webhook processed successfully in 2.0124690532684s
+[20-Oct-2025 16:32:40 UTC] ❌ cURL trigger ERROR for invoice in_1SKL4EH0kpgdEo6U0K9RX3IS: Operation timed out after 2002 milliseconds with 21 bytes received
+[20-Oct-2025 16:32:40 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKL4EH0kpgdEo6U0K9RX3IS
+[20-Oct-2025 16:32:40 UTC] ✅ Webhook processed successfully in 2.008780002594s
+[20-Oct-2025 16:38:07 UTC] === WEBHOOK RECEIVED 2025-10-20 16:38:07 ===
+[20-Oct-2025 16:38:07 UTC] ✅ Firma verificada correctamente
+[20-Oct-2025 16:38:07 UTC] 📨 Event Type: invoice.paid
+[20-Oct-2025 16:38:07 UTC] 🆔 Event ID: evt_1SKM5zH0kpgdEo6UXqHnN3QR
+[20-Oct-2025 16:38:07 UTC] 💳 Invoice paid for subscription: sub_1RFzvAH0kpgdEo6UO99ZqnK9
+[20-Oct-2025 16:38:07 UTC] ⚠️  No DB record found for sub_id: sub_1RFzvAH0kpgdEo6UO99ZqnK9 in event: 
+[20-Oct-2025 16:38:07 UTC] === WEBHOOK RECEIVED 2025-10-20 16:38:07 ===
+[20-Oct-2025 16:38:07 UTC] ✅ Firma verificada correctamente
+[20-Oct-2025 16:38:07 UTC] 📨 Event Type: invoice.payment_succeeded
+[20-Oct-2025 16:38:07 UTC] 🆔 Event ID: evt_1SKM5zH0kpgdEo6U0M6EkdbC
+[20-Oct-2025 16:38:07 UTC] 💳 Invoice paid for subscription: sub_1RFzvAH0kpgdEo6UO99ZqnK9
+[20-Oct-2025 16:38:07 UTC] ⚠️  No DB record found for sub_id: sub_1RFzvAH0kpgdEo6UO99ZqnK9 in event: 
+[20-Oct-2025 16:38:09 UTC] ❌ cURL trigger ERROR for invoice in_1SKL8lH0kpgdEo6UeFsKZbJh: Operation timed out after 2002 milliseconds with 21 bytes received
+[20-Oct-2025 16:38:09 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKL8lH0kpgdEo6UeFsKZbJh
+[20-Oct-2025 16:38:09 UTC] ✅ Webhook processed successfully in 2.0090680122375s
+[20-Oct-2025 16:38:09 UTC] ❌ cURL trigger ERROR for invoice in_1SKL8lH0kpgdEo6UeFsKZbJh: Operation timed out after 2001 milliseconds with 21 bytes received
+[20-Oct-2025 16:38:09 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKL8lH0kpgdEo6UeFsKZbJh
+[20-Oct-2025 16:38:09 UTC] ✅ Webhook processed successfully in 2.0083019733429s
+[21-Oct-2025 23:04:07 UTC] === WEBHOOK RECEIVED 2025-10-21 23:04:07 ===
+[21-Oct-2025 23:04:07 UTC] ✅ Firma verificada correctamente
+[21-Oct-2025 23:04:07 UTC] 📨 Event Type: customer.subscription.updated
+[21-Oct-2025 23:04:07 UTC] 🆔 Event ID: evt_1SKob4H0kpgdEo6UYGR8furd
+[21-Oct-2025 23:04:07 UTC] 🔄 Subscription updated: sub_1RGTNhH0kpgdEo6UO7q8OfPX - Status: active
+[21-Oct-2025 23:04:07 UTC] ⚠️  No DB record found for sub_id: sub_1RGTNhH0kpgdEo6UO7q8OfPX in event: 
+[21-Oct-2025 23:04:07 UTC] ✅ Webhook processed successfully in 0.10510897636414s
+[22-Oct-2025 00:04:18 UTC] === WEBHOOK RECEIVED 2025-10-22 00:04:18 ===
+[22-Oct-2025 00:04:18 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 00:04:18 UTC] 📨 Event Type: invoice.paid
+[22-Oct-2025 00:04:18 UTC] 🆔 Event ID: evt_1SKpXKH0kpgdEo6UZZWqTFjb
+[22-Oct-2025 00:04:18 UTC] 💳 Invoice paid for subscription: sub_1RGTNhH0kpgdEo6UO7q8OfPX
+[22-Oct-2025 00:04:18 UTC] ⚠️  No DB record found for sub_id: sub_1RGTNhH0kpgdEo6UO7q8OfPX in event: 
+[22-Oct-2025 00:04:18 UTC] === WEBHOOK RECEIVED 2025-10-22 00:04:18 ===
+[22-Oct-2025 00:04:18 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 00:04:18 UTC] 📨 Event Type: invoice.payment_succeeded
+[22-Oct-2025 00:04:18 UTC] 🆔 Event ID: evt_1SKpXKH0kpgdEo6UkOLvsriX
+[22-Oct-2025 00:04:18 UTC] 💳 Invoice paid for subscription: sub_1RGTNhH0kpgdEo6UO7q8OfPX
+[22-Oct-2025 00:04:18 UTC] ⚠️  No DB record found for sub_id: sub_1RGTNhH0kpgdEo6UO7q8OfPX in event: 
+[22-Oct-2025 00:04:20 UTC] ❌ cURL trigger ERROR for invoice in_1SKob3H0kpgdEo6UcRy8MG0E: Operation timed out after 2002 milliseconds with 21 bytes received
+[22-Oct-2025 00:04:20 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKob3H0kpgdEo6UcRy8MG0E
+[22-Oct-2025 00:04:20 UTC] ✅ Webhook processed successfully in 2.1161959171295s
+[22-Oct-2025 00:04:20 UTC] ❌ cURL trigger ERROR for invoice in_1SKob3H0kpgdEo6UcRy8MG0E: Operation timed out after 2001 milliseconds with 21 bytes received
+[22-Oct-2025 00:04:20 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKob3H0kpgdEo6UcRy8MG0E
+[22-Oct-2025 00:04:20 UTC] ✅ Webhook processed successfully in 2.0084331035614s
+[22-Oct-2025 11:01:58 UTC] === WEBHOOK RECEIVED 2025-10-22 11:01:58 ===
+[22-Oct-2025 11:01:58 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 11:01:58 UTC] 📨 Event Type: customer.subscription.updated
+[22-Oct-2025 11:01:58 UTC] 🆔 Event ID: evt_1SKznlH0kpgdEo6UhYX06Ycw
+[22-Oct-2025 11:01:58 UTC] 🔄 Subscription updated: sub_1RGeaGH0kpgdEo6UrKO17M2b - Status: active
+[22-Oct-2025 11:01:58 UTC] ⚠️  No DB record found for sub_id: sub_1RGeaGH0kpgdEo6UrKO17M2b in event: 
+[22-Oct-2025 11:01:58 UTC] ✅ Webhook processed successfully in 0.11189603805542s
+[22-Oct-2025 11:06:59 UTC] === WEBHOOK RECEIVED 2025-10-22 11:06:59 ===
+[22-Oct-2025 11:06:59 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 11:06:59 UTC] 📨 Event Type: customer.subscription.updated
+[22-Oct-2025 11:06:59 UTC] 🆔 Event ID: evt_1SKzscH0kpgdEo6UVunbGpJL
+[22-Oct-2025 11:06:59 UTC] 🔄 Subscription updated: sub_1RGeeeH0kpgdEo6UZhVxKpET - Status: active
+[22-Oct-2025 11:06:59 UTC] ⚠️  No DB record found for sub_id: sub_1RGeeeH0kpgdEo6UZhVxKpET in event: 
+[22-Oct-2025 11:06:59 UTC] ✅ Webhook processed successfully in 0.01161789894104s
+[22-Oct-2025 11:49:08 UTC] === WEBHOOK RECEIVED 2025-10-22 11:49:08 ===
+[22-Oct-2025 11:49:08 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 11:49:08 UTC] 📨 Event Type: customer.subscription.updated
+[22-Oct-2025 11:49:08 UTC] 🆔 Event ID: evt_1SL0XPH0kpgdEo6UoTKkKDS8
+[22-Oct-2025 11:49:08 UTC] 🔄 Subscription updated: sub_1RGfJGH0kpgdEo6ULJh8xCFi - Status: active
+[22-Oct-2025 11:49:08 UTC] ⚠️  No DB record found for sub_id: sub_1RGfJGH0kpgdEo6ULJh8xCFi in event: 
+[22-Oct-2025 11:49:08 UTC] ✅ Webhook processed successfully in 0.10349893569946s
+[22-Oct-2025 12:02:14 UTC] === WEBHOOK RECEIVED 2025-10-22 12:02:14 ===
+[22-Oct-2025 12:02:14 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 12:02:14 UTC] 📨 Event Type: invoice.paid
+[22-Oct-2025 12:02:14 UTC] 🆔 Event ID: evt_1SL0k5H0kpgdEo6UNCODVJ1I
+[22-Oct-2025 12:02:14 UTC] 💳 Invoice paid for subscription: sub_1RGeaGH0kpgdEo6UrKO17M2b
+[22-Oct-2025 12:02:14 UTC] ⚠️  No DB record found for sub_id: sub_1RGeaGH0kpgdEo6UrKO17M2b in event: 
+[22-Oct-2025 12:02:14 UTC] === WEBHOOK RECEIVED 2025-10-22 12:02:14 ===
+[22-Oct-2025 12:02:14 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 12:02:14 UTC] 📨 Event Type: invoice.payment_succeeded
+[22-Oct-2025 12:02:14 UTC] 🆔 Event ID: evt_1SL0k5H0kpgdEo6UtxBONPNa
+[22-Oct-2025 12:02:14 UTC] 💳 Invoice paid for subscription: sub_1RGeaGH0kpgdEo6UrKO17M2b
+[22-Oct-2025 12:02:14 UTC] ⚠️  No DB record found for sub_id: sub_1RGeaGH0kpgdEo6UrKO17M2b in event: 
+[22-Oct-2025 12:02:16 UTC] ❌ cURL trigger ERROR for invoice in_1SKznkH0kpgdEo6UOumIZgUu: Operation timed out after 2001 milliseconds with 21 bytes received
+[22-Oct-2025 12:02:16 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKznkH0kpgdEo6UOumIZgUu
+[22-Oct-2025 12:02:16 UTC] ✅ Webhook processed successfully in 2.0827431678772s
+[22-Oct-2025 12:02:16 UTC] ❌ cURL trigger ERROR for invoice in_1SKznkH0kpgdEo6UOumIZgUu: Operation timed out after 2001 milliseconds with 21 bytes received
+[22-Oct-2025 12:02:16 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKznkH0kpgdEo6UOumIZgUu
+[22-Oct-2025 12:02:16 UTC] ✅ Webhook processed successfully in 2.0082638263702s
+[22-Oct-2025 12:07:51 UTC] === WEBHOOK RECEIVED 2025-10-22 12:07:51 ===
+[22-Oct-2025 12:07:51 UTC] === WEBHOOK RECEIVED 2025-10-22 12:07:51 ===
+[22-Oct-2025 12:07:51 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 12:07:51 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 12:07:51 UTC] 📨 Event Type: invoice.paid
+[22-Oct-2025 12:07:51 UTC] 📨 Event Type: invoice.payment_succeeded
+[22-Oct-2025 12:07:51 UTC] 🆔 Event ID: evt_1SL0pWH0kpgdEo6UHx6IFs7o
+[22-Oct-2025 12:07:51 UTC] 🆔 Event ID: evt_1SL0pWH0kpgdEo6UFT2iWOiB
+[22-Oct-2025 12:07:51 UTC] 💳 Invoice paid for subscription: sub_1RGeeeH0kpgdEo6UZhVxKpET
+[22-Oct-2025 12:07:51 UTC] 💳 Invoice paid for subscription: sub_1RGeeeH0kpgdEo6UZhVxKpET
+[22-Oct-2025 12:07:51 UTC] ⚠️  No DB record found for sub_id: sub_1RGeeeH0kpgdEo6UZhVxKpET in event: 
+[22-Oct-2025 12:07:51 UTC] ⚠️  No DB record found for sub_id: sub_1RGeeeH0kpgdEo6UZhVxKpET in event: 
+[22-Oct-2025 12:07:53 UTC] ❌ cURL trigger ERROR for invoice in_1SKzscH0kpgdEo6U61DKqJdQ: Operation timed out after 2001 milliseconds with 21 bytes received
+[22-Oct-2025 12:07:53 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKzscH0kpgdEo6U61DKqJdQ
+[22-Oct-2025 12:07:53 UTC] ✅ Webhook processed successfully in 2.0761961936951s
+[22-Oct-2025 12:07:53 UTC] ❌ cURL trigger ERROR for invoice in_1SKzscH0kpgdEo6U61DKqJdQ: Operation timed out after 2002 milliseconds with 21 bytes received
+[22-Oct-2025 12:07:53 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SKzscH0kpgdEo6U61DKqJdQ
+[22-Oct-2025 12:07:53 UTC] ✅ Webhook processed successfully in 2.0791528224945s
+[22-Oct-2025 12:49:45 UTC] === WEBHOOK RECEIVED 2025-10-22 12:49:45 ===
+[22-Oct-2025 12:49:45 UTC] === WEBHOOK RECEIVED 2025-10-22 12:49:45 ===
+[22-Oct-2025 12:49:45 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 12:49:45 UTC] ✅ Firma verificada correctamente
+[22-Oct-2025 12:49:45 UTC] 📨 Event Type: invoice.paid
+[22-Oct-2025 12:49:45 UTC] 📨 Event Type: invoice.payment_succeeded
+[22-Oct-2025 12:49:45 UTC] 🆔 Event ID: evt_1SL1U4H0kpgdEo6U115NA4zD
+[22-Oct-2025 12:49:45 UTC] 🆔 Event ID: evt_1SL1U4H0kpgdEo6UnTMkpMuG
+[22-Oct-2025 12:49:45 UTC] 💳 Invoice paid for subscription: sub_1RGfJGH0kpgdEo6ULJh8xCFi
+[22-Oct-2025 12:49:45 UTC] 💳 Invoice paid for subscription: sub_1RGfJGH0kpgdEo6ULJh8xCFi
+[22-Oct-2025 12:49:45 UTC] ⚠️  No DB record found for sub_id: sub_1RGfJGH0kpgdEo6ULJh8xCFi in event: 
+[22-Oct-2025 12:49:45 UTC] ⚠️  No DB record found for sub_id: sub_1RGfJGH0kpgdEo6ULJh8xCFi in event: 
+[22-Oct-2025 12:49:47 UTC] ❌ cURL trigger ERROR for invoice in_1SL0XOH0kpgdEo6UwtZzzxkc: Operation timed out after 2001 milliseconds with 21 bytes received
+[22-Oct-2025 12:49:47 UTC] ❌ cURL trigger ERROR for invoice in_1SL0XOH0kpgdEo6UwtZzzxkc: Operation timed out after 2002 milliseconds with 21 bytes received
+[22-Oct-2025 12:49:47 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SL0XOH0kpgdEo6UwtZzzxkc
+[22-Oct-2025 12:49:47 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SL0XOH0kpgdEo6UwtZzzxkc
+[22-Oct-2025 12:49:47 UTC] ✅ Webhook processed successfully in 2.1156239509583s
+[22-Oct-2025 12:49:47 UTC] ✅ Webhook processed successfully in 2.0887250900269s
+[23-Oct-2025 08:25:10 UTC] === WEBHOOK RECEIVED 2025-10-23 08:25:10 ===
+[23-Oct-2025 08:25:11 UTC] ✅ Firma verificada correctamente
+[23-Oct-2025 08:25:11 UTC] 📨 Event Type: customer.subscription.updated
+[23-Oct-2025 08:25:11 UTC] 🆔 Event ID: evt_1SLJpZH0kpgdEo6UbIfJdEVz
+[23-Oct-2025 08:25:11 UTC] 🔄 Subscription updated: sub_1RGybdH0kpgdEo6UgZNaScY0 - Status: active
+[23-Oct-2025 08:25:11 UTC] ⚠️  No DB record found for sub_id: sub_1RGybdH0kpgdEo6UgZNaScY0 in event: 
+[23-Oct-2025 08:25:11 UTC] ✅ Webhook processed successfully in 0.12721300125122s
+[23-Oct-2025 09:25:27 UTC] === WEBHOOK RECEIVED 2025-10-23 09:25:27 ===
+[23-Oct-2025 09:25:27 UTC] === WEBHOOK RECEIVED 2025-10-23 09:25:27 ===
+[23-Oct-2025 09:25:27 UTC] ✅ Firma verificada correctamente
+[23-Oct-2025 09:25:27 UTC] ✅ Firma verificada correctamente
+[23-Oct-2025 09:25:27 UTC] 📨 Event Type: invoice.paid
+[23-Oct-2025 09:25:27 UTC] 📨 Event Type: invoice.payment_succeeded
+[23-Oct-2025 09:25:27 UTC] 🆔 Event ID: evt_1SLKluH0kpgdEo6UdLetXu4f
+[23-Oct-2025 09:25:27 UTC] 🆔 Event ID: evt_1SLKluH0kpgdEo6U8GKVUI2e
+[23-Oct-2025 09:25:27 UTC] 💳 Invoice paid for subscription: sub_1RGybdH0kpgdEo6UgZNaScY0
+[23-Oct-2025 09:25:27 UTC] 💳 Invoice paid for subscription: sub_1RGybdH0kpgdEo6UgZNaScY0
+[23-Oct-2025 09:25:27 UTC] ⚠️  No DB record found for sub_id: sub_1RGybdH0kpgdEo6UgZNaScY0 in event: 
+[23-Oct-2025 09:25:27 UTC] ⚠️  No DB record found for sub_id: sub_1RGybdH0kpgdEo6UgZNaScY0 in event: 
+[23-Oct-2025 09:25:29 UTC] ❌ cURL trigger ERROR for invoice in_1SLJpZH0kpgdEo6UgnkkVmmG: Operation timed out after 2002 milliseconds with 21 bytes received
+[23-Oct-2025 09:25:29 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SLJpZH0kpgdEo6UgnkkVmmG
+[23-Oct-2025 09:25:29 UTC] ❌ cURL trigger ERROR for invoice in_1SLJpZH0kpgdEo6UgnkkVmmG: Operation timed out after 2002 milliseconds with 21 bytes received
+[23-Oct-2025 09:25:29 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SLJpZH0kpgdEo6UgnkkVmmG
+[23-Oct-2025 09:25:29 UTC] ✅ Webhook processed successfully in 2.0687470436096s
+[23-Oct-2025 09:25:29 UTC] ✅ Webhook processed successfully in 2.1127760410309s
+[24-Oct-2025 23:51:28 UTC] === WEBHOOK RECEIVED 2025-10-24 23:51:28 ===
+[24-Oct-2025 23:51:28 UTC] ✅ Firma verificada correctamente
+[24-Oct-2025 23:51:28 UTC] 📨 Event Type: customer.subscription.updated
+[24-Oct-2025 23:51:28 UTC] 🆔 Event ID: evt_1SLulWH0kpgdEo6U2B4UqGCx
+[24-Oct-2025 23:51:28 UTC] 🔄 Subscription updated: sub_1RHZXvH0kpgdEo6U19i6py07 - Status: active
+[24-Oct-2025 23:51:28 UTC] ⚠️  No DB record found for sub_id: sub_1RHZXvH0kpgdEo6U19i6py07 in event: 
+[24-Oct-2025 23:51:28 UTC] ✅ Webhook processed successfully in 0.10785508155823s
+[25-Oct-2025 00:52:16 UTC] === WEBHOOK RECEIVED 2025-10-25 00:52:16 ===
+[25-Oct-2025 00:52:16 UTC] ✅ Firma verificada correctamente
+[25-Oct-2025 00:52:16 UTC] 📨 Event Type: invoice.paid
+[25-Oct-2025 00:52:16 UTC] 🆔 Event ID: evt_1SLviNH0kpgdEo6UOL3D1MQJ
+[25-Oct-2025 00:52:16 UTC] 💳 Invoice paid for subscription: sub_1RHZXvH0kpgdEo6U19i6py07
+[25-Oct-2025 00:52:16 UTC] ⚠️  No DB record found for sub_id: sub_1RHZXvH0kpgdEo6U19i6py07 in event: 
+[25-Oct-2025 00:52:17 UTC] === WEBHOOK RECEIVED 2025-10-25 00:52:17 ===
+[25-Oct-2025 00:52:17 UTC] ✅ Firma verificada correctamente
+[25-Oct-2025 00:52:17 UTC] 📨 Event Type: invoice.payment_succeeded
+[25-Oct-2025 00:52:17 UTC] 🆔 Event ID: evt_1SLviNH0kpgdEo6UIKCx1tWz
+[25-Oct-2025 00:52:17 UTC] 💳 Invoice paid for subscription: sub_1RHZXvH0kpgdEo6U19i6py07
+[25-Oct-2025 00:52:17 UTC] ⚠️  No DB record found for sub_id: sub_1RHZXvH0kpgdEo6U19i6py07 in event: 
+[25-Oct-2025 00:52:18 UTC] ❌ cURL trigger ERROR for invoice in_1SLulWH0kpgdEo6UKcxTTPTg: Operation timed out after 2002 milliseconds with 21 bytes received
+[25-Oct-2025 00:52:18 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SLulWH0kpgdEo6UKcxTTPTg
+[25-Oct-2025 00:52:18 UTC] ✅ Webhook processed successfully in 2.1243591308594s
+[25-Oct-2025 00:52:19 UTC] ❌ cURL trigger ERROR for invoice in_1SLulWH0kpgdEo6UKcxTTPTg: Operation timed out after 2002 milliseconds with 21 bytes received
+[25-Oct-2025 00:52:19 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SLulWH0kpgdEo6UKcxTTPTg
+[25-Oct-2025 00:52:19 UTC] ✅ Webhook processed successfully in 2.0091881752014s
+[01-Nov-2025 16:52:20 UTC] === WEBHOOK RECEIVED 2025-11-01 16:52:20 ===
+[01-Nov-2025 16:52:20 UTC] ✅ Firma verificada correctamente
+[01-Nov-2025 16:52:20 UTC] 📨 Event Type: customer.subscription.updated
+[01-Nov-2025 16:52:20 UTC] 🆔 Event ID: evt_1SOi2JH0kpgdEo6UIyrZcMGw
+[01-Nov-2025 16:52:20 UTC] 🔄 Subscription updated: sub_1SDTEcH0kpgdEo6U92FuorB5 - Status: active
+[01-Nov-2025 16:52:20 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[01-Nov-2025 16:52:20 UTC] ✅ Webhook processed successfully in 0.10232090950012s
+[01-Nov-2025 17:52:45 UTC] === WEBHOOK RECEIVED 2025-11-01 17:52:45 ===
+[01-Nov-2025 17:52:45 UTC] ✅ Firma verificada correctamente
+[01-Nov-2025 17:52:45 UTC] 📨 Event Type: customer.subscription.updated
+[01-Nov-2025 17:52:45 UTC] 🆔 Event ID: evt_1SOiymH0kpgdEo6U8O5Ayf2U
+[01-Nov-2025 17:52:45 UTC] 🔄 Subscription updated: sub_1SDTEcH0kpgdEo6U92FuorB5 - Status: past_due
+[01-Nov-2025 17:52:45 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[01-Nov-2025 17:52:45 UTC] ✅ Webhook processed successfully in 0.077203989028931s
+[01-Nov-2025 17:52:49 UTC] === WEBHOOK RECEIVED 2025-11-01 17:52:49 ===
+[01-Nov-2025 17:52:49 UTC] ✅ Firma verificada correctamente
+[01-Nov-2025 17:52:49 UTC] 📨 Event Type: invoice.payment_failed
+[01-Nov-2025 17:52:49 UTC] 🆔 Event ID: evt_1SOiyqH0kpgdEo6UZXCxelyb
+[01-Nov-2025 17:52:49 UTC] ⚠️  Invoice payment failed for subscription: sub_1SDTEcH0kpgdEo6U92FuorB5
+[01-Nov-2025 17:52:49 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[01-Nov-2025 17:52:49 UTC] ✅ Webhook processed successfully in 0.0056021213531494s
+[03-Nov-2025 18:33:36 UTC] === WEBHOOK RECEIVED 2025-11-03 18:33:36 ===
+[03-Nov-2025 18:33:36 UTC] ✅ Firma verificada correctamente
+[03-Nov-2025 18:33:36 UTC] 📨 Event Type: customer.subscription.updated
+[03-Nov-2025 18:33:36 UTC] 🆔 Event ID: evt_1SPSZPH0kpgdEo6U7KZlwFkg
+[03-Nov-2025 18:33:36 UTC] 🔄 Subscription updated: sub_1SEDmQH0kpgdEo6UE8DxENUT - Status: active
+[03-Nov-2025 18:33:36 UTC] ⚠️  No DB record found for sub_id: sub_1SEDmQH0kpgdEo6UE8DxENUT in event: 
+[03-Nov-2025 18:33:36 UTC] ✅ Webhook processed successfully in 0.013082981109619s
+[03-Nov-2025 19:34:05 UTC] === WEBHOOK RECEIVED 2025-11-03 19:34:05 ===
+[03-Nov-2025 19:34:05 UTC] ✅ Firma verificada correctamente
+[03-Nov-2025 19:34:05 UTC] 📨 Event Type: payment_intent.succeeded
+[03-Nov-2025 19:34:05 UTC] 🆔 Event ID: evt_3SPTVuH0kpgdEo6U0WwKOQWG
+[03-Nov-2025 19:34:05 UTC] ✅ PaymentIntent succeeded: pi_3SPTVuH0kpgdEo6U0iBf58MM
+[03-Nov-2025 19:34:05 UTC] ✅ Webhook processed successfully in 0.0084738731384277s
+[03-Nov-2025 19:34:06 UTC] === WEBHOOK RECEIVED 2025-11-03 19:34:06 ===
+[03-Nov-2025 19:34:06 UTC] ✅ Firma verificada correctamente
+[03-Nov-2025 19:34:06 UTC] 📨 Event Type: invoice.paid
+[03-Nov-2025 19:34:06 UTC] 🆔 Event ID: evt_1SPTVyH0kpgdEo6UCKx3Hgwk
+[03-Nov-2025 19:34:06 UTC] 💳 Invoice paid for subscription: sub_1SEDmQH0kpgdEo6UE8DxENUT
+[03-Nov-2025 19:34:06 UTC] ⚠️  No DB record found for sub_id: sub_1SEDmQH0kpgdEo6UE8DxENUT in event: 
+[03-Nov-2025 19:34:06 UTC] === WEBHOOK RECEIVED 2025-11-03 19:34:06 ===
+[03-Nov-2025 19:34:06 UTC] ✅ Firma verificada correctamente
+[03-Nov-2025 19:34:06 UTC] 📨 Event Type: invoice.payment_succeeded
+[03-Nov-2025 19:34:06 UTC] 🆔 Event ID: evt_1SPTVyH0kpgdEo6UARtXYLRs
+[03-Nov-2025 19:34:06 UTC] 💳 Invoice paid for subscription: sub_1SEDmQH0kpgdEo6UE8DxENUT
+[03-Nov-2025 19:34:06 UTC] ⚠️  No DB record found for sub_id: sub_1SEDmQH0kpgdEo6UE8DxENUT in event: 
+[03-Nov-2025 19:34:08 UTC] ❌ cURL trigger ERROR for invoice in_1SPSZPH0kpgdEo6UlGzc7prg: Operation timed out after 2002 milliseconds with 21 bytes received
+[03-Nov-2025 19:34:08 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SPSZPH0kpgdEo6UlGzc7prg
+[03-Nov-2025 19:34:08 UTC] ✅ Webhook processed successfully in 2.0083160400391s
+[03-Nov-2025 19:34:08 UTC] ❌ cURL trigger ERROR for invoice in_1SPSZPH0kpgdEo6UlGzc7prg: Operation timed out after 2002 milliseconds with 21 bytes received
+[03-Nov-2025 19:34:08 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SPSZPH0kpgdEo6UlGzc7prg
+[03-Nov-2025 19:34:08 UTC] ✅ Webhook processed successfully in 2.0094799995422s
+[04-Nov-2025 08:52:58 UTC] === WEBHOOK RECEIVED 2025-11-04 08:52:58 ===
+[04-Nov-2025 08:52:58 UTC] ✅ Firma verificada correctamente
+[04-Nov-2025 08:52:58 UTC] 📨 Event Type: invoice.payment_failed
+[04-Nov-2025 08:52:58 UTC] 🆔 Event ID: evt_1SPfz3H0kpgdEo6Uoii48ho4
+[04-Nov-2025 08:52:58 UTC] ⚠️  Invoice payment failed for subscription: sub_1SDTEcH0kpgdEo6U92FuorB5
+[04-Nov-2025 08:52:58 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[04-Nov-2025 08:52:58 UTC] ✅ Webhook processed successfully in 0.1108660697937s
+[05-Nov-2025 04:53:10 UTC] === WEBHOOK RECEIVED 2025-11-05 04:53:10 ===
+[05-Nov-2025 04:53:10 UTC] ✅ Firma verificada correctamente
+[05-Nov-2025 04:53:10 UTC] 📨 Event Type: invoice.payment_failed
+[05-Nov-2025 04:53:10 UTC] 🆔 Event ID: evt_1SPyiXH0kpgdEo6U2JLgMjdf
+[05-Nov-2025 04:53:10 UTC] ⚠️  Invoice payment failed for subscription: sub_1SDTEcH0kpgdEo6U92FuorB5
+[05-Nov-2025 04:53:10 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[05-Nov-2025 04:53:10 UTC] ✅ Webhook processed successfully in 0.07789421081543s
+[06-Nov-2025 19:33:43 UTC] === WEBHOOK RECEIVED 2025-11-06 19:33:43 ===
+[06-Nov-2025 19:33:43 UTC] ✅ Firma verificada correctamente
+[06-Nov-2025 19:33:43 UTC] 📨 Event Type: customer.subscription.updated
+[06-Nov-2025 19:33:43 UTC] 🆔 Event ID: evt_1SQYwEH0kpgdEo6UxWqGhupE
+[06-Nov-2025 19:33:43 UTC] 🔄 Subscription updated: sub_1SFK9OH0kpgdEo6U93xdBQVB - Status: active
+[06-Nov-2025 19:33:43 UTC] 📊 Current status: active → New status: active
+[06-Nov-2025 19:33:43 UTC] 📅 Using subscription object for dates
+[06-Nov-2025 19:33:43 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[06-Nov-2025 19:33:43 UTC] 👤 Updating user 16765 - Verified: 1 (Status: active)
+[06-Nov-2025 19:33:43 UTC] ✅ User 16765 access updated: GRANTED (1 row(s) affected)
+[06-Nov-2025 19:33:43 UTC] ✅ Webhook processed successfully in 0.011746168136597s
+[06-Nov-2025 20:34:15 UTC] === WEBHOOK RECEIVED 2025-11-06 20:34:15 ===
+[06-Nov-2025 20:34:15 UTC] ✅ Firma verificada correctamente
+[06-Nov-2025 20:34:15 UTC] 📨 Event Type: customer.subscription.updated
+[06-Nov-2025 20:34:15 UTC] 🆔 Event ID: evt_1SQZsoH0kpgdEo6Ul62tQqn3
+[06-Nov-2025 20:34:15 UTC] 🔄 Subscription updated: sub_1SFK9OH0kpgdEo6U93xdBQVB - Status: past_due
+[06-Nov-2025 20:34:15 UTC] 📊 Current status: active → New status: past_due
+[06-Nov-2025 20:34:15 UTC] 📅 Using subscription object for dates
+[06-Nov-2025 20:34:15 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[06-Nov-2025 20:34:15 UTC] 👤 Updating user 16765 - Verified: 0 (Status: past_due)
+[06-Nov-2025 20:34:15 UTC] ✅ User 16765 access updated: REVOKED (1 row(s) affected)
+[06-Nov-2025 20:34:15 UTC] ✅ Webhook processed successfully in 0.013585090637207s
+[06-Nov-2025 20:34:23 UTC] === WEBHOOK RECEIVED 2025-11-06 20:34:23 ===
+[06-Nov-2025 20:34:23 UTC] ✅ Firma verificada correctamente
+[06-Nov-2025 20:34:23 UTC] 📨 Event Type: invoice.payment_failed
+[06-Nov-2025 20:34:23 UTC] 🆔 Event ID: evt_1SQZswH0kpgdEo6UY29fp9wZ
+[06-Nov-2025 20:34:23 UTC] ⚠️  Invoice payment failed for subscription: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[06-Nov-2025 20:34:23 UTC] 📊 Current status: past_due → New status: past_due
+[06-Nov-2025 20:34:23 UTC] 📅 Using invoice object for dates
+[06-Nov-2025 20:34:23 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[06-Nov-2025 20:34:23 UTC] 👤 Updating user 16765 - Verified: 0 (Status: past_due)
+[06-Nov-2025 20:34:23 UTC] ✅ User 16765 access updated: REVOKED (1 row(s) affected)
+[06-Nov-2025 20:34:23 UTC] ✅ Webhook processed successfully in 0.0075180530548096s
+[06-Nov-2025 21:53:08 UTC] === WEBHOOK RECEIVED 2025-11-06 21:53:08 ===
+[06-Nov-2025 21:53:08 UTC] ✅ Firma verificada correctamente
+[06-Nov-2025 21:53:08 UTC] 📨 Event Type: customer.subscription.updated
+[06-Nov-2025 21:53:08 UTC] 🆔 Event ID: evt_1SQb79H0kpgdEo6UV9Bb2oLP
+[06-Nov-2025 21:53:08 UTC] 🔄 Subscription updated: sub_1RB17BH0kpgdEo6UdIENuZJw - Status: active
+[06-Nov-2025 21:53:08 UTC] ⚠️  No DB record found for sub_id: sub_1RB17BH0kpgdEo6UdIENuZJw in event: 
+[06-Nov-2025 21:53:08 UTC] ✅ Webhook processed successfully in 0.078552007675171s
+[06-Nov-2025 22:53:31 UTC] === WEBHOOK RECEIVED 2025-11-06 22:53:31 ===
+[06-Nov-2025 22:53:31 UTC] ✅ Firma verificada correctamente
+[06-Nov-2025 22:53:31 UTC] 📨 Event Type: invoice.paid
+[06-Nov-2025 22:53:31 UTC] 🆔 Event ID: evt_1SQc3aH0kpgdEo6UaNxtrQ1B
+[06-Nov-2025 22:53:31 UTC] 💳 Invoice paid for subscription: sub_1RB17BH0kpgdEo6UdIENuZJw
+[06-Nov-2025 22:53:31 UTC] ⚠️  No DB record found for sub_id: sub_1RB17BH0kpgdEo6UdIENuZJw in event: 
+[06-Nov-2025 22:53:31 UTC] === WEBHOOK RECEIVED 2025-11-06 22:53:31 ===
+[06-Nov-2025 22:53:31 UTC] ✅ Firma verificada correctamente
+[06-Nov-2025 22:53:31 UTC] 📨 Event Type: invoice.payment_succeeded
+[06-Nov-2025 22:53:31 UTC] 🆔 Event ID: evt_1SQc3aH0kpgdEo6U8Pz1XB53
+[06-Nov-2025 22:53:31 UTC] 💳 Invoice paid for subscription: sub_1RB17BH0kpgdEo6UdIENuZJw
+[06-Nov-2025 22:53:31 UTC] ⚠️  No DB record found for sub_id: sub_1RB17BH0kpgdEo6UdIENuZJw in event: 
+[06-Nov-2025 22:53:33 UTC] ❌ cURL trigger ERROR for invoice in_1SQb79H0kpgdEo6U2zv96uu9: Operation timed out after 2001 milliseconds with 21 bytes received
+[06-Nov-2025 22:53:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SQb79H0kpgdEo6U2zv96uu9
+[06-Nov-2025 22:53:33 UTC] ✅ Webhook processed successfully in 2.0854449272156s
+[06-Nov-2025 22:53:33 UTC] ❌ cURL trigger ERROR for invoice in_1SQb79H0kpgdEo6U2zv96uu9: Operation timed out after 2002 milliseconds with 21 bytes received
+[06-Nov-2025 22:53:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SQb79H0kpgdEo6U2zv96uu9
+[06-Nov-2025 22:53:33 UTC] ✅ Webhook processed successfully in 2.0092451572418s
+[07-Nov-2025 19:53:11 UTC] === WEBHOOK RECEIVED 2025-11-07 19:53:11 ===
+[07-Nov-2025 19:53:11 UTC] ✅ Firma verificada correctamente
+[07-Nov-2025 19:53:11 UTC] 📨 Event Type: invoice.payment_failed
+[07-Nov-2025 19:53:11 UTC] 🆔 Event ID: evt_1SQvicH0kpgdEo6Uf66ZdENI
+[07-Nov-2025 19:53:11 UTC] ⚠️  Invoice payment failed for subscription: sub_1SDTEcH0kpgdEo6U92FuorB5
+[07-Nov-2025 19:53:11 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[07-Nov-2025 19:53:11 UTC] ✅ Webhook processed successfully in 0.074377059936523s
+[07-Nov-2025 22:24:20 UTC] === WEBHOOK RECEIVED 2025-11-07 22:24:20 ===
+[07-Nov-2025 22:24:20 UTC] ✅ Firma verificada correctamente
+[07-Nov-2025 22:24:20 UTC] 📨 Event Type: customer.subscription.updated
+[07-Nov-2025 22:24:20 UTC] 🆔 Event ID: evt_1SQy4uH0kpgdEo6U5k64wDul
+[07-Nov-2025 22:24:20 UTC] 🔄 Subscription updated: sub_1SG0npH0kpgdEo6UiCJwTnku - Status: active
+[07-Nov-2025 22:24:20 UTC] 📊 Current status: active → New status: active
+[07-Nov-2025 22:24:20 UTC] 📅 Using subscription object for dates
+[07-Nov-2025 22:24:20 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku
+[07-Nov-2025 22:24:20 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[07-Nov-2025 22:24:20 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[07-Nov-2025 22:24:20 UTC] ✅ Webhook processed successfully in 0.0079619884490967s
+[08-Nov-2025 02:07:25 UTC] === WEBHOOK RECEIVED 2025-11-08 02:07:25 ===
+[08-Nov-2025 02:07:25 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 02:07:25 UTC] 📨 Event Type: customer.subscription.updated
+[08-Nov-2025 02:07:25 UTC] 🆔 Event ID: evt_1SR1YmH0kpgdEo6UJPfvNEMj
+[08-Nov-2025 02:07:25 UTC] 🔄 Subscription updated: sub_1SG0npH0kpgdEo6UiCJwTnku - Status: active
+[08-Nov-2025 02:07:25 UTC] 📊 Current status: active → New status: active
+[08-Nov-2025 02:07:25 UTC] 📅 Using subscription object for dates
+[08-Nov-2025 02:07:25 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku
+[08-Nov-2025 02:07:25 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[08-Nov-2025 02:07:25 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[08-Nov-2025 02:07:25 UTC] ✅ Webhook processed successfully in 0.1190779209137s
+[08-Nov-2025 14:53:18 UTC] === WEBHOOK RECEIVED 2025-11-08 14:53:18 ===
+[08-Nov-2025 14:53:18 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 14:53:18 UTC] 📨 Event Type: invoice.payment_failed
+[08-Nov-2025 14:53:18 UTC] 🆔 Event ID: evt_1SRDVxH0kpgdEo6UfdejnC1s
+[08-Nov-2025 14:53:18 UTC] ⚠️  Invoice payment failed for subscription: sub_1SDTEcH0kpgdEo6U92FuorB5
+[08-Nov-2025 14:53:18 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[08-Nov-2025 14:53:18 UTC] ✅ Webhook processed successfully in 0.10293316841125s
+[08-Nov-2025 16:25:45 UTC] === WEBHOOK RECEIVED 2025-11-08 16:25:45 ===
+[08-Nov-2025 16:25:45 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 16:25:45 UTC] 📨 Event Type: customer.subscription.updated
+[08-Nov-2025 16:25:45 UTC] 🆔 Event ID: evt_1SRExQH0kpgdEo6U46ZVf6wx
+[08-Nov-2025 16:25:45 UTC] 🔄 Subscription updated: sub_1RMXG7H0kpgdEo6UpD77azQf - Status: active
+[08-Nov-2025 16:25:45 UTC] ⚠️  No DB record found for sub_id: sub_1RMXG7H0kpgdEo6UpD77azQf in event: 
+[08-Nov-2025 16:25:45 UTC] ✅ Webhook processed successfully in 0.088600873947144s
+[08-Nov-2025 16:29:20 UTC] === WEBHOOK RECEIVED 2025-11-08 16:29:20 ===
+[08-Nov-2025 16:29:20 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 16:29:20 UTC] 📨 Event Type: customer.subscription.updated
+[08-Nov-2025 16:29:20 UTC] 🆔 Event ID: evt_1SRF0uH0kpgdEo6USn0ZoSrk
+[08-Nov-2025 16:29:20 UTC] 🔄 Subscription updated: sub_1RMXJGH0kpgdEo6UW0H1Ut9m - Status: active
+[08-Nov-2025 16:29:20 UTC] ⚠️  No DB record found for sub_id: sub_1RMXJGH0kpgdEo6UW0H1Ut9m in event: 
+[08-Nov-2025 16:29:20 UTC] ✅ Webhook processed successfully in 0.0067729949951172s
+[08-Nov-2025 17:05:32 UTC] === WEBHOOK RECEIVED 2025-11-08 17:05:32 ===
+[08-Nov-2025 17:05:32 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 17:05:32 UTC] 📨 Event Type: customer.subscription.deleted
+[08-Nov-2025 17:05:32 UTC] 🆔 Event ID: evt_1SRFZwH0kpgdEo6U9lqAJHby
+[08-Nov-2025 17:05:32 UTC] 🗑️  Subscription deleted: sub_1SG0npH0kpgdEo6UiCJwTnku
+[08-Nov-2025 17:05:32 UTC] 📊 Current status: active → New status: canceled
+[08-Nov-2025 17:05:32 UTC] 📅 Using subscription object for dates
+[08-Nov-2025 17:05:32 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SG0npH0kpgdEo6UiCJwTnku
+[08-Nov-2025 17:05:32 UTC] 👤 Updating user 4 - Verified: 0 (Status: canceled)
+[08-Nov-2025 17:05:32 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[08-Nov-2025 17:05:32 UTC] ✅ Webhook processed successfully in 0.07889199256897s
+[08-Nov-2025 17:26:55 UTC] === WEBHOOK RECEIVED 2025-11-08 17:26:55 ===
+[08-Nov-2025 17:26:55 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 17:26:55 UTC] 📨 Event Type: invoice.paid
+[08-Nov-2025 17:26:55 UTC] 🆔 Event ID: evt_1SRFucH0kpgdEo6UCidTjPsq
+[08-Nov-2025 17:26:55 UTC] 💳 Invoice paid for subscription: sub_1RMXG7H0kpgdEo6UpD77azQf
+[08-Nov-2025 17:26:55 UTC] ⚠️  No DB record found for sub_id: sub_1RMXG7H0kpgdEo6UpD77azQf in event: 
+[08-Nov-2025 17:26:55 UTC] === WEBHOOK RECEIVED 2025-11-08 17:26:55 ===
+[08-Nov-2025 17:26:55 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 17:26:55 UTC] 📨 Event Type: invoice.payment_succeeded
+[08-Nov-2025 17:26:55 UTC] 🆔 Event ID: evt_1SRFucH0kpgdEo6UZjZcsS9B
+[08-Nov-2025 17:26:55 UTC] 💳 Invoice paid for subscription: sub_1RMXG7H0kpgdEo6UpD77azQf
+[08-Nov-2025 17:26:55 UTC] ⚠️  No DB record found for sub_id: sub_1RMXG7H0kpgdEo6UpD77azQf in event: 
+[08-Nov-2025 17:26:57 UTC] ❌ cURL trigger ERROR for invoice in_1SRExPH0kpgdEo6UZJ45l9G1: Operation timed out after 2002 milliseconds with 21 bytes received
+[08-Nov-2025 17:26:57 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SRExPH0kpgdEo6UZJ45l9G1
+[08-Nov-2025 17:26:57 UTC] ✅ Webhook processed successfully in 2.0829548835754s
+[08-Nov-2025 17:26:57 UTC] ❌ cURL trigger ERROR for invoice in_1SRExPH0kpgdEo6UZJ45l9G1: Operation timed out after 2001 milliseconds with 21 bytes received
+[08-Nov-2025 17:26:57 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SRExPH0kpgdEo6UZJ45l9G1
+[08-Nov-2025 17:26:57 UTC] ✅ Webhook processed successfully in 2.0091831684113s
+[08-Nov-2025 17:30:23 UTC] === WEBHOOK RECEIVED 2025-11-08 17:30:23 ===
+[08-Nov-2025 17:30:23 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 17:30:23 UTC] 📨 Event Type: invoice.payment_succeeded
+[08-Nov-2025 17:30:23 UTC] 🆔 Event ID: evt_1SRFxyH0kpgdEo6Uf2lpskbG
+[08-Nov-2025 17:30:23 UTC] 💳 Invoice paid for subscription: sub_1RMXJGH0kpgdEo6UW0H1Ut9m
+[08-Nov-2025 17:30:23 UTC] ⚠️  No DB record found for sub_id: sub_1RMXJGH0kpgdEo6UW0H1Ut9m in event: 
+[08-Nov-2025 17:30:23 UTC] === WEBHOOK RECEIVED 2025-11-08 17:30:23 ===
+[08-Nov-2025 17:30:23 UTC] ✅ Firma verificada correctamente
+[08-Nov-2025 17:30:23 UTC] 📨 Event Type: invoice.paid
+[08-Nov-2025 17:30:23 UTC] 🆔 Event ID: evt_1SRFxyH0kpgdEo6UVWmP7Xjb
+[08-Nov-2025 17:30:23 UTC] 💳 Invoice paid for subscription: sub_1RMXJGH0kpgdEo6UW0H1Ut9m
+[08-Nov-2025 17:30:23 UTC] ⚠️  No DB record found for sub_id: sub_1RMXJGH0kpgdEo6UW0H1Ut9m in event: 
+[08-Nov-2025 17:30:25 UTC] ❌ cURL trigger ERROR for invoice in_1SRF0tH0kpgdEo6UP1icFbMq: Operation timed out after 2002 milliseconds with 21 bytes received
+[08-Nov-2025 17:30:25 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SRF0tH0kpgdEo6UP1icFbMq
+[08-Nov-2025 17:30:25 UTC] ✅ Webhook processed successfully in 2.0129561424255s
+[08-Nov-2025 17:30:25 UTC] ❌ cURL trigger ERROR for invoice in_1SRF0tH0kpgdEo6UP1icFbMq: Operation timed out after 2001 milliseconds with 21 bytes received
+[08-Nov-2025 17:30:25 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SRF0tH0kpgdEo6UP1icFbMq
+[08-Nov-2025 17:30:25 UTC] ✅ Webhook processed successfully in 2.0091309547424s
+[09-Nov-2025 07:34:29 UTC] === WEBHOOK RECEIVED 2025-11-09 07:34:29 ===
+[09-Nov-2025 07:34:29 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 07:34:29 UTC] 📨 Event Type: invoice.payment_failed
+[09-Nov-2025 07:34:29 UTC] 🆔 Event ID: evt_1SRT8qH0kpgdEo6U8LUxYrzg
+[09-Nov-2025 07:34:29 UTC] ⚠️  Invoice payment failed for subscription: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[09-Nov-2025 07:34:29 UTC] 📊 Current status: past_due → New status: past_due
+[09-Nov-2025 07:34:29 UTC] 📅 Using invoice object for dates
+[09-Nov-2025 07:34:29 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[09-Nov-2025 07:34:29 UTC] 👤 Updating user 16765 - Verified: 0 (Status: past_due)
+[09-Nov-2025 07:34:29 UTC] ✅ User 16765 access updated: REVOKED (1 row(s) affected)
+[09-Nov-2025 07:34:29 UTC] ✅ Webhook processed successfully in 0.10609698295593s
+[09-Nov-2025 21:34:39 UTC] === WEBHOOK RECEIVED 2025-11-09 21:34:39 ===
+[09-Nov-2025 21:34:40 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:34:40 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:34:40 UTC] 🆔 Event ID: evt_1SRgFvH0kpgdEo6USfjRg7hY
+[09-Nov-2025 21:34:40 UTC] 🗑️  Subscription deleted: sub_1SEDmQH0kpgdEo6UE8DxENUT
+[09-Nov-2025 21:34:40 UTC] ⚠️  No DB record found for sub_id: sub_1SEDmQH0kpgdEo6UE8DxENUT in event: 
+[09-Nov-2025 21:34:40 UTC] ✅ Webhook processed successfully in 0.2065269947052s
+[09-Nov-2025 21:35:21 UTC] === WEBHOOK RECEIVED 2025-11-09 21:35:21 ===
+[09-Nov-2025 21:35:21 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:35:21 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:35:21 UTC] 🆔 Event ID: evt_1SRgGbH0kpgdEo6UZrV2xxUc
+[09-Nov-2025 21:35:21 UTC] 🗑️  Subscription deleted: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[09-Nov-2025 21:35:21 UTC] 📊 Current status: past_due → New status: canceled
+[09-Nov-2025 21:35:21 UTC] 📅 Using subscription object for dates
+[09-Nov-2025 21:35:21 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SFK9OH0kpgdEo6U93xdBQVB
+[09-Nov-2025 21:35:21 UTC] 👤 Updating user 16765 - Verified: 0 (Status: canceled)
+[09-Nov-2025 21:35:21 UTC] ✅ User 16765 access updated: REVOKED (1 row(s) affected)
+[09-Nov-2025 21:35:21 UTC] ✅ Webhook processed successfully in 0.010784149169922s
+[09-Nov-2025 21:35:32 UTC] === WEBHOOK RECEIVED 2025-11-09 21:35:32 ===
+[09-Nov-2025 21:35:32 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:35:32 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:35:32 UTC] 🆔 Event ID: evt_1SRgGmH0kpgdEo6Urs7b1ehU
+[09-Nov-2025 21:35:32 UTC] 🗑️  Subscription deleted: sub_1RFzvAH0kpgdEo6UO99ZqnK9
+[09-Nov-2025 21:35:32 UTC] ⚠️  No DB record found for sub_id: sub_1RFzvAH0kpgdEo6UO99ZqnK9 in event: 
+[09-Nov-2025 21:35:32 UTC] ✅ Webhook processed successfully in 0.0047891139984131s
+[09-Nov-2025 21:36:15 UTC] === WEBHOOK RECEIVED 2025-11-09 21:36:15 ===
+[09-Nov-2025 21:36:15 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:36:15 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:36:15 UTC] 🆔 Event ID: evt_1SRgHSH0kpgdEo6UYI43Ki7z
+[09-Nov-2025 21:36:15 UTC] 🗑️  Subscription deleted: sub_1SDTEcH0kpgdEo6U92FuorB5
+[09-Nov-2025 21:36:15 UTC] ⚠️  No DB record found for sub_id: sub_1SDTEcH0kpgdEo6U92FuorB5 in event: 
+[09-Nov-2025 21:36:15 UTC] ✅ Webhook processed successfully in 0.0076520442962646s
+[09-Nov-2025 21:36:25 UTC] === WEBHOOK RECEIVED 2025-11-09 21:36:25 ===
+[09-Nov-2025 21:36:25 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:36:25 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:36:25 UTC] 🆔 Event ID: evt_1SRgHdH0kpgdEo6U22w32Q77
+[09-Nov-2025 21:36:25 UTC] 🗑️  Subscription deleted: sub_1RQs8OH0kpgdEo6U00FwL9ty
+[09-Nov-2025 21:36:25 UTC] ⚠️  No DB record found for sub_id: sub_1RQs8OH0kpgdEo6U00FwL9ty in event: 
+[09-Nov-2025 21:36:25 UTC] ✅ Webhook processed successfully in 0.0049288272857666s
+[09-Nov-2025 21:36:35 UTC] === WEBHOOK RECEIVED 2025-11-09 21:36:35 ===
+[09-Nov-2025 21:36:35 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:36:35 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:36:35 UTC] 🆔 Event ID: evt_1SRgHnH0kpgdEo6Urhe2AB5V
+[09-Nov-2025 21:36:35 UTC] 🗑️  Subscription deleted: sub_1RMXJGH0kpgdEo6UW0H1Ut9m
+[09-Nov-2025 21:36:35 UTC] ⚠️  No DB record found for sub_id: sub_1RMXJGH0kpgdEo6UW0H1Ut9m in event: 
+[09-Nov-2025 21:36:35 UTC] ✅ Webhook processed successfully in 0.0044260025024414s
+[09-Nov-2025 21:42:20 UTC] === WEBHOOK RECEIVED 2025-11-09 21:42:20 ===
+[09-Nov-2025 21:42:21 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:42:21 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:42:21 UTC] 🆔 Event ID: evt_1SRgNMH0kpgdEo6UIi2TdCg2
+[09-Nov-2025 21:42:21 UTC] 🗑️  Subscription deleted: sub_1RDaH8H0kpgdEo6UGYlr6Awg
+[09-Nov-2025 21:42:21 UTC] ⚠️  No DB record found for sub_id: sub_1RDaH8H0kpgdEo6UGYlr6Awg in event: 
+[09-Nov-2025 21:42:21 UTC] ✅ Webhook processed successfully in 0.093775033950806s
+[09-Nov-2025 21:42:50 UTC] === WEBHOOK RECEIVED 2025-11-09 21:42:50 ===
+[09-Nov-2025 21:42:50 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:42:50 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:42:50 UTC] 🆔 Event ID: evt_1SRgNqH0kpgdEo6UA1kIVp9n
+[09-Nov-2025 21:42:50 UTC] 🗑️  Subscription deleted: sub_1RCsiwH0kpgdEo6UzvP3L8pC
+[09-Nov-2025 21:42:50 UTC] ⚠️  No DB record found for sub_id: sub_1RCsiwH0kpgdEo6UzvP3L8pC in event: 
+[09-Nov-2025 21:42:50 UTC] ✅ Webhook processed successfully in 0.0071210861206055s
+[09-Nov-2025 21:51:18 UTC] === WEBHOOK RECEIVED 2025-11-09 21:51:18 ===
+[09-Nov-2025 21:51:18 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:51:18 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:51:18 UTC] 🆔 Event ID: evt_1SRgW2H0kpgdEo6UahYzy5bO
+[09-Nov-2025 21:51:18 UTC] 🗑️  Subscription deleted: sub_1RMXG7H0kpgdEo6UpD77azQf
+[09-Nov-2025 21:51:18 UTC] ⚠️  No DB record found for sub_id: sub_1RMXG7H0kpgdEo6UpD77azQf in event: 
+[09-Nov-2025 21:51:18 UTC] ✅ Webhook processed successfully in 0.072307109832764s
+[09-Nov-2025 21:51:28 UTC] === WEBHOOK RECEIVED 2025-11-09 21:51:28 ===
+[09-Nov-2025 21:51:28 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:51:28 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:51:28 UTC] 🆔 Event ID: evt_1SRgWCH0kpgdEo6U8LEi7Fx1
+[09-Nov-2025 21:51:28 UTC] 🗑️  Subscription deleted: sub_1RGybdH0kpgdEo6UgZNaScY0
+[09-Nov-2025 21:51:28 UTC] ⚠️  No DB record found for sub_id: sub_1RGybdH0kpgdEo6UgZNaScY0 in event: 
+[09-Nov-2025 21:51:28 UTC] ✅ Webhook processed successfully in 0.0045230388641357s
+[09-Nov-2025 21:51:35 UTC] === WEBHOOK RECEIVED 2025-11-09 21:51:35 ===
+[09-Nov-2025 21:51:35 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:51:35 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:51:35 UTC] 🆔 Event ID: evt_1SRgWIH0kpgdEo6UqYMKv9qi
+[09-Nov-2025 21:51:35 UTC] 🗑️  Subscription deleted: sub_1RGfJGH0kpgdEo6ULJh8xCFi
+[09-Nov-2025 21:51:35 UTC] ⚠️  No DB record found for sub_id: sub_1RGfJGH0kpgdEo6ULJh8xCFi in event: 
+[09-Nov-2025 21:51:35 UTC] ✅ Webhook processed successfully in 0.0044791698455811s
+[09-Nov-2025 21:51:44 UTC] === WEBHOOK RECEIVED 2025-11-09 21:51:44 ===
+[09-Nov-2025 21:51:44 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:51:44 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:51:44 UTC] 🆔 Event ID: evt_1SRgWSH0kpgdEo6UIcRuVrKk
+[09-Nov-2025 21:51:44 UTC] 🗑️  Subscription deleted: sub_1RGeeeH0kpgdEo6UZhVxKpET
+[09-Nov-2025 21:51:44 UTC] ⚠️  No DB record found for sub_id: sub_1RGeeeH0kpgdEo6UZhVxKpET in event: 
+[09-Nov-2025 21:51:44 UTC] ✅ Webhook processed successfully in 0.0044310092926025s
+[09-Nov-2025 21:51:54 UTC] === WEBHOOK RECEIVED 2025-11-09 21:51:54 ===
+[09-Nov-2025 21:51:54 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:51:54 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:51:54 UTC] 🆔 Event ID: evt_1SRgWcH0kpgdEo6Ul4B6mTEw
+[09-Nov-2025 21:51:54 UTC] 🗑️  Subscription deleted: sub_1RGeaGH0kpgdEo6UrKO17M2b
+[09-Nov-2025 21:51:54 UTC] ⚠️  No DB record found for sub_id: sub_1RGeaGH0kpgdEo6UrKO17M2b in event: 
+[09-Nov-2025 21:51:54 UTC] ✅ Webhook processed successfully in 0.0044050216674805s
+[09-Nov-2025 21:52:07 UTC] === WEBHOOK RECEIVED 2025-11-09 21:52:07 ===
+[09-Nov-2025 21:52:07 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:52:07 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:52:07 UTC] 🆔 Event ID: evt_1SRgWpH0kpgdEo6UkclkLYFy
+[09-Nov-2025 21:52:07 UTC] 🗑️  Subscription deleted: sub_1RHZXvH0kpgdEo6U19i6py07
+[09-Nov-2025 21:52:07 UTC] ⚠️  No DB record found for sub_id: sub_1RHZXvH0kpgdEo6U19i6py07 in event: 
+[09-Nov-2025 21:52:07 UTC] ✅ Webhook processed successfully in 0.0071320533752441s
+[09-Nov-2025 21:52:48 UTC] === WEBHOOK RECEIVED 2025-11-09 21:52:48 ===
+[09-Nov-2025 21:52:48 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:52:48 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:52:48 UTC] 🆔 Event ID: evt_1SRgXUH0kpgdEo6UOg3CNnLw
+[09-Nov-2025 21:52:48 UTC] 🗑️  Subscription deleted: sub_1RGTNhH0kpgdEo6UO7q8OfPX
+[09-Nov-2025 21:52:48 UTC] ⚠️  No DB record found for sub_id: sub_1RGTNhH0kpgdEo6UO7q8OfPX in event: 
+[09-Nov-2025 21:52:48 UTC] ✅ Webhook processed successfully in 0.0070300102233887s
+[09-Nov-2025 21:58:19 UTC] === WEBHOOK RECEIVED 2025-11-09 21:58:19 ===
+[09-Nov-2025 21:58:19 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:58:19 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:58:19 UTC] 🆔 Event ID: evt_1SRgcpH0kpgdEo6UT5iRNmIJ
+[09-Nov-2025 21:58:19 UTC] 🗑️  Subscription deleted: sub_1REdUtH0kpgdEo6UlON3eKxR
+[09-Nov-2025 21:58:19 UTC] ⚠️  No DB record found for sub_id: sub_1REdUtH0kpgdEo6UlON3eKxR in event: 
+[09-Nov-2025 21:58:19 UTC] ✅ Webhook processed successfully in 0.080844879150391s
+[09-Nov-2025 21:58:27 UTC] === WEBHOOK RECEIVED 2025-11-09 21:58:27 ===
+[09-Nov-2025 21:58:27 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:58:27 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:58:27 UTC] 🆔 Event ID: evt_1SRgcxH0kpgdEo6UHSuOlWrL
+[09-Nov-2025 21:58:27 UTC] 🗑️  Subscription deleted: sub_1REd2yH0kpgdEo6UOKzXCeXz
+[09-Nov-2025 21:58:27 UTC] ⚠️  No DB record found for sub_id: sub_1REd2yH0kpgdEo6UOKzXCeXz in event: 
+[09-Nov-2025 21:58:27 UTC] ✅ Webhook processed successfully in 0.0053608417510986s
+[09-Nov-2025 21:58:36 UTC] === WEBHOOK RECEIVED 2025-11-09 21:58:36 ===
+[09-Nov-2025 21:58:36 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:58:36 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:58:36 UTC] 🆔 Event ID: evt_1SRgd5H0kpgdEo6UNH3YdPD4
+[09-Nov-2025 21:58:36 UTC] 🗑️  Subscription deleted: sub_1REd2JH0kpgdEo6Uee1EYwVT
+[09-Nov-2025 21:58:36 UTC] ⚠️  No DB record found for sub_id: sub_1REd2JH0kpgdEo6Uee1EYwVT in event: 
+[09-Nov-2025 21:58:36 UTC] ✅ Webhook processed successfully in 0.0054211616516113s
+[09-Nov-2025 21:58:45 UTC] === WEBHOOK RECEIVED 2025-11-09 21:58:45 ===
+[09-Nov-2025 21:58:45 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:58:45 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:58:45 UTC] 🆔 Event ID: evt_1SRgdEH0kpgdEo6UMYDp9dyw
+[09-Nov-2025 21:58:45 UTC] 🗑️  Subscription deleted: sub_1REcaqH0kpgdEo6U6ZbvMH2z
+[09-Nov-2025 21:58:45 UTC] ⚠️  No DB record found for sub_id: sub_1REcaqH0kpgdEo6U6ZbvMH2z in event: 
+[09-Nov-2025 21:58:45 UTC] ✅ Webhook processed successfully in 0.0068199634552002s
+[09-Nov-2025 21:58:50 UTC] === WEBHOOK RECEIVED 2025-11-09 21:58:50 ===
+[09-Nov-2025 21:58:50 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:58:50 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:58:50 UTC] 🆔 Event ID: evt_1SRgdKH0kpgdEo6Uu8dJytda
+[09-Nov-2025 21:58:50 UTC] 🗑️  Subscription deleted: sub_1REcWaH0kpgdEo6UOfMAjAnz
+[09-Nov-2025 21:58:50 UTC] ⚠️  No DB record found for sub_id: sub_1REcWaH0kpgdEo6UOfMAjAnz in event: 
+[09-Nov-2025 21:58:50 UTC] ✅ Webhook processed successfully in 0.0046970844268799s
+[09-Nov-2025 21:58:56 UTC] === WEBHOOK RECEIVED 2025-11-09 21:58:56 ===
+[09-Nov-2025 21:58:56 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 21:58:56 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 21:58:56 UTC] 🆔 Event ID: evt_1SRgdPH0kpgdEo6UgkZjl9xp
+[09-Nov-2025 21:58:56 UTC] 🗑️  Subscription deleted: sub_1REcUkH0kpgdEo6UwZUmVvYx
+[09-Nov-2025 21:58:56 UTC] ⚠️  No DB record found for sub_id: sub_1REcUkH0kpgdEo6UwZUmVvYx in event: 
+[09-Nov-2025 21:58:56 UTC] ✅ Webhook processed successfully in 0.0044097900390625s
+[09-Nov-2025 22:01:34 UTC] === WEBHOOK RECEIVED 2025-11-09 22:01:34 ===
+[09-Nov-2025 22:01:34 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:01:34 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:01:34 UTC] 🆔 Event ID: evt_1SRgfyH0kpgdEo6UpGpgWRlZ
+[09-Nov-2025 22:01:34 UTC] 🗑️  Subscription deleted: sub_1REcMcH0kpgdEo6UtaoKsBw4
+[09-Nov-2025 22:01:34 UTC] ⚠️  No DB record found for sub_id: sub_1REcMcH0kpgdEo6UtaoKsBw4 in event: 
+[09-Nov-2025 22:01:34 UTC] ✅ Webhook processed successfully in 0.0081031322479248s
+[09-Nov-2025 22:01:40 UTC] === WEBHOOK RECEIVED 2025-11-09 22:01:40 ===
+[09-Nov-2025 22:01:40 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:01:40 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:01:40 UTC] 🆔 Event ID: evt_1SRgg4H0kpgdEo6UnSCUSmUr
+[09-Nov-2025 22:01:40 UTC] 🗑️  Subscription deleted: sub_1REbzDH0kpgdEo6UkuFzueIQ
+[09-Nov-2025 22:01:40 UTC] ⚠️  No DB record found for sub_id: sub_1REbzDH0kpgdEo6UkuFzueIQ in event: 
+[09-Nov-2025 22:01:40 UTC] ✅ Webhook processed successfully in 0.0055279731750488s
+[09-Nov-2025 22:03:12 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:12 ===
+[09-Nov-2025 22:03:12 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:12 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:12 UTC] 🆔 Event ID: evt_1SRghYH0kpgdEo6UYZAFfplq
+[09-Nov-2025 22:03:12 UTC] 🗑️  Subscription deleted: sub_1REbkHH0kpgdEo6UHAprgoS7
+[09-Nov-2025 22:03:12 UTC] ⚠️  No DB record found for sub_id: sub_1REbkHH0kpgdEo6UHAprgoS7 in event: 
+[09-Nov-2025 22:03:12 UTC] ✅ Webhook processed successfully in 0.0076351165771484s
+[09-Nov-2025 22:03:19 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:19 ===
+[09-Nov-2025 22:03:19 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:19 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:19 UTC] 🆔 Event ID: evt_1SRgheH0kpgdEo6UHuIGpj1J
+[09-Nov-2025 22:03:19 UTC] 🗑️  Subscription deleted: sub_1RECz8H0kpgdEo6UoDMeEPJ0
+[09-Nov-2025 22:03:19 UTC] ⚠️  No DB record found for sub_id: sub_1RECz8H0kpgdEo6UoDMeEPJ0 in event: 
+[09-Nov-2025 22:03:19 UTC] ✅ Webhook processed successfully in 0.0063669681549072s
+[09-Nov-2025 22:03:24 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:24 ===
+[09-Nov-2025 22:03:24 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:24 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:24 UTC] 🆔 Event ID: evt_1SRghjH0kpgdEo6UxXqvdSk4
+[09-Nov-2025 22:03:24 UTC] 🗑️  Subscription deleted: sub_1RECtqH0kpgdEo6U4Z03tHWp
+[09-Nov-2025 22:03:24 UTC] ⚠️  No DB record found for sub_id: sub_1RECtqH0kpgdEo6U4Z03tHWp in event: 
+[09-Nov-2025 22:03:24 UTC] ✅ Webhook processed successfully in 0.0044879913330078s
+[09-Nov-2025 22:03:30 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:30 ===
+[09-Nov-2025 22:03:30 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:30 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:30 UTC] 🆔 Event ID: evt_1SRghqH0kpgdEo6Umnb6cmAm
+[09-Nov-2025 22:03:30 UTC] 🗑️  Subscription deleted: sub_1RDsIvH0kpgdEo6UBDkUH1aV
+[09-Nov-2025 22:03:30 UTC] ⚠️  No DB record found for sub_id: sub_1RDsIvH0kpgdEo6UBDkUH1aV in event: 
+[09-Nov-2025 22:03:30 UTC] ✅ Webhook processed successfully in 0.0057990550994873s
+[09-Nov-2025 22:03:37 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:37 ===
+[09-Nov-2025 22:03:37 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:37 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:37 UTC] 🆔 Event ID: evt_1SRghwH0kpgdEo6UrJTT8OTz
+[09-Nov-2025 22:03:37 UTC] 🗑️  Subscription deleted: sub_1RCl11H0kpgdEo6UONKrFADJ
+[09-Nov-2025 22:03:37 UTC] ⚠️  No DB record found for sub_id: sub_1RCl11H0kpgdEo6UONKrFADJ in event: 
+[09-Nov-2025 22:03:37 UTC] ✅ Webhook processed successfully in 0.0049259662628174s
+[09-Nov-2025 22:03:52 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:52 ===
+[09-Nov-2025 22:03:52 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:52 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:52 UTC] 🆔 Event ID: evt_1SRgiCH0kpgdEo6UcUNy33PD
+[09-Nov-2025 22:03:52 UTC] 🗑️  Subscription deleted: sub_1RCklvH0kpgdEo6UPLhbGE2L
+[09-Nov-2025 22:03:52 UTC] ⚠️  No DB record found for sub_id: sub_1RCklvH0kpgdEo6UPLhbGE2L in event: 
+[09-Nov-2025 22:03:52 UTC] ✅ Webhook processed successfully in 0.0069990158081055s
+[09-Nov-2025 22:03:59 UTC] === WEBHOOK RECEIVED 2025-11-09 22:03:59 ===
+[09-Nov-2025 22:03:59 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:03:59 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:03:59 UTC] 🆔 Event ID: evt_1SRgiIH0kpgdEo6UjnCwiLqF
+[09-Nov-2025 22:03:59 UTC] 🗑️  Subscription deleted: sub_1RCkVBH0kpgdEo6U6eHse9ME
+[09-Nov-2025 22:03:59 UTC] ⚠️  No DB record found for sub_id: sub_1RCkVBH0kpgdEo6U6eHse9ME in event: 
+[09-Nov-2025 22:03:59 UTC] ✅ Webhook processed successfully in 0.0055298805236816s
+[09-Nov-2025 22:04:03 UTC] === WEBHOOK RECEIVED 2025-11-09 22:04:03 ===
+[09-Nov-2025 22:04:03 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:04:03 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:04:03 UTC] 🆔 Event ID: evt_1SRgiMH0kpgdEo6UzGu87I9X
+[09-Nov-2025 22:04:03 UTC] 🗑️  Subscription deleted: sub_1RCjzpH0kpgdEo6UrURWg2GB
+[09-Nov-2025 22:04:03 UTC] ⚠️  No DB record found for sub_id: sub_1RCjzpH0kpgdEo6UrURWg2GB in event: 
+[09-Nov-2025 22:04:03 UTC] ✅ Webhook processed successfully in 0.0045900344848633s
+[09-Nov-2025 22:04:06 UTC] === WEBHOOK RECEIVED 2025-11-09 22:04:06 ===
+[09-Nov-2025 22:04:06 UTC] ✅ Firma verificada correctamente
+[09-Nov-2025 22:04:06 UTC] 📨 Event Type: customer.subscription.deleted
+[09-Nov-2025 22:04:06 UTC] 🆔 Event ID: evt_1SRgiQH0kpgdEo6URmpJ2XxR
+[09-Nov-2025 22:04:06 UTC] 🗑️  Subscription deleted: sub_1RB17BH0kpgdEo6UdIENuZJw
+[09-Nov-2025 22:04:06 UTC] ⚠️  No DB record found for sub_id: sub_1RB17BH0kpgdEo6UdIENuZJw in event: 
+[09-Nov-2025 22:04:06 UTC] ✅ Webhook processed successfully in 0.0043399333953857s
+[10-Nov-2025 18:19:19 UTC] === WEBHOOK RECEIVED 2025-11-10 18:19:19 ===
+[10-Nov-2025 18:19:19 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:19:19 UTC] 📨 Event Type: payment_intent.succeeded
+[10-Nov-2025 18:19:19 UTC] 🆔 Event ID: evt_3SRzgOH0kpgdEo6U1piKTlVo
+[10-Nov-2025 18:19:19 UTC] ✅ PaymentIntent succeeded: pi_3SRzgOH0kpgdEo6U1XuVZl33
+[10-Nov-2025 18:19:19 UTC] ✅ Webhook processed successfully in 0.007094144821167s
+[10-Nov-2025 18:19:20 UTC] === WEBHOOK RECEIVED 2025-11-10 18:19:20 ===
+[10-Nov-2025 18:19:20 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:19:20 UTC] 📨 Event Type: customer.subscription.updated
+[10-Nov-2025 18:19:20 UTC] 🆔 Event ID: evt_1SRzgRH0kpgdEo6UnC27Cszi
+[10-Nov-2025 18:19:20 UTC] 🔄 Subscription updated: sub_1SRzgNH0kpgdEo6U6rNAvxhM - Status: active
+[10-Nov-2025 18:19:20 UTC] 📊 Current status: incomplete → New status: active
+[10-Nov-2025 18:19:20 UTC] 📅 Using subscription object for dates
+[10-Nov-2025 18:19:20 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:19:20 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:19:20 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[10-Nov-2025 18:19:20 UTC] ✅ Webhook processed successfully in 0.0060648918151855s
+[10-Nov-2025 18:19:20 UTC] === WEBHOOK RECEIVED 2025-11-10 18:19:20 ===
+[10-Nov-2025 18:19:20 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:19:20 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 18:19:20 UTC] 🆔 Event ID: evt_1SRzgRH0kpgdEo6U1ArSnzym
+[10-Nov-2025 18:19:20 UTC] 💳 Invoice paid for subscription: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:19:20 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:19:20 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 18:19:20 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:19:20 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:19:20 UTC] ✅ User 4 access updated: GRANTED (0 row(s) affected)
+[10-Nov-2025 18:19:20 UTC] === WEBHOOK RECEIVED 2025-11-10 18:19:20 ===
+[10-Nov-2025 18:19:20 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:19:20 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 18:19:20 UTC] 🆔 Event ID: evt_1SRzgRH0kpgdEo6UePWdbjdW
+[10-Nov-2025 18:19:20 UTC] 💳 Invoice paid for subscription: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:19:20 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:19:20 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 18:19:20 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:19:20 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:19:20 UTC] ✅ User 4 access updated: GRANTED (0 row(s) affected)
+[10-Nov-2025 18:19:22 UTC] ❌ cURL trigger ERROR for invoice in_1SRzgNH0kpgdEo6UGwczKP4x: Operation timed out after 2001 milliseconds with 21 bytes received
+[10-Nov-2025 18:19:22 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SRzgNH0kpgdEo6UGwczKP4x
+[10-Nov-2025 18:19:22 UTC] ✅ Webhook processed successfully in 2.0086228847504s
+[10-Nov-2025 18:19:22 UTC] ❌ cURL trigger ERROR for invoice in_1SRzgNH0kpgdEo6UGwczKP4x: Operation timed out after 2001 milliseconds with 21 bytes received
+[10-Nov-2025 18:19:22 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SRzgNH0kpgdEo6UGwczKP4x
+[10-Nov-2025 18:19:22 UTC] ✅ Webhook processed successfully in 2.0078220367432s
+[10-Nov-2025 18:26:03 UTC] === WEBHOOK RECEIVED 2025-11-10 18:26:03 ===
+[10-Nov-2025 18:26:03 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:26:03 UTC] 📨 Event Type: customer.subscription.updated
+[10-Nov-2025 18:26:03 UTC] 🆔 Event ID: evt_1SRzmxH0kpgdEo6U36OO31hd
+[10-Nov-2025 18:26:03 UTC] 🔄 Subscription updated: sub_1SRzgNH0kpgdEo6U6rNAvxhM - Status: active
+[10-Nov-2025 18:26:03 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:26:03 UTC] 📅 Using subscription object for dates
+[10-Nov-2025 18:26:03 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:26:03 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:26:03 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[10-Nov-2025 18:26:03 UTC] ✅ Webhook processed successfully in 0.0084018707275391s
+[10-Nov-2025 18:43:04 UTC] === WEBHOOK RECEIVED 2025-11-10 18:43:04 ===
+[10-Nov-2025 18:43:04 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:43:04 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 18:43:04 UTC] 🆔 Event ID: evt_1SS03PH0kpgdEo6Uzmhz73Ii
+[10-Nov-2025 18:43:04 UTC] 💳 Invoice paid for subscription: sub_1SS03OH0kpgdEo6U9R2De4vu
+[10-Nov-2025 18:43:04 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:43:04 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 18:43:04 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SS03OH0kpgdEo6U9R2De4vu
+[10-Nov-2025 18:43:04 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:43:04 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[10-Nov-2025 18:43:04 UTC] === WEBHOOK RECEIVED 2025-11-10 18:43:04 ===
+[10-Nov-2025 18:43:04 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:43:04 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 18:43:04 UTC] 🆔 Event ID: evt_1SS03PH0kpgdEo6UrdE0hIa3
+[10-Nov-2025 18:43:04 UTC] 💳 Invoice paid for subscription: sub_1SS03OH0kpgdEo6U9R2De4vu
+[10-Nov-2025 18:43:04 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:43:04 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 18:43:04 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SS03OH0kpgdEo6U9R2De4vu
+[10-Nov-2025 18:43:04 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:43:04 UTC] ✅ User 4 access updated: GRANTED (0 row(s) affected)
+[10-Nov-2025 18:43:06 UTC] ❌ cURL trigger ERROR for invoice in_1SS03OH0kpgdEo6UQHgY5Oj9: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 18:43:06 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS03OH0kpgdEo6UQHgY5Oj9
+[10-Nov-2025 18:43:06 UTC] ✅ Webhook processed successfully in 2.014142036438s
+[10-Nov-2025 18:43:06 UTC] ❌ cURL trigger ERROR for invoice in_1SS03OH0kpgdEo6UQHgY5Oj9: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 18:43:06 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS03OH0kpgdEo6UQHgY5Oj9
+[10-Nov-2025 18:43:06 UTC] ✅ Webhook processed successfully in 2.0119080543518s
+[10-Nov-2025 18:48:53 UTC] === WEBHOOK RECEIVED 2025-11-10 18:48:53 ===
+[10-Nov-2025 18:48:53 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:48:53 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 18:48:53 UTC] 🆔 Event ID: evt_1SS092H0kpgdEo6U66aH5jBN
+[10-Nov-2025 18:48:53 UTC] 🗑️  Subscription deleted: sub_1SS03OH0kpgdEo6U9R2De4vu
+[10-Nov-2025 18:48:53 UTC] 📊 Current status: active → New status: canceled
+[10-Nov-2025 18:48:53 UTC] 📅 Using subscription object for dates
+[10-Nov-2025 18:48:53 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SS03OH0kpgdEo6U9R2De4vu
+[10-Nov-2025 18:48:53 UTC] 👤 Updating user 4 - Verified: 0 (Status: canceled)
+[10-Nov-2025 18:48:53 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[10-Nov-2025 18:48:53 UTC] ✅ Webhook processed successfully in 0.0082077980041504s
+[10-Nov-2025 18:53:08 UTC] === WEBHOOK RECEIVED 2025-11-10 18:53:08 ===
+[10-Nov-2025 18:53:08 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:53:08 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 18:53:08 UTC] 🆔 Event ID: evt_1SS0D9H0kpgdEo6UJQgm0BQv
+[10-Nov-2025 18:53:08 UTC] 🗑️  Subscription deleted: sub_1SRzgNH0kpgdEo6U6rNAvxhM
+[10-Nov-2025 18:53:08 UTC] ⚠️  No DB record found for sub_id: sub_1SRzgNH0kpgdEo6U6rNAvxhM in event: 
+[10-Nov-2025 18:53:08 UTC] ✅ Webhook processed successfully in 0.0072739124298096s
+[10-Nov-2025 18:56:41 UTC] === WEBHOOK RECEIVED 2025-11-10 18:56:41 ===
+[10-Nov-2025 18:56:41 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:56:41 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 18:56:41 UTC] 🆔 Event ID: evt_1SS0GaH0kpgdEo6Ux4hlQoo8
+[10-Nov-2025 18:56:41 UTC] 💳 Invoice paid for subscription: sub_1SS0GZH0kpgdEo6Ur0CFxyRw
+[10-Nov-2025 18:56:41 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:56:41 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 18:56:41 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SS0GZH0kpgdEo6Ur0CFxyRw
+[10-Nov-2025 18:56:41 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:56:41 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[10-Nov-2025 18:56:41 UTC] === WEBHOOK RECEIVED 2025-11-10 18:56:41 ===
+[10-Nov-2025 18:56:41 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 18:56:41 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 18:56:41 UTC] 🆔 Event ID: evt_1SS0GaH0kpgdEo6UYMRclwbr
+[10-Nov-2025 18:56:41 UTC] 💳 Invoice paid for subscription: sub_1SS0GZH0kpgdEo6Ur0CFxyRw
+[10-Nov-2025 18:56:41 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 18:56:41 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 18:56:41 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SS0GZH0kpgdEo6Ur0CFxyRw
+[10-Nov-2025 18:56:41 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 18:56:41 UTC] ✅ User 4 access updated: GRANTED (0 row(s) affected)
+[10-Nov-2025 18:56:43 UTC] ❌ cURL trigger ERROR for invoice in_1SS0GZH0kpgdEo6UIYI7NeIR: Operation timed out after 2000 milliseconds with 21 bytes received
+[10-Nov-2025 18:56:43 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0GZH0kpgdEo6UIYI7NeIR
+[10-Nov-2025 18:56:43 UTC] ✅ Webhook processed successfully in 2.0106132030487s
+[10-Nov-2025 18:56:43 UTC] ❌ cURL trigger ERROR for invoice in_1SS0GZH0kpgdEo6UIYI7NeIR: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 18:56:43 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0GZH0kpgdEo6UIYI7NeIR
+[10-Nov-2025 18:56:43 UTC] ✅ Webhook processed successfully in 2.0115978717804s
+[10-Nov-2025 19:01:06 UTC] === WEBHOOK RECEIVED 2025-11-10 19:01:06 ===
+[10-Nov-2025 19:01:06 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:01:06 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 19:01:06 UTC] 🆔 Event ID: evt_1SS0KrH0kpgdEo6U26CT0FDq
+[10-Nov-2025 19:01:06 UTC] 🗑️  Subscription deleted: sub_1SS0GZH0kpgdEo6Ur0CFxyRw
+[10-Nov-2025 19:01:06 UTC] 📊 Current status: active → New status: canceled
+[10-Nov-2025 19:01:06 UTC] 📅 Using subscription object for dates
+[10-Nov-2025 19:01:06 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SS0GZH0kpgdEo6Ur0CFxyRw
+[10-Nov-2025 19:01:06 UTC] 👤 Updating user 4 - Verified: 0 (Status: canceled)
+[10-Nov-2025 19:01:06 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[10-Nov-2025 19:01:06 UTC] ✅ Webhook processed successfully in 0.017754077911377s
+[10-Nov-2025 19:02:37 UTC] === WEBHOOK RECEIVED 2025-11-10 19:02:37 ===
+[10-Nov-2025 19:02:37 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:02:37 UTC] 📨 Event Type: invoice.payment_failed
+[10-Nov-2025 19:02:37 UTC] 🆔 Event ID: evt_1SS0MLH0kpgdEo6Un0jyX5PQ
+[10-Nov-2025 19:02:37 UTC] ⚠️  Invoice payment failed for subscription: sub_1SS0MHH0kpgdEo6URfUzDxX8
+[10-Nov-2025 19:02:37 UTC] 📊 Current status: incomplete → New status: past_due
+[10-Nov-2025 19:02:37 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 19:02:37 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SS0MHH0kpgdEo6URfUzDxX8
+[10-Nov-2025 19:02:37 UTC] 👤 Updating user 4 - Verified: 0 (Status: past_due)
+[10-Nov-2025 19:02:37 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[10-Nov-2025 19:02:37 UTC] ✅ Webhook processed successfully in 0.0076909065246582s
+[10-Nov-2025 19:06:32 UTC] === WEBHOOK RECEIVED 2025-11-10 19:06:32 ===
+[10-Nov-2025 19:06:32 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:06:32 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 19:06:32 UTC] 🆔 Event ID: evt_1SS0Q7H0kpgdEo6UtB2GnC2N
+[10-Nov-2025 19:06:32 UTC] 💳 Invoice paid for subscription: sub_1SS0Q6H0kpgdEo6U8I8EX9iQ
+[10-Nov-2025 19:06:32 UTC] ⚠️  No DB record found for sub_id: sub_1SS0Q6H0kpgdEo6U8I8EX9iQ in event: 
+[10-Nov-2025 19:06:32 UTC] === WEBHOOK RECEIVED 2025-11-10 19:06:32 ===
+[10-Nov-2025 19:06:32 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:06:32 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 19:06:32 UTC] 🆔 Event ID: evt_1SS0Q7H0kpgdEo6U5ge1iJxC
+[10-Nov-2025 19:06:32 UTC] 💳 Invoice paid for subscription: sub_1SS0Q6H0kpgdEo6U8I8EX9iQ
+[10-Nov-2025 19:06:32 UTC] ⚠️  No DB record found for sub_id: sub_1SS0Q6H0kpgdEo6U8I8EX9iQ in event: 
+[10-Nov-2025 19:06:34 UTC] ❌ cURL trigger ERROR for invoice in_1SS0Q6H0kpgdEo6U8ife2C8E: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 19:06:34 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0Q6H0kpgdEo6U8ife2C8E
+[10-Nov-2025 19:06:34 UTC] ✅ Webhook processed successfully in 2.0086379051208s
+[10-Nov-2025 19:06:34 UTC] ❌ cURL trigger ERROR for invoice in_1SS0Q6H0kpgdEo6U8ife2C8E: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 19:06:34 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0Q6H0kpgdEo6U8ife2C8E
+[10-Nov-2025 19:06:34 UTC] ✅ Webhook processed successfully in 2.0090410709381s
+[10-Nov-2025 19:07:13 UTC] === WEBHOOK RECEIVED 2025-11-10 19:07:13 ===
+[10-Nov-2025 19:07:13 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:07:13 UTC] 📨 Event Type: invoice.payment_failed
+[10-Nov-2025 19:07:13 UTC] 🆔 Event ID: evt_1SS0QnH0kpgdEo6UgYEWbq5Y
+[10-Nov-2025 19:07:13 UTC] ⚠️  Invoice payment failed for subscription: sub_1SS0QjH0kpgdEo6UlwVNCaCn
+[10-Nov-2025 19:07:13 UTC] 📊 Current status: incomplete → New status: past_due
+[10-Nov-2025 19:07:13 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 19:07:13 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SS0QjH0kpgdEo6UlwVNCaCn
+[10-Nov-2025 19:07:13 UTC] 👤 Updating user 4 - Verified: 0 (Status: past_due)
+[10-Nov-2025 19:07:13 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[10-Nov-2025 19:07:13 UTC] ✅ Webhook processed successfully in 0.0066359043121338s
+[10-Nov-2025 19:09:23 UTC] === WEBHOOK RECEIVED 2025-11-10 19:09:23 ===
+[10-Nov-2025 19:09:23 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:09:23 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 19:09:23 UTC] 🆔 Event ID: evt_1SS0SsH0kpgdEo6UAaXVYUHo
+[10-Nov-2025 19:09:23 UTC] 🗑️  Subscription deleted: sub_1SS0Q6H0kpgdEo6U8I8EX9iQ
+[10-Nov-2025 19:09:23 UTC] ⚠️  No DB record found for sub_id: sub_1SS0Q6H0kpgdEo6U8I8EX9iQ in event: 
+[10-Nov-2025 19:09:23 UTC] ✅ Webhook processed successfully in 0.0081369876861572s
+[10-Nov-2025 19:23:28 UTC] === WEBHOOK RECEIVED 2025-11-10 19:23:28 ===
+[10-Nov-2025 19:23:28 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:23:28 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 19:23:28 UTC] 🆔 Event ID: evt_1SS0gVH0kpgdEo6UtKS9H8JZ
+[10-Nov-2025 19:23:28 UTC] 💳 Invoice paid for subscription: sub_1SS0gUH0kpgdEo6UVnFkBoTE
+[10-Nov-2025 19:23:28 UTC] ⚠️  No DB record found for sub_id: sub_1SS0gUH0kpgdEo6UVnFkBoTE in event: 
+[10-Nov-2025 19:23:28 UTC] === WEBHOOK RECEIVED 2025-11-10 19:23:28 ===
+[10-Nov-2025 19:23:28 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:23:28 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 19:23:28 UTC] 🆔 Event ID: evt_1SS0gVH0kpgdEo6UVHUDYnuK
+[10-Nov-2025 19:23:28 UTC] 💳 Invoice paid for subscription: sub_1SS0gUH0kpgdEo6UVnFkBoTE
+[10-Nov-2025 19:23:28 UTC] ⚠️  No DB record found for sub_id: sub_1SS0gUH0kpgdEo6UVnFkBoTE in event: 
+[10-Nov-2025 19:23:30 UTC] ❌ cURL trigger ERROR for invoice in_1SS0gUH0kpgdEo6U6FVPchPR: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 19:23:30 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0gUH0kpgdEo6U6FVPchPR
+[10-Nov-2025 19:23:30 UTC] ✅ Webhook processed successfully in 2.0097110271454s
+[10-Nov-2025 19:23:30 UTC] ❌ cURL trigger ERROR for invoice in_1SS0gUH0kpgdEo6U6FVPchPR: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 19:23:30 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0gUH0kpgdEo6U6FVPchPR
+[10-Nov-2025 19:23:30 UTC] ✅ Webhook processed successfully in 2.0090849399567s
+[10-Nov-2025 19:28:00 UTC] === WEBHOOK RECEIVED 2025-11-10 19:28:00 ===
+[10-Nov-2025 19:28:00 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:28:00 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 19:28:00 UTC] 🆔 Event ID: evt_1SS0ktH0kpgdEo6UKHW9XL3P
+[10-Nov-2025 19:28:00 UTC] 💳 Invoice paid for subscription: sub_1SS0ksH0kpgdEo6UMV03HsAy
+[10-Nov-2025 19:28:00 UTC] ⚠️  No DB record found for sub_id: sub_1SS0ksH0kpgdEo6UMV03HsAy in event: 
+[10-Nov-2025 19:28:00 UTC] === WEBHOOK RECEIVED 2025-11-10 19:28:00 ===
+[10-Nov-2025 19:28:00 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:28:00 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 19:28:00 UTC] 🆔 Event ID: evt_1SS0ktH0kpgdEo6UDFDy4UBB
+[10-Nov-2025 19:28:00 UTC] 💳 Invoice paid for subscription: sub_1SS0ksH0kpgdEo6UMV03HsAy
+[10-Nov-2025 19:28:00 UTC] ⚠️  No DB record found for sub_id: sub_1SS0ksH0kpgdEo6UMV03HsAy in event: 
+[10-Nov-2025 19:28:02 UTC] ❌ cURL trigger ERROR for invoice in_1SS0ksH0kpgdEo6U7VpCReWS: Operation timed out after 2003 milliseconds with 21 bytes received
+[10-Nov-2025 19:28:02 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0ksH0kpgdEo6U7VpCReWS
+[10-Nov-2025 19:28:02 UTC] ✅ Webhook processed successfully in 2.0108871459961s
+[10-Nov-2025 19:28:02 UTC] ❌ cURL trigger ERROR for invoice in_1SS0ksH0kpgdEo6U7VpCReWS: Operation timed out after 2003 milliseconds with 21 bytes received
+[10-Nov-2025 19:28:02 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS0ksH0kpgdEo6U7VpCReWS
+[10-Nov-2025 19:28:02 UTC] ✅ Webhook processed successfully in 2.0107588768005s
+[10-Nov-2025 19:29:23 UTC] === WEBHOOK RECEIVED 2025-11-10 19:29:23 ===
+[10-Nov-2025 19:29:23 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:29:23 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 19:29:23 UTC] 🆔 Event ID: evt_1SS0mEH0kpgdEo6UaOudSKjr
+[10-Nov-2025 19:29:23 UTC] 🗑️  Subscription deleted: sub_1SS0ksH0kpgdEo6UMV03HsAy
+[10-Nov-2025 19:29:23 UTC] ⚠️  No DB record found for sub_id: sub_1SS0ksH0kpgdEo6UMV03HsAy in event: 
+[10-Nov-2025 19:29:23 UTC] ✅ Webhook processed successfully in 0.0081090927124023s
+[10-Nov-2025 19:29:31 UTC] === WEBHOOK RECEIVED 2025-11-10 19:29:31 ===
+[10-Nov-2025 19:29:31 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 19:29:31 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 19:29:31 UTC] 🆔 Event ID: evt_1SS0mNH0kpgdEo6UZ9k4Mu82
+[10-Nov-2025 19:29:31 UTC] 🗑️  Subscription deleted: sub_1SS0gUH0kpgdEo6UVnFkBoTE
+[10-Nov-2025 19:29:31 UTC] ⚠️  No DB record found for sub_id: sub_1SS0gUH0kpgdEo6UVnFkBoTE in event: 
+[10-Nov-2025 19:29:31 UTC] ✅ Webhook processed successfully in 0.0064470767974854s
+[10-Nov-2025 23:34:29 UTC] === WEBHOOK RECEIVED 2025-11-10 23:34:29 ===
+[10-Nov-2025 23:34:29 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:34:29 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 23:34:29 UTC] 🆔 Event ID: evt_1SS4bRH0kpgdEo6U8co1sdtp
+[10-Nov-2025 23:34:29 UTC] 💳 Invoice paid for subscription: sub_1SS4bOH0kpgdEo6UW3aNPhzF
+[10-Nov-2025 23:34:29 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 23:34:29 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 23:34:29 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SS4bOH0kpgdEo6UW3aNPhzF
+[10-Nov-2025 23:34:29 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 23:34:29 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[10-Nov-2025 23:34:29 UTC] === WEBHOOK RECEIVED 2025-11-10 23:34:29 ===
+[10-Nov-2025 23:34:29 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:34:29 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 23:34:29 UTC] 🆔 Event ID: evt_1SS4bRH0kpgdEo6UrMTva9Pw
+[10-Nov-2025 23:34:29 UTC] 💳 Invoice paid for subscription: sub_1SS4bOH0kpgdEo6UW3aNPhzF
+[10-Nov-2025 23:34:29 UTC] 📊 Current status: active → New status: active
+[10-Nov-2025 23:34:29 UTC] 📅 Using invoice object for dates
+[10-Nov-2025 23:34:29 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SS4bOH0kpgdEo6UW3aNPhzF
+[10-Nov-2025 23:34:29 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[10-Nov-2025 23:34:29 UTC] ✅ User 4 access updated: GRANTED (0 row(s) affected)
+[10-Nov-2025 23:34:31 UTC] ❌ cURL trigger ERROR for invoice in_1SS4bPH0kpgdEo6UfRk3uQYY: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 23:34:31 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS4bPH0kpgdEo6UfRk3uQYY
+[10-Nov-2025 23:34:31 UTC] ✅ Webhook processed successfully in 2.013475894928s
+[10-Nov-2025 23:34:31 UTC] ❌ cURL trigger ERROR for invoice in_1SS4bPH0kpgdEo6UfRk3uQYY: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 23:34:31 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS4bPH0kpgdEo6UfRk3uQYY
+[10-Nov-2025 23:34:31 UTC] ✅ Webhook processed successfully in 2.0098741054535s
+[10-Nov-2025 23:35:23 UTC] === WEBHOOK RECEIVED 2025-11-10 23:35:23 ===
+[10-Nov-2025 23:35:23 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:35:23 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 23:35:23 UTC] 🆔 Event ID: evt_1SS4cJH0kpgdEo6UjqjbyEI2
+[10-Nov-2025 23:35:23 UTC] 🗑️  Subscription deleted: sub_1SS4bOH0kpgdEo6UW3aNPhzF
+[10-Nov-2025 23:35:23 UTC] ⚠️  No DB record found for sub_id: sub_1SS4bOH0kpgdEo6UW3aNPhzF in event: 
+[10-Nov-2025 23:35:23 UTC] ✅ Webhook processed successfully in 0.0071499347686768s
+[10-Nov-2025 23:38:31 UTC] === WEBHOOK RECEIVED 2025-11-10 23:38:31 ===
+[10-Nov-2025 23:38:31 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:38:31 UTC] 📨 Event Type: invoice.paid
+[10-Nov-2025 23:38:31 UTC] 🆔 Event ID: evt_1SS4fLH0kpgdEo6UeMVIqt1H
+[10-Nov-2025 23:38:31 UTC] 💳 Invoice paid for subscription: sub_1SS4fIH0kpgdEo6UHMG6SjG1
+[10-Nov-2025 23:38:31 UTC] ⚠️  No DB record found for sub_id: sub_1SS4fIH0kpgdEo6UHMG6SjG1 in event: 
+[10-Nov-2025 23:38:31 UTC] === WEBHOOK RECEIVED 2025-11-10 23:38:31 ===
+[10-Nov-2025 23:38:31 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:38:31 UTC] 📨 Event Type: invoice.payment_succeeded
+[10-Nov-2025 23:38:31 UTC] 🆔 Event ID: evt_1SS4fLH0kpgdEo6U7gZNZbsy
+[10-Nov-2025 23:38:31 UTC] 💳 Invoice paid for subscription: sub_1SS4fIH0kpgdEo6UHMG6SjG1
+[10-Nov-2025 23:38:31 UTC] ⚠️  No DB record found for sub_id: sub_1SS4fIH0kpgdEo6UHMG6SjG1 in event: 
+[10-Nov-2025 23:38:33 UTC] ❌ cURL trigger ERROR for invoice in_1SS4fIH0kpgdEo6UybP8zN0W: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 23:38:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS4fIH0kpgdEo6UybP8zN0W
+[10-Nov-2025 23:38:33 UTC] ✅ Webhook processed successfully in 2.0095119476318s
+[10-Nov-2025 23:38:33 UTC] ❌ cURL trigger ERROR for invoice in_1SS4fIH0kpgdEo6UybP8zN0W: Operation timed out after 2002 milliseconds with 21 bytes received
+[10-Nov-2025 23:38:33 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SS4fIH0kpgdEo6UybP8zN0W
+[10-Nov-2025 23:38:33 UTC] ✅ Webhook processed successfully in 2.0093350410461s
+[10-Nov-2025 23:43:33 UTC] === WEBHOOK RECEIVED 2025-11-10 23:43:33 ===
+[10-Nov-2025 23:43:33 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:43:33 UTC] 📨 Event Type: customer.subscription.updated
+[10-Nov-2025 23:43:33 UTC] 🆔 Event ID: evt_1SS4kCH0kpgdEo6UlB1LpD9P
+[10-Nov-2025 23:43:33 UTC] 🔄 Subscription updated: sub_1SS0MHH0kpgdEo6URfUzDxX8 - Status: incomplete_expired
+[10-Nov-2025 23:43:33 UTC] ⚠️  No DB record found for sub_id: sub_1SS0MHH0kpgdEo6URfUzDxX8 in event: 
+[10-Nov-2025 23:43:33 UTC] ✅ Webhook processed successfully in 0.0080900192260742s
+[10-Nov-2025 23:43:38 UTC] === WEBHOOK RECEIVED 2025-11-10 23:43:38 ===
+[10-Nov-2025 23:43:38 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:43:38 UTC] 📨 Event Type: customer.subscription.updated
+[10-Nov-2025 23:43:38 UTC] 🆔 Event ID: evt_1SS4kHH0kpgdEo6UMKCONtnA
+[10-Nov-2025 23:43:38 UTC] 🔄 Subscription updated: sub_1SS0QjH0kpgdEo6UlwVNCaCn - Status: incomplete_expired
+[10-Nov-2025 23:43:38 UTC] ⚠️  No DB record found for sub_id: sub_1SS0QjH0kpgdEo6UlwVNCaCn in event: 
+[10-Nov-2025 23:43:38 UTC] ✅ Webhook processed successfully in 0.0058479309082031s
+[10-Nov-2025 23:44:08 UTC] === WEBHOOK RECEIVED 2025-11-10 23:44:08 ===
+[10-Nov-2025 23:44:08 UTC] ✅ Firma verificada correctamente
+[10-Nov-2025 23:44:08 UTC] 📨 Event Type: customer.subscription.deleted
+[10-Nov-2025 23:44:08 UTC] 🆔 Event ID: evt_1SS4kmH0kpgdEo6Us2EP8JJT
+[10-Nov-2025 23:44:08 UTC] 🗑️  Subscription deleted: sub_1SS4fIH0kpgdEo6UHMG6SjG1
+[10-Nov-2025 23:44:08 UTC] ⚠️  No DB record found for sub_id: sub_1SS4fIH0kpgdEo6UHMG6SjG1 in event: 
+[10-Nov-2025 23:44:08 UTC] ✅ Webhook processed successfully in 0.0077099800109863s
+[11-Nov-2025 17:10:43 UTC] === WEBHOOK RECEIVED 2025-11-11 17:10:43 ===
+[11-Nov-2025 17:10:43 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 17:10:43 UTC] 📨 Event Type: invoice.payment_failed
+[11-Nov-2025 17:10:43 UTC] 🆔 Event ID: evt_1SSL5aH0kpgdEo6UTrx9ZAWu
+[11-Nov-2025 17:10:43 UTC] ⚠️  Invoice payment failed for subscription: sub_1SSL5YH0kpgdEo6UkITZYdK1
+[11-Nov-2025 17:10:43 UTC] 📊 Current status: incomplete → New status: past_due
+[11-Nov-2025 17:10:43 UTC] 📅 Using invoice object for dates
+[11-Nov-2025 17:10:43 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SSL5YH0kpgdEo6UkITZYdK1
+[11-Nov-2025 17:10:43 UTC] 👤 Updating user 4 - Verified: 0 (Status: past_due)
+[11-Nov-2025 17:10:43 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[11-Nov-2025 17:10:43 UTC] ✅ Webhook processed successfully in 0.0082809925079346s
+[11-Nov-2025 17:14:11 UTC] === WEBHOOK RECEIVED 2025-11-11 17:14:11 ===
+[11-Nov-2025 17:14:11 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 17:14:11 UTC] 📨 Event Type: invoice.paid
+[11-Nov-2025 17:14:11 UTC] 🆔 Event ID: evt_1SSL8wH0kpgdEo6UknufblwN
+[11-Nov-2025 17:14:11 UTC] 💳 Invoice paid for subscription: sub_1SSL8uH0kpgdEo6USDSArbfb
+[11-Nov-2025 17:14:11 UTC] ⚠️  No DB record found for sub_id: sub_1SSL8uH0kpgdEo6USDSArbfb in event: 
+[11-Nov-2025 17:14:11 UTC] === WEBHOOK RECEIVED 2025-11-11 17:14:11 ===
+[11-Nov-2025 17:14:11 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 17:14:11 UTC] 📨 Event Type: invoice.payment_succeeded
+[11-Nov-2025 17:14:11 UTC] 🆔 Event ID: evt_1SSL8wH0kpgdEo6UrkLsljvZ
+[11-Nov-2025 17:14:11 UTC] 💳 Invoice paid for subscription: sub_1SSL8uH0kpgdEo6USDSArbfb
+[11-Nov-2025 17:14:11 UTC] ⚠️  No DB record found for sub_id: sub_1SSL8uH0kpgdEo6USDSArbfb in event: 
+[11-Nov-2025 17:14:13 UTC] ❌ cURL trigger ERROR for invoice in_1SSL8uH0kpgdEo6UUWiIIvde: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Nov-2025 17:14:13 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SSL8uH0kpgdEo6UUWiIIvde
+[11-Nov-2025 17:14:13 UTC] ✅ Webhook processed successfully in 2.0121700763702s
+[11-Nov-2025 17:14:13 UTC] ❌ cURL trigger ERROR for invoice in_1SSL8uH0kpgdEo6UUWiIIvde: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Nov-2025 17:14:13 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SSL8uH0kpgdEo6UUWiIIvde
+[11-Nov-2025 17:14:13 UTC] ✅ Webhook processed successfully in 2.0087199211121s
+[11-Nov-2025 17:18:39 UTC] === WEBHOOK RECEIVED 2025-11-11 17:18:39 ===
+[11-Nov-2025 17:18:39 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 17:18:39 UTC] 📨 Event Type: customer.subscription.updated
+[11-Nov-2025 17:18:39 UTC] 🆔 Event ID: evt_1SSLDGH0kpgdEo6UxWr0ruiT
+[11-Nov-2025 17:18:39 UTC] 🔄 Subscription updated: sub_1SSL5YH0kpgdEo6UkITZYdK1 - Status: incomplete_expired
+[11-Nov-2025 17:18:39 UTC] 📊 Current status: past_due → New status: incomplete_expired
+[11-Nov-2025 17:18:39 UTC] 📅 Using subscription object for dates
+[11-Nov-2025 17:18:39 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SSL5YH0kpgdEo6UkITZYdK1
+[11-Nov-2025 17:18:39 UTC] 👤 Updating user 4 - Verified: 0 (Status: incomplete_expired)
+[11-Nov-2025 17:18:39 UTC] ✅ User 4 access updated: REVOKED (1 row(s) affected)
+[11-Nov-2025 17:18:39 UTC] ✅ Webhook processed successfully in 0.010703086853027s
+[11-Nov-2025 17:20:22 UTC] === WEBHOOK RECEIVED 2025-11-11 17:20:22 ===
+[11-Nov-2025 17:20:22 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 17:20:22 UTC] 📨 Event Type: customer.subscription.deleted
+[11-Nov-2025 17:20:22 UTC] 🆔 Event ID: evt_1SSLEvH0kpgdEo6UwKuZnlwa
+[11-Nov-2025 17:20:22 UTC] 🗑️  Subscription deleted: sub_1SSL8uH0kpgdEo6USDSArbfb
+[11-Nov-2025 17:20:22 UTC] ⚠️  No DB record found for sub_id: sub_1SSL8uH0kpgdEo6USDSArbfb in event: 
+[11-Nov-2025 17:20:22 UTC] ✅ Webhook processed successfully in 0.0096030235290527s
+[11-Nov-2025 18:02:34 UTC] === WEBHOOK RECEIVED 2025-11-11 18:02:34 ===
+[11-Nov-2025 18:02:34 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 18:02:34 UTC] 📨 Event Type: invoice.paid
+[11-Nov-2025 18:02:34 UTC] 🆔 Event ID: evt_1SSLtmH0kpgdEo6Uz7F39eU7
+[11-Nov-2025 18:02:34 UTC] 💳 Invoice paid for subscription: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[11-Nov-2025 18:02:34 UTC] 📊 Current status: active → New status: active
+[11-Nov-2025 18:02:34 UTC] 📅 Using invoice object for dates
+[11-Nov-2025 18:02:34 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[11-Nov-2025 18:02:34 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[11-Nov-2025 18:02:34 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[11-Nov-2025 18:02:34 UTC] === WEBHOOK RECEIVED 2025-11-11 18:02:34 ===
+[11-Nov-2025 18:02:34 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 18:02:34 UTC] 📨 Event Type: invoice.payment_succeeded
+[11-Nov-2025 18:02:34 UTC] 🆔 Event ID: evt_1SSLtmH0kpgdEo6U9jBq3MjA
+[11-Nov-2025 18:02:34 UTC] 💳 Invoice paid for subscription: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[11-Nov-2025 18:02:34 UTC] 📊 Current status: active → New status: active
+[11-Nov-2025 18:02:34 UTC] 📅 Using invoice object for dates
+[11-Nov-2025 18:02:34 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[11-Nov-2025 18:02:34 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[11-Nov-2025 18:02:34 UTC] ✅ User 4 access updated: GRANTED (0 row(s) affected)
+[11-Nov-2025 18:02:36 UTC] ❌ cURL trigger ERROR for invoice in_1SSLtjH0kpgdEo6UEyci7xrF: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Nov-2025 18:02:36 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SSLtjH0kpgdEo6UEyci7xrF
+[11-Nov-2025 18:02:36 UTC] ✅ Webhook processed successfully in 2.0121731758118s
+[11-Nov-2025 18:02:36 UTC] ❌ cURL trigger ERROR for invoice in_1SSLtjH0kpgdEo6UEyci7xrF: Operation timed out after 2002 milliseconds with 21 bytes received
+[11-Nov-2025 18:02:36 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SSLtjH0kpgdEo6UEyci7xrF
+[11-Nov-2025 18:02:36 UTC] ✅ Webhook processed successfully in 2.0109720230103s
+[11-Nov-2025 18:18:27 UTC] === WEBHOOK RECEIVED 2025-11-11 18:18:27 ===
+[11-Nov-2025 18:18:27 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 18:18:27 UTC] 📨 Event Type: payment_intent.succeeded
+[11-Nov-2025 18:18:27 UTC] 🆔 Event ID: evt_3SSM98H0kpgdEo6U17UeuSeO
+[11-Nov-2025 18:18:27 UTC] ✅ PaymentIntent succeeded: pi_3SSM98H0kpgdEo6U1KMoVH0j
+[11-Nov-2025 18:18:27 UTC] ✅ Webhook processed successfully in 0.0062088966369629s
+[11-Nov-2025 18:18:30 UTC] === WEBHOOK RECEIVED 2025-11-11 18:18:30 ===
+[11-Nov-2025 18:18:30 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 18:18:30 UTC] 📨 Event Type: customer.subscription.updated
+[11-Nov-2025 18:18:30 UTC] 🆔 Event ID: evt_1SSM9BH0kpgdEo6UKUPYnb1L
+[11-Nov-2025 18:18:30 UTC] 🔄 Subscription updated: sub_1SSLtjH0kpgdEo6UokiwfVoC - Status: active
+[11-Nov-2025 18:18:30 UTC] 📊 Current status: active → New status: active
+[11-Nov-2025 18:18:30 UTC] 📅 Using subscription object for dates
+[11-Nov-2025 18:18:30 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[11-Nov-2025 18:18:30 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[11-Nov-2025 18:18:30 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[11-Nov-2025 18:18:30 UTC] ✅ Webhook processed successfully in 0.007194995880127s
+[11-Nov-2025 18:31:58 UTC] === WEBHOOK RECEIVED 2025-11-11 18:31:58 ===
+[11-Nov-2025 18:31:58 UTC] ✅ Firma verificada correctamente
+[11-Nov-2025 18:31:58 UTC] 📨 Event Type: customer.subscription.updated
+[11-Nov-2025 18:31:58 UTC] 🆔 Event ID: evt_1SSMMDH0kpgdEo6UtVMZLcS1
+[11-Nov-2025 18:31:58 UTC] 🔄 Subscription updated: sub_1SSLtjH0kpgdEo6UokiwfVoC - Status: active
+[11-Nov-2025 18:31:58 UTC] 📊 Current status: active → New status: active
+[11-Nov-2025 18:31:58 UTC] 📅 Using subscription object for dates
+[11-Nov-2025 18:31:58 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[11-Nov-2025 18:31:58 UTC] 👤 Updating user 4 - Verified: 1 (Status: active)
+[11-Nov-2025 18:31:58 UTC] ✅ User 4 access updated: GRANTED (1 row(s) affected)
+[11-Nov-2025 18:31:58 UTC] ✅ Webhook processed successfully in 0.0063679218292236s
+[13-Nov-2025 19:14:23 UTC] === WEBHOOK RECEIVED 2025-11-13 19:14:23 ===
+[13-Nov-2025 19:14:23 UTC] ✅ Firma verificada correctamente
+[13-Nov-2025 19:14:23 UTC] 📨 Event Type: invoice.paid
+[13-Nov-2025 19:14:23 UTC] 🆔 Event ID: evt_1ST5yMH0kpgdEo6UdktAX39O
+[13-Nov-2025 19:14:23 UTC] 💳 Invoice paid for subscription: sub_1ST5yJH0kpgdEo6UNlv9HgcW
+[13-Nov-2025 19:14:23 UTC] 📊 Current status: active → New status: active
+[13-Nov-2025 19:14:23 UTC] 📅 Using invoice object for dates
+[13-Nov-2025 19:14:23 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1ST5yJH0kpgdEo6UNlv9HgcW
+[13-Nov-2025 19:14:23 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[13-Nov-2025 19:14:23 UTC] === WEBHOOK RECEIVED 2025-11-13 19:14:23 ===
+[13-Nov-2025 19:14:23 UTC] ✅ Firma verificada correctamente
+[13-Nov-2025 19:14:23 UTC] 📨 Event Type: invoice.payment_succeeded
+[13-Nov-2025 19:14:23 UTC] 🆔 Event ID: evt_1ST5yMH0kpgdEo6U1B64h7RP
+[13-Nov-2025 19:14:23 UTC] 💳 Invoice paid for subscription: sub_1ST5yJH0kpgdEo6UNlv9HgcW
+[13-Nov-2025 19:14:23 UTC] 📊 Current status: active → New status: active
+[13-Nov-2025 19:14:23 UTC] 📅 Using invoice object for dates
+[13-Nov-2025 19:14:23 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1ST5yJH0kpgdEo6UNlv9HgcW
+[13-Nov-2025 19:14:23 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[13-Nov-2025 19:14:25 UTC] ❌ cURL trigger ERROR for invoice in_1ST5yJH0kpgdEo6UzeLArVY5: Operation timed out after 2001 milliseconds with 21 bytes received
+[13-Nov-2025 19:14:25 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1ST5yJH0kpgdEo6UzeLArVY5
+[13-Nov-2025 19:14:25 UTC] ✅ Webhook processed successfully in 2.0127189159393s
+[13-Nov-2025 19:14:25 UTC] ❌ cURL trigger ERROR for invoice in_1ST5yJH0kpgdEo6UzeLArVY5: Operation timed out after 2002 milliseconds with 21 bytes received
+[13-Nov-2025 19:14:25 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1ST5yJH0kpgdEo6UzeLArVY5
+[13-Nov-2025 19:14:25 UTC] ✅ Webhook processed successfully in 2.0112481117249s
+[13-Nov-2025 19:20:16 UTC] === WEBHOOK RECEIVED 2025-11-13 19:20:16 ===
+[13-Nov-2025 19:20:16 UTC] ✅ Firma verificada correctamente
+[13-Nov-2025 19:20:16 UTC] 📨 Event Type: customer.subscription.deleted
+[13-Nov-2025 19:20:16 UTC] 🆔 Event ID: evt_1ST644H0kpgdEo6UrEjJfin7
+[13-Nov-2025 19:20:16 UTC] 🗑️  Subscription deleted: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[13-Nov-2025 19:20:16 UTC] ⚠️  No DB record found for sub_id: sub_1SSLtjH0kpgdEo6UokiwfVoC
+[13-Nov-2025 19:20:16 UTC] ✅ Webhook processed successfully in 0.018428087234497s
+[13-Nov-2025 19:20:32 UTC] === WEBHOOK RECEIVED 2025-11-13 19:20:32 ===
+[13-Nov-2025 19:20:32 UTC] ✅ Firma verificada correctamente
+[13-Nov-2025 19:20:32 UTC] 📨 Event Type: customer.subscription.deleted
+[13-Nov-2025 19:20:32 UTC] 🆔 Event ID: evt_1ST64JH0kpgdEo6UVZ665sYU
+[13-Nov-2025 19:20:32 UTC] 🗑️  Subscription deleted: sub_1ST5yJH0kpgdEo6UNlv9HgcW
+[13-Nov-2025 19:20:32 UTC] 📊 Current status: active → New status: canceled
+[13-Nov-2025 19:20:32 UTC] 📅 Using subscription object for dates
+[13-Nov-2025 19:20:32 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1ST5yJH0kpgdEo6UNlv9HgcW
+[13-Nov-2025 19:20:32 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[13-Nov-2025 19:20:32 UTC] ✅ Webhook processed successfully in 0.0082619190216064s
+[14-Nov-2025 19:34:42 UTC] === WEBHOOK RECEIVED 2025-11-14 19:34:42 ===
+[14-Nov-2025 19:34:42 UTC] ✅ Firma verificada correctamente
+[14-Nov-2025 19:34:42 UTC] 📨 Event Type: invoice.paid
+[14-Nov-2025 19:34:42 UTC] 🆔 Event ID: evt_1STSlaH0kpgdEo6UZR74o9uj
+[14-Nov-2025 19:34:42 UTC] 💳 Invoice paid for subscription: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Nov-2025 19:34:42 UTC] 📊 Current status: active → New status: active
+[14-Nov-2025 19:34:42 UTC] 📅 Using invoice object for dates
+[14-Nov-2025 19:34:42 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Nov-2025 19:34:42 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[14-Nov-2025 19:34:42 UTC] === WEBHOOK RECEIVED 2025-11-14 19:34:42 ===
+[14-Nov-2025 19:34:42 UTC] ✅ Firma verificada correctamente
+[14-Nov-2025 19:34:42 UTC] 📨 Event Type: invoice.payment_succeeded
+[14-Nov-2025 19:34:42 UTC] 🆔 Event ID: evt_1STSlaH0kpgdEo6UN1NniMxI
+[14-Nov-2025 19:34:42 UTC] 💳 Invoice paid for subscription: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Nov-2025 19:34:42 UTC] 📊 Current status: active → New status: active
+[14-Nov-2025 19:34:42 UTC] 📅 Using invoice object for dates
+[14-Nov-2025 19:34:42 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Nov-2025 19:34:42 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[14-Nov-2025 19:34:44 UTC] ❌ cURL trigger ERROR for invoice in_1STSlXH0kpgdEo6UpwT8iOem: Operation timed out after 2002 milliseconds with 21 bytes received
+[14-Nov-2025 19:34:44 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1STSlXH0kpgdEo6UpwT8iOem
+[14-Nov-2025 19:34:44 UTC] ✅ Webhook processed successfully in 2.0141971111298s
+[14-Nov-2025 19:34:44 UTC] ❌ cURL trigger ERROR for invoice in_1STSlXH0kpgdEo6UpwT8iOem: Operation timed out after 2001 milliseconds with 21 bytes received
+[14-Nov-2025 19:34:44 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1STSlXH0kpgdEo6UpwT8iOem
+[14-Nov-2025 19:34:44 UTC] ✅ Webhook processed successfully in 2.0082378387451s
+[14-Dec-2025 19:35:20 UTC] === WEBHOOK RECEIVED 2025-12-14 19:35:20 ===
+[14-Dec-2025 19:35:20 UTC] ✅ Firma verificada correctamente
+[14-Dec-2025 19:35:20 UTC] 📨 Event Type: customer.subscription.updated
+[14-Dec-2025 19:35:20 UTC] 🆔 Event ID: evt_1SeL4eH0kpgdEo6UYqCBWoEs
+[14-Dec-2025 19:35:20 UTC] 🔄 Subscription updated: sub_1STSlXH0kpgdEo6UPOLuUoND - Status: active
+[14-Dec-2025 19:35:20 UTC] 📊 Current status: active → New status: active
+[14-Dec-2025 19:35:20 UTC] 📅 Using subscription object for all data
+[14-Dec-2025 19:35:20 UTC] ✅ Plan details found: profesional, mensual, 79900
+[14-Dec-2025 19:35:20 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Dec-2025 19:35:20 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[14-Dec-2025 19:35:20 UTC] ✅ Webhook processed successfully in 0.077489852905273s
+[14-Dec-2025 20:35:41 UTC] === WEBHOOK RECEIVED 2025-12-14 20:35:41 ===
+[14-Dec-2025 20:35:41 UTC] ✅ Firma verificada correctamente
+[14-Dec-2025 20:35:41 UTC] 📨 Event Type: payment_intent.succeeded
+[14-Dec-2025 20:35:41 UTC] 🆔 Event ID: evt_3SeM0zH0kpgdEo6U11luoZ4h
+[14-Dec-2025 20:35:41 UTC] ✅ PaymentIntent succeeded: pi_3SeM0zH0kpgdEo6U1d9gyogl
+[14-Dec-2025 20:35:41 UTC] ✅ Webhook processed successfully in 0.072627067565918s
+[14-Dec-2025 20:35:42 UTC] === WEBHOOK RECEIVED 2025-12-14 20:35:42 ===
+[14-Dec-2025 20:35:42 UTC] ✅ Firma verificada correctamente
+[14-Dec-2025 20:35:42 UTC] 📨 Event Type: invoice.paid
+[14-Dec-2025 20:35:42 UTC] 🆔 Event ID: evt_1SeM13H0kpgdEo6UQPoFdTUN
+[14-Dec-2025 20:35:42 UTC] 💳 Invoice paid for subscription: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Dec-2025 20:35:42 UTC] 📊 Current status: active → New status: active
+[14-Dec-2025 20:35:42 UTC] 📅 Using invoice object for dates
+[14-Dec-2025 20:35:42 UTC] ✅ Updated 1 row(s) in membresias for sub_id: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Dec-2025 20:35:42 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[14-Dec-2025 20:35:42 UTC] === WEBHOOK RECEIVED 2025-12-14 20:35:42 ===
+[14-Dec-2025 20:35:42 UTC] ✅ Firma verificada correctamente
+[14-Dec-2025 20:35:42 UTC] 📨 Event Type: invoice.payment_succeeded
+[14-Dec-2025 20:35:42 UTC] 🆔 Event ID: evt_1SeM13H0kpgdEo6UTwXyhJBv
+[14-Dec-2025 20:35:42 UTC] 💳 Invoice paid for subscription: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Dec-2025 20:35:42 UTC] 📊 Current status: active → New status: active
+[14-Dec-2025 20:35:42 UTC] 📅 Using invoice object for dates
+[14-Dec-2025 20:35:42 UTC] ✅ Updated 0 row(s) in membresias for sub_id: sub_1STSlXH0kpgdEo6UPOLuUoND
+[14-Dec-2025 20:35:42 UTC] ❌ Error in handleSubscriptionUpdate: Unknown column 'updated_at' in 'SET'
+[14-Dec-2025 20:35:44 UTC] ❌ cURL trigger ERROR for invoice in_1SeL4dH0kpgdEo6UGPiP47rL: Operation timed out after 2002 milliseconds with 21 bytes received
+[14-Dec-2025 20:35:44 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SeL4dH0kpgdEo6UGPiP47rL
+[14-Dec-2025 20:35:44 UTC] ✅ Webhook processed successfully in 2.0104739665985s
+[14-Dec-2025 20:35:44 UTC] ❌ cURL trigger ERROR for invoice in_1SeL4dH0kpgdEo6UGPiP47rL: Operation timed out after 2001 milliseconds with 21 bytes received
+[14-Dec-2025 20:35:44 UTC] 📄 PDF processing triggered asynchronously for invoice: in_1SeL4dH0kpgdEo6UGPiP47rL
+[14-Dec-2025 20:35:44 UTC] ✅ Webhook processed successfully in 2.0088520050049s
