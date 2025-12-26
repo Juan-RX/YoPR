@@ -1,1 +1,21 @@
-/vendor/
+# Ignore dotenv
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+*.log.*
+*.log.txt
+php_errors.log
+error_log.txt
+debug.log
+debug_log.txt
+webhook_error.log
+
+# Common log directories
+storage/logs/
+storage/logs/*
+logs/
+log/
+tmp/log/
